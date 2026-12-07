@@ -11,6 +11,7 @@ src = sys.argv[1]
 new = json.load(open(src, encoding='utf-8'))
 dst = os.path.join(HERE, '_review.json')
 cur = json.load(open(dst, encoding='utf-8')) if os.path.exists(dst) else {'rules': {}}
+cur.pop('cleared', None)
 cur['rules'].update(new.get('rules', {})); cur['imported'] = new.get('exported'); cur['source'] = os.path.basename(src)
 json.dump(cur, open(dst, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f"merged {len(new.get('rules', {}))} reviews → {dst} ({len(cur['rules'])} total)")

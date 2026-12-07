@@ -62,9 +62,9 @@ IF('R27', ['建筑是公众可达类型（办公、学校、医院、商业、�
     ['the building is publicly accessible', 'it has ≥ 2 above-ground storeys', 'the difference between entrance level and site elevation is known (steps or not)', 'presence of lifts / ramps and the storeys they serve is known'],
     '所有楼层须无台阶可达（电梯或坡道）；入口无台阶')
 
-IF('R56', ['目标 = 一部 IfcStair', '同层已有另一部必要楼梯通向出口', '该楼梯只在一户 / 一个房间内部（containedIn 的 IfcSpace 不是公共交通空间）', '→ 它才算"非法定必要"楼梯'],
-    ['target = an IfcStair', 'another essential stair on the same storey already leads to the exit', 'this stair stays inside one flat / room (its containing IfcSpace is not public circulation)', '→ only then it counts as non-essential'],
-    '可窄到 0.50 m、21/21；否则按必要楼梯 1.00、17/28')
+IF('R56', ['目标 = 一部 IfcStair 及其 IfcStairFlight', '同层已有另一部必要楼梯通向出口', '该楼梯只在一户 / 一个房间内部（containedIn 的 IfcSpace 不是走廊、大厅、楼梯间），或只通往无居室的地下室 / 阁楼', '→ 两条都满足，它才是非必要（附加）楼梯', '梯段可用宽度与 RiserHeight / TreadLength 已知'],
+    ['target = an IfcStair and its flights', 'another essential stair on the same storey already leads to the exit', 'this stair stays inside one flat / room (its containing IfcSpace is not corridor, hall or stairwell), or only reaches a cellar / loft without habitable rooms', '→ only then it is non-essential (additional)', 'usable width and riser / tread known'],
+    'w ≥ 0.50 m，21/21；不满足非必要条件时按必要楼梯判（R05 / R25）')
 
 IF('R57', ['建筑按无障碍要求设计（公众可达）', '目标 = 一段 IfcStairFlight 的起步处和到达处', '梯段端点前方的 IfcSpace 净尺寸可量（扣除 IfcWall、IfcFurniture）', '首级踏步的踏面不计入'],
     ['the building is designed accessible (public)', 'target = the start and end of an IfcStairFlight', 'the clear space in front of the flight end is measurable (minus walls and furniture)', 'the first tread is excluded'],

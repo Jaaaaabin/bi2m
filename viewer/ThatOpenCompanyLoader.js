@@ -23,7 +23,7 @@ import * as THREE from "three";
 
 import { resolveFileIdentity } from "./fileIdentity.js";
 import { describeElement, indexGeometry } from "./inspector/describeElement.js";
-import { getModelContext, setModelContext } from "./viewerModel.js";
+import { getModelContext, getModelKey, setModelContext } from "./viewerModel.js";
 import { loadIntentsForModel } from "./intentData.js";
 import {
   enqueueViewerWork,
@@ -78,7 +78,8 @@ import { getGlobalBackgroundColor, initTheme } from "./page/theme.js";
 import { applySingleViewerLayout, initSingleViewerLayout } from "./page/layout.js";
 import { initIntake } from "./page/intake.js";
 import { attachExampleModelsToPlaceholder, initExampleModelsButton } from "./page/exampleModels.js";
-import { initLibraryModelsButton } from "./page/libraryModels.js";
+import { fetchLibraryModelFile, initLibraryModelsButton } from "./page/libraryModels.js";
+import { CHECKLIST_DEMOS, createChecklistPanel, loadChecklistAudit } from "./panels/checklistPanel.js";
 
 const DEFAULT_LOOK_AT = [12, 6, 8, 0, 0, -10];
 
@@ -150,6 +151,9 @@ function removeViewerById(id) {
   data.cameraAspectObserver?.disconnect();
   data.stopCameraMonitor?.();
   data.stopStreamedFragmentWatch?.();
+  if (data.container.querySelector(".viewer-check-panel")) {
+    clearReferForViewer(data.world, { resetTransparency: false });
+  }
   if (data.onElementDeselectRequest) {
     window.removeEventListener("element-deselect-request", data.onElementDeselectRequest);
   }
@@ -284,12 +288,15 @@ function unloadModelFromViewer(viewer, lookAt) {
     classifier,
     highlighter,
   } = viewer;
+  const checklistPanel = container.querySelector(".viewer-check-panel");
+  checklistPanel?.remove();
+  viewer.checklistIsolated = false;
 
   // 1. Undo an active Refer first - restoreSplitItems writes to the very
   //    fragments about to be disposed - and put the camera scope back on the
   //    whole building, which is what the (about to be emptied) camera panel
   //    would otherwise still claim to be framing.
-  clearReferForViewer(world);
+  clearReferForViewer(world, { resetTransparency: !checklistPanel });
   //    Lines (views/lines.js) are model state: they ran through
   //    THIS model's members and would otherwise float in the empty tile.
   //    Cleared here, before the fragments go, for the same reason the Refer is.
@@ -382,20 +389,19 @@ document.getElementById("sync-cam-btn").addEventListener("click", () => {
   document.getElementById("sync-cam-btn").classList.toggle("active");
 });
 
-// ======== Panels open by default (intent + camera) ========
-// Decided 2026-09-20: the two panels a review session
-// actually uses start open. Default ON when nothing is stored. Toggling ON
-// also opens them in every viewer currently on screen; OFF closes them, so
-// the button always mirrors what is visible. The per-load application lives
-// at the START of loadMultiIFCIntoViewer, deliberately before the whole-model
-// fit: the intent panel is a flex sibling that narrows the canvas, so a fit
-// computed with it closed would be stale the moment it opened.
+// ======== Panels open by default ========
+// Apply defaults before fitting the model because docked panels affect canvas width.
+const SHOW_INTENT_PANEL = false;
 const panelsDefaultBtn = document.getElementById("panels-default-btn");
+if (!SHOW_INTENT_PANEL) {
+  panelsDefaultBtn.title = "Auto-open Camera";
+  panelsDefaultBtn.setAttribute("aria-label", "Auto-open Camera");
+}
 
 export const isPanelsOpenByDefault = () => getSetting("panelsOpenByDefault") !== "0";
 
 function applyDefaultPanels(container, open) {
-  container.classList.toggle("intent-open", open);
+  container.classList.toggle("intent-open", SHOW_INTENT_PANEL && open);
   container.classList.toggle("camera-open", open);
 }
 
@@ -489,6 +495,7 @@ async function setupViewer(config) {
   // recognized intent groups are known.
   const intentPanel = document.createElement("div");
   intentPanel.className = "viewer-intent-panel";
+  intentPanel.hidden = !SHOW_INTENT_PANEL;
   viewerRow.appendChild(intentPanel);
 
   // Camera controls (Top/projection/saved views; populated later by
@@ -639,7 +646,9 @@ async function setupViewer(config) {
     if (!model || expressID === undefined) return;
     const description = await describeElement(model, expressID);
     window.dispatchEvent(
-      new CustomEvent("element-selected", { detail: { container, fragmentID, ...description } }),
+      new CustomEvent("element-selected", {
+        detail: { container, fragmentID, fileKey: getModelKey(model), ...description },
+      }),
     );
   });
 
@@ -849,7 +858,7 @@ async function setupViewer(config) {
   intentToggleBtn.setAttribute("aria-label", "Intents");
   intentToggleBtn.innerHTML = iconSvg("fact_check");
   intentToggleBtn.addEventListener("click", () => container.classList.toggle("intent-open"));
-  container.appendChild(intentToggleBtn);
+  if (SHOW_INTENT_PANEL) container.appendChild(intentToggleBtn);
 
   // Next to it: the floating keyboard cheat sheet and its toggle
   // (panels/shortcutsPanel.js) - tile-anchored as well, so the pair and the
@@ -1449,6 +1458,14 @@ async function loadMultiIFCIntoViewer(file, viewer) {
       file,
       intents,
     });
+    try {
+      const audit = await loadChecklistAudit(identity.key);
+      if (audit && container.isConnected && fragments.groups.has(model.uuid)) {
+        await createChecklistPanel(viewer, model, audit);
+      }
+    } catch (error) {
+      console.warn("Unable to open checklist results:", error);
+    }
   } catch (e) {
     console.error("Bulk model load failed:", e);
     setViewerError(canvasArea, "Model could not be loaded: " + e.message);
@@ -1503,6 +1520,18 @@ const firstViewerReady =
         applySingleViewerLayout();
       })
     : Promise.resolve();
+
+const checklistDemo = CHECKLIST_DEMOS.get(new URLSearchParams(location.search).get("check"));
+if (checklistDemo) {
+  firstViewerReady.then(async () => {
+    const file = await fetchLibraryModelFile(checklistDemo.fileKey, checklistDemo.fileName);
+    await handleIncomingFiles([file]);
+  }).catch(error => {
+    const canvas = viewerData[0]?.canvasArea;
+    if (canvas) setViewerError(canvas, `检查模型加载失败：${error.message}`);
+    else console.error(error);
+  });
+}
 
 // ======== Dev performance HUD (?hud) ========
 // Lazy: the module is only fetched when asked for.

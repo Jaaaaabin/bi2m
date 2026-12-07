@@ -1,4 +1,15 @@
 {
+ "final": [
+  "R07",
+  "R05",
+  "R24",
+  "R44",
+  "R04",
+  "R43",
+  "R25",
+  "R10",
+  "R56"
+ ],
  "threshold": 80,
  "criterion": "max(mine_context, theirs_applicable) >= threshold; one-sided ones flagged for manual review",
  "n_models": 370,
@@ -6,6 +17,7 @@
  "rules": {
   "R01": {
    "status": "archived",
+   "final": false,
    "mine_fires": 1,
    "mine_context": 370,
    "theirs_applicable": 1,
@@ -16,6 +28,7 @@
   },
   "R02": {
    "status": "active",
+   "final": false,
    "mine_fires": 220,
    "mine_context": 220,
    "theirs_applicable": 335,
@@ -26,6 +39,7 @@
   },
   "R03": {
    "status": "active",
+   "final": false,
    "mine_fires": 347,
    "mine_context": 364,
    "theirs_applicable": 354,
@@ -36,6 +50,7 @@
   },
   "R04": {
    "status": "active",
+   "final": true,
    "mine_fires": 332,
    "mine_context": 364,
    "theirs_applicable": 354,
@@ -46,16 +61,18 @@
   },
   "R05": {
    "status": "active",
+   "final": true,
    "mine_fires": 364,
    "mine_context": 364,
    "theirs_applicable": 354,
    "theirs_judged": 354,
    "basis": "mine context=364 (IF holds in 364), theirs applicable=354 (K K11)",
-   "flag": "review decision: keep — 扶手这个太细节了我感觉， 其他的可以保留要不扶手这个删掉。",
+   "flag": "review decision: keep",
    "core": true
   },
   "R06": {
    "status": "active",
+   "final": false,
    "mine_fires": 337,
    "mine_context": 337,
    "theirs_applicable": 337,
@@ -66,6 +83,7 @@
   },
   "R07": {
    "status": "active",
+   "final": true,
    "mine_fires": 369,
    "mine_context": 369,
    "theirs_applicable": 340,
@@ -76,6 +94,7 @@
   },
   "R08": {
    "status": "active",
+   "final": false,
    "mine_fires": 200,
    "mine_context": 200,
    "theirs_applicable": 353,
@@ -86,6 +105,7 @@
   },
   "R09": {
    "status": "active",
+   "final": false,
    "mine_fires": 130,
    "mine_context": 177,
    "theirs_applicable": 225,
@@ -96,16 +116,18 @@
   },
   "R10": {
    "status": "active",
+   "final": true,
    "mine_fires": 238,
    "mine_context": 238,
    "theirs_applicable": 221,
    "theirs_judged": 0,
    "basis": "mine context=238 (IF holds in 238), theirs applicable=221 (K K116)",
-   "flag": "review decision: keep — R10 的 THEN 改成\"工作房间从采光面起的进深不宜超过约 7 m；更深的部分无法靠天光\"，并把进深改为按窗所在墙的法线量；无窗的问题只留给 R38。你同意",
+   "flag": "review decision: keep",
    "core": true
   },
   "R11": {
    "status": "active",
+   "final": false,
    "mine_fires": 167,
    "mine_context": 238,
    "theirs_applicable": 260,
@@ -116,6 +138,7 @@
   },
   "R12": {
    "status": "active",
+   "final": false,
    "mine_fires": 190,
    "mine_context": 190,
    "theirs_applicable": 201,
@@ -126,6 +149,7 @@
   },
   "R13": {
    "status": "archived",
+   "final": false,
    "mine_fires": 349,
    "mine_context": 349,
    "theirs_applicable": 0,
@@ -136,6 +160,7 @@
   },
   "R14": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 238,
    "theirs_applicable": null,
@@ -146,6 +171,7 @@
   },
   "R15": {
    "status": "archived",
+   "final": false,
    "mine_fires": 234,
    "mine_context": 234,
    "theirs_applicable": 221,
@@ -156,36 +182,40 @@
   },
   "R16": {
    "status": "archived",
+   "final": false,
    "mine_fires": 238,
    "mine_context": 238,
    "theirs_applicable": 265,
    "theirs_judged": 0,
    "basis": "mine context=238 (IF holds in 238), theirs applicable=265 (K K131,K132,K115); review: archive",
-   "flag": "review decision: archive — 这个太细节了",
+   "flag": "review decision: archive",
    "core": true
   },
   "R17": {
    "status": "archived",
+   "final": false,
    "mine_fires": 172,
    "mine_context": 172,
    "theirs_applicable": 265,
    "theirs_judged": 0,
    "basis": "mine context=172 (IF holds in 172), theirs applicable=265 (K K116,K132); review: archive",
-   "flag": "review decision: archive — 这个也太细节了 感觉不是很好判断",
+   "flag": "review decision: archive",
    "core": true
   },
   "R18": {
    "status": "active",
+   "final": false,
    "mine_fires": 177,
    "mine_context": 177,
    "theirs_applicable": 225,
    "theirs_judged": 156,
    "basis": "mine context=177 (IF holds in 177), theirs applicable=225 (K K141,K113)",
-   "flag": "review decision: keep — 对 这个我感觉ok。 按我的理解这个是不是就是给的是每个房间用途的参考面积？ 如果是的话， 是不是可以拆成更细的规则 比如说一般什么区域涉及多大之类的",
+   "flag": "review decision: keep",
    "core": true
   },
   "R19": {
    "status": "archived",
+   "final": false,
    "mine_fires": 206,
    "mine_context": 370,
    "theirs_applicable": 14,
@@ -196,36 +226,40 @@
   },
   "R20": {
    "status": "archived",
+   "final": false,
    "mine_fires": 369,
    "mine_context": 369,
    "theirs_applicable": 358,
    "theirs_judged": 0,
    "basis": "mine context=369 (IF holds in 369), theirs applicable=358 (K K70); review: archive",
-   "flag": "review decision: archive — 这个也pending一下 我感觉太细节了 有点不好说 ",
+   "flag": "review decision: archive",
    "core": true
   },
   "R21": {
    "status": "active",
+   "final": false,
    "mine_fires": 349,
    "mine_context": 349,
    "theirs_applicable": 353,
    "theirs_judged": 0,
    "basis": "mine context=349 (IF holds in 349), theirs applicable=353 (K K73)",
-   "flag": "review decision: keep — 这个挺好的 但是是不是基本所有的默认值都是满足的？",
+   "flag": "review decision: keep",
    "core": true
   },
   "R22": {
    "status": "archived",
+   "final": false,
    "mine_fires": 366,
    "mine_context": 366,
    "theirs_applicable": 92,
    "theirs_judged": 0,
    "basis": "mine context=366 (IF holds in 366), theirs applicable=92 (K K39); review: archive",
-   "flag": "review decision: archive — 这个pending一下 太细节了",
+   "flag": "review decision: archive",
    "core": true
   },
   "R23": {
    "status": "active",
+   "final": false,
    "mine_fires": 229,
    "mine_context": 229,
    "theirs_applicable": 321,
@@ -236,26 +270,29 @@
   },
   "R24": {
    "status": "active",
+   "final": true,
    "mine_fires": 360,
    "mine_context": 360,
    "theirs_applicable": 152,
    "theirs_judged": 0,
    "basis": "mine context=360 (IF holds in 360), theirs applicable=152 (K K43)",
-   "flag": "review decision: keep — 我哦觉得最后一段可以不要 那个30min 自闭门可以不要了",
+   "flag": "review decision: keep",
    "core": true
   },
   "R25": {
    "status": "active",
+   "final": true,
    "mine_fires": 267,
    "mine_context": 267,
    "theirs_applicable": 354,
    "theirs_judged": 354,
    "basis": "mine context=267 (IF holds in 267), theirs applicable=354 (K K11,K09)",
-   "flag": "review decision: keep — 这个是不是有点和r03有点重？ 区别是什么？",
+   "flag": "review decision: keep",
    "core": true
   },
   "R26": {
    "status": "archived",
+   "final": false,
    "mine_fires": 232,
    "mine_context": 232,
    "theirs_applicable": 341,
@@ -266,6 +303,7 @@
   },
   "R27": {
    "status": "archived",
+   "final": false,
    "mine_fires": 256,
    "mine_context": 256,
    "theirs_applicable": 0,
@@ -276,6 +314,7 @@
   },
   "R28": {
    "status": "archived",
+   "final": false,
    "mine_fires": 77,
    "mine_context": 77,
    "theirs_applicable": 73,
@@ -286,6 +325,7 @@
   },
   "R29": {
    "status": "archived",
+   "final": false,
    "mine_fires": 7,
    "mine_context": 7,
    "theirs_applicable": 7,
@@ -296,6 +336,7 @@
   },
   "R30": {
    "status": "active",
+   "final": false,
    "mine_fires": 157,
    "mine_context": 310,
    "theirs_applicable": 275,
@@ -306,6 +347,7 @@
   },
   "R31": {
    "status": "archived",
+   "final": false,
    "mine_fires": 1,
    "mine_context": 1,
    "theirs_applicable": 80,
@@ -316,6 +358,7 @@
   },
   "R32": {
    "status": "archived",
+   "final": false,
    "mine_fires": 189,
    "mine_context": 189,
    "theirs_applicable": 260,
@@ -326,6 +369,7 @@
   },
   "R33": {
    "status": "active",
+   "final": false,
    "mine_fires": 63,
    "mine_context": 238,
    "theirs_applicable": 225,
@@ -336,6 +380,7 @@
   },
   "R34": {
    "status": "active",
+   "final": false,
    "mine_fires": 238,
    "mine_context": 238,
    "theirs_applicable": 225,
@@ -346,6 +391,7 @@
   },
   "R35": {
    "status": "archived",
+   "final": false,
    "mine_fires": 238,
    "mine_context": 238,
    "theirs_applicable": 221,
@@ -356,6 +402,7 @@
   },
   "R36": {
    "status": "active",
+   "final": false,
    "mine_fires": 80,
    "mine_context": 80,
    "theirs_applicable": 221,
@@ -366,6 +413,7 @@
   },
   "R37": {
    "status": "archived",
+   "final": false,
    "mine_fires": 233,
    "mine_context": 233,
    "theirs_applicable": 149,
@@ -376,6 +424,7 @@
   },
   "R38": {
    "status": "archived",
+   "final": false,
    "mine_fires": 235,
    "mine_context": 259,
    "theirs_applicable": 221,
@@ -386,6 +435,7 @@
   },
   "R39": {
    "status": "active",
+   "final": false,
    "mine_fires": 207,
    "mine_context": 207,
    "theirs_applicable": 316,
@@ -396,6 +446,7 @@
   },
   "R40": {
    "status": "archived",
+   "final": false,
    "mine_fires": 6,
    "mine_context": 6,
    "theirs_applicable": 7,
@@ -406,6 +457,7 @@
   },
   "R41": {
    "status": "archived",
+   "final": false,
    "mine_fires": 20,
    "mine_context": 20,
    "theirs_applicable": 17,
@@ -416,6 +468,7 @@
   },
   "R42": {
    "status": "active",
+   "final": false,
    "mine_fires": 369,
    "mine_context": 369,
    "theirs_applicable": 340,
@@ -426,6 +479,7 @@
   },
   "R43": {
    "status": "active",
+   "final": true,
    "mine_fires": 315,
    "mine_context": 315,
    "theirs_applicable": 319,
@@ -436,6 +490,7 @@
   },
   "R44": {
    "status": "active",
+   "final": true,
    "mine_fires": 341,
    "mine_context": 341,
    "theirs_applicable": null,
@@ -446,6 +501,7 @@
   },
   "R45": {
    "status": "active",
+   "final": false,
    "mine_fires": 288,
    "mine_context": 288,
    "theirs_applicable": 364,
@@ -456,6 +512,7 @@
   },
   "R46": {
    "status": "archived",
+   "final": false,
    "mine_fires": 287,
    "mine_context": 287,
    "theirs_applicable": 345,
@@ -466,6 +523,7 @@
   },
   "R47": {
    "status": "active",
+   "final": false,
    "mine_fires": 237,
    "mine_context": 237,
    "theirs_applicable": null,
@@ -476,6 +534,7 @@
   },
   "R48": {
    "status": "active",
+   "final": false,
    "mine_fires": 370,
    "mine_context": 370,
    "theirs_applicable": 0,
@@ -486,6 +545,7 @@
   },
   "R49": {
    "status": "active",
+   "final": false,
    "mine_fires": 370,
    "mine_context": 370,
    "theirs_applicable": 0,
@@ -496,6 +556,7 @@
   },
   "R50": {
    "status": "active",
+   "final": false,
    "mine_fires": 366,
    "mine_context": 366,
    "theirs_applicable": 0,
@@ -506,6 +567,7 @@
   },
   "R51": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 97,
    "theirs_applicable": 0,
@@ -516,6 +578,7 @@
   },
   "R52": {
    "status": "archived",
+   "final": false,
    "mine_fires": 1,
    "mine_context": 1,
    "theirs_applicable": 1,
@@ -526,6 +589,7 @@
   },
   "R53": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 1,
    "theirs_applicable": 1,
@@ -536,6 +600,7 @@
   },
   "R54": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 94,
    "theirs_applicable": 20,
@@ -546,6 +611,7 @@
   },
   "R55": {
    "status": "active",
+   "final": false,
    "mine_fires": 64,
    "mine_context": 64,
    "theirs_applicable": 20,
@@ -556,6 +622,7 @@
   },
   "R56": {
    "status": "active",
+   "final": true,
    "mine_fires": 0,
    "mine_context": 364,
    "theirs_applicable": 354,
@@ -566,6 +633,7 @@
   },
   "R57": {
    "status": "active",
+   "final": false,
    "mine_fires": 250,
    "mine_context": 250,
    "theirs_applicable": 0,
@@ -576,6 +644,7 @@
   },
   "R58": {
    "status": "active",
+   "final": false,
    "mine_fires": 44,
    "mine_context": 97,
    "theirs_applicable": 92,
@@ -586,6 +655,7 @@
   },
   "R59": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 72,
    "theirs_applicable": 92,
@@ -596,6 +666,7 @@
   },
   "R60": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 0,
    "theirs_applicable": 0,
@@ -606,6 +677,7 @@
   },
   "R61": {
    "status": "archived",
+   "final": false,
    "mine_fires": 1,
    "mine_context": 1,
    "theirs_applicable": 1,
@@ -616,6 +688,7 @@
   },
   "R62": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 0,
    "theirs_applicable": 1,
@@ -626,6 +699,7 @@
   },
   "R63": {
    "status": "archived",
+   "final": false,
    "mine_fires": 9,
    "mine_context": 97,
    "theirs_applicable": 72,
@@ -636,6 +710,7 @@
   },
   "R64": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 0,
    "theirs_applicable": 1,
@@ -646,6 +721,7 @@
   },
   "R65": {
    "status": "active",
+   "final": false,
    "mine_fires": 136,
    "mine_context": 311,
    "theirs_applicable": 275,
@@ -656,6 +732,7 @@
   },
   "R66": {
    "status": "archived",
+   "final": false,
    "mine_fires": 97,
    "mine_context": 97,
    "theirs_applicable": 92,
@@ -666,6 +743,7 @@
   },
   "R67": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 97,
    "theirs_applicable": 92,
@@ -676,6 +754,7 @@
   },
   "R68": {
    "status": "archived",
+   "final": false,
    "mine_fires": 97,
    "mine_context": 97,
    "theirs_applicable": 92,
@@ -686,6 +765,7 @@
   },
   "R69": {
    "status": "archived",
+   "final": false,
    "mine_fires": 97,
    "mine_context": 97,
    "theirs_applicable": 92,
@@ -696,6 +776,7 @@
   },
   "R70": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 10,
    "theirs_applicable": 221,
@@ -706,6 +787,7 @@
   },
   "R71": {
    "status": "active",
+   "final": false,
    "mine_fires": 256,
    "mine_context": 256,
    "theirs_applicable": 0,
@@ -716,6 +798,7 @@
   },
   "R72": {
    "status": "active",
+   "final": false,
    "mine_fires": 150,
    "mine_context": 182,
    "theirs_applicable": 0,
@@ -726,6 +809,7 @@
   },
   "R73": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 74,
    "theirs_applicable": 50,
@@ -736,6 +820,7 @@
   },
   "R74": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 72,
    "theirs_applicable": 64,
@@ -746,6 +831,7 @@
   },
   "R75": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 91,
    "theirs_applicable": 92,
@@ -756,6 +842,7 @@
   },
   "R76": {
    "status": "archived",
+   "final": false,
    "mine_fires": 81,
    "mine_context": 81,
    "theirs_applicable": 326,
@@ -766,6 +853,7 @@
   },
   "R77": {
    "status": "archived",
+   "final": false,
    "mine_fires": 15,
    "mine_context": 15,
    "theirs_applicable": 92,
@@ -776,6 +864,7 @@
   },
   "R78": {
    "status": "archived",
+   "final": false,
    "mine_fires": 55,
    "mine_context": 55,
    "theirs_applicable": 69,
@@ -786,6 +875,7 @@
   },
   "R79": {
    "status": "archived",
+   "final": false,
    "mine_fires": 70,
    "mine_context": 70,
    "theirs_applicable": 29,
@@ -796,6 +886,7 @@
   },
   "R80": {
    "status": "archived",
+   "final": false,
    "mine_fires": 97,
    "mine_context": 97,
    "theirs_applicable": 40,
@@ -806,6 +897,7 @@
   },
   "R81": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 80,
    "theirs_applicable": 69,
@@ -816,6 +908,7 @@
   },
   "R82": {
    "status": "archived",
+   "final": false,
    "mine_fires": 267,
    "mine_context": 267,
    "theirs_applicable": 274,
@@ -826,6 +919,7 @@
   },
   "R83": {
    "status": "active",
+   "final": false,
    "mine_fires": 201,
    "mine_context": 201,
    "theirs_applicable": 10,
@@ -836,6 +930,7 @@
   },
   "R84": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 24,
    "theirs_applicable": 182,
@@ -846,6 +941,7 @@
   },
   "R85": {
    "status": "archived",
+   "final": false,
    "mine_fires": 10,
    "mine_context": 10,
    "theirs_applicable": 201,
@@ -856,6 +952,7 @@
   },
   "R86": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 6,
    "theirs_applicable": 10,
@@ -866,6 +963,7 @@
   },
   "R87": {
    "status": "active",
+   "final": false,
    "mine_fires": 218,
    "mine_context": 218,
    "theirs_applicable": 291,
@@ -876,6 +974,7 @@
   },
   "R88": {
    "status": "archived",
+   "final": false,
    "mine_fires": 36,
    "mine_context": 36,
    "theirs_applicable": 29,
@@ -886,6 +985,7 @@
   },
   "R89": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 226,
    "theirs_applicable": 149,
@@ -896,6 +996,7 @@
   },
   "R90": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 0,
    "theirs_applicable": 0,
@@ -906,6 +1007,7 @@
   },
   "R91": {
    "status": "archived",
+   "final": false,
    "mine_fires": 97,
    "mine_context": 97,
    "theirs_applicable": 69,
@@ -916,6 +1018,7 @@
   },
   "R92": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 25,
    "theirs_applicable": 24,
@@ -926,6 +1029,7 @@
   },
   "R93": {
    "status": "archived",
+   "final": false,
    "mine_fires": 12,
    "mine_context": 337,
    "theirs_applicable": 75,
@@ -936,6 +1040,7 @@
   },
   "R94": {
    "status": "archived",
+   "final": false,
    "mine_fires": 1,
    "mine_context": 1,
    "theirs_applicable": 1,
@@ -946,6 +1051,7 @@
   },
   "R95": {
    "status": "active",
+   "final": false,
    "mine_fires": 64,
    "mine_context": 64,
    "theirs_applicable": 353,
@@ -956,6 +1062,7 @@
   },
   "R96": {
    "status": "active",
+   "final": false,
    "mine_fires": 33,
    "mine_context": 33,
    "theirs_applicable": 353,
@@ -966,6 +1073,7 @@
   },
   "R97": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 0,
    "theirs_applicable": 1,
@@ -976,6 +1084,7 @@
   },
   "R98": {
    "status": "archived",
+   "final": false,
    "mine_fires": 349,
    "mine_context": 349,
    "theirs_applicable": 364,
@@ -986,6 +1095,7 @@
   },
   "R99": {
    "status": "archived",
+   "final": false,
    "mine_fires": 15,
    "mine_context": 15,
    "theirs_applicable": 268,
@@ -996,6 +1106,7 @@
   },
   "R100": {
    "status": "archived",
+   "final": false,
    "mine_fires": 119,
    "mine_context": 119,
    "theirs_applicable": 201,
@@ -1006,6 +1117,7 @@
   },
   "R101": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 0,
    "theirs_applicable": 80,
@@ -1016,6 +1128,7 @@
   },
   "R102": {
    "status": "archived",
+   "final": false,
    "mine_fires": 370,
    "mine_context": 370,
    "theirs_applicable": 265,
@@ -1026,6 +1139,7 @@
   },
   "R103": {
    "status": "archived",
+   "final": false,
    "mine_fires": 0,
    "mine_context": 1,
    "theirs_applicable": 1,

@@ -66,7 +66,6 @@ import * as THREE from "three";
 
 import { ifcPlanToScene } from "./intentFrame.js";
 
-export const LINE_SPEC_SCHEMA = 2;
 export const LINE_SPACES = Object.freeze(["scene", "ifcPlan"]);
 export const LINE_KINDS = Object.freeze([
   "segment",

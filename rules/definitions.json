@@ -1,0 +1,1110 @@
+{
+ "terms": [
+  {
+   "id": "essential_stair",
+   "term": "必要楼梯",
+   "term_en": "legally essential stair",
+   "rules": [
+    "R04",
+    "R05",
+    "R24",
+    "R25"
+   ],
+   "definition": "建筑法规规定必须有的楼梯，它就是火灾时的疏散路线。不在地面层的每个使用单元，第一条疏散路线必须走必要楼梯；任一有人停留的房间里任意一点，到最近的必要楼梯间或室外出口不超过 35 m。因为承担疏散，它的尺寸要求最严，主楼梯还必须放在连续封闭、直通室外的楼梯间里。判断标准是它在疏散上的角色，不是它的样式或位置。",
+   "definition_en": "The stair the building regulations require as the fire escape route. Units above ground level escape first via a legally essential stair; every point of an occupied room is ≤ 35 m from its stairwell or an exit. Strictest dimensions; main stairs sit in a continuous enclosed stairwell with an exit to the open air.",
+   "is_": [
+    "办公楼里连通所有楼层、首层直通室外的主楼梯，在封闭楼梯间内。",
+    "公寓楼的公共楼梯：各户入户门开向它的楼梯间，上层住户只能经它下楼。",
+    "中廊式教学楼走廊两端各一部楼梯：一部是第一疏散路线，另一部是第二疏散路线，两部都是必要楼梯。",
+    "独栋住宅里连接首层和楼上卧室的唯一楼梯：它是楼上卧室的疏散路线。住宅（≤ 2 层 / ≤ 2 户）用表中较宽松的第 1 行，即 80 cm、20/23。",
+    "开敞在大厅里、却是上层唯一下楼路线的楼梯：它仍然是必要楼梯，只是没有楼梯间，所以 R24 判不满足。"
+   ],
+   "is_not": [
+    "跃层住宅户内上下两层之间的楼梯 → 非必要楼梯。",
+    "办公楼中庭里的装饰楼梯，楼两端已有两部封闭楼梯负责疏散 → 非必要楼梯。",
+    "只通到不住人的阁楼或地下储藏室的楼梯 → 非必要楼梯。"
+   ],
+   "ifc": "IFC 没有“必要”这个属性，要推断。一部 IfcStair 是必要楼梯，当它满足任一条：(1) 它是某个有人停留楼层通往出口层的唯一楼梯；(2) 它被一个楼梯间 IfcSpace 包围，且该楼梯间有门通向室外或首层出口；(3) 它所在的空间是公共交通空间（走廊、大厅、楼梯间），而不是某一户或某一个房间的内部。",
+   "scan_now": "现在的扫描把每一部 IfcStair 都当作必要楼梯（R04、R05、R25 都不区分），所以户内楼梯和中庭楼梯也会被按 1.00 m、19/26 判，可能误判为不满足。",
+   "basis": [
+    {
+     "book_page": "120",
+     "page": "page_0132",
+     "quote": "stairs not deemed by building regulations to be legally essential (as fire escape routes) 0.50 m, 21/21 but legally essential stairs 1.00 m, 17/28"
+    },
+    {
+     "book_page": "511",
+     "page": "page_0523",
+     "quote": "If the units are not at ground level, the first escape route must be via a legally essential staircase, if required in its own (legally essential) stairwell"
+    },
+    {
+     "book_page": "121",
+     "page": "page_0133",
+     "quote": "Every location in inhabited rooms and basements must be \\( \\leq 35 \\) m from the stairwell of at least one legally essential stairway or exit."
+    },
+    {
+     "book_page": "121",
+     "page": "page_0133",
+     "quote": "All main staircases must be enclosed in a continuous stairwell, which is designed and arranged so that, including its access routes and exit to the open air, it can safely be used for escape."
+    },
+    {
+     "book_page": "121",
+     "page": "page_0133",
+     "quote": "4 | other buildings | legally essential stairs | 100 | 19 | 26"
+    }
+   ]
+  },
+  {
+   "id": "non_essential_stair",
+   "term": "非必要楼梯（附加楼梯）",
+   "term_en": "non-essential (additional) stair",
+   "rules": [
+    "R56",
+    "R25"
+   ],
+   "definition": "不承担法定疏散任务的楼梯。它要么是在必要楼梯之外另加的（疏散已经由别的楼梯负责），要么只通往不住人的地下室、阁楼或附属房间。因为不用于逃生，它可以窄到 0.50 m、踏步 21/21。一旦它变成某层唯一的下楼路线，它就不再是非必要楼梯，要按必要楼梯判。",
+   "definition_en": "A stair that carries no legal escape duty: added on top of the essential stairs, or leading only to cellars, lofts or subsidiary rooms. May be as narrow as 0.50 m, 21/21. If it becomes the only way down from a storey it is essential.",
+   "is_": [
+    "跃层公寓户内楼梯：住户下到本户下层后，再经公共楼梯疏散。",
+    "办公楼中庭的开敞楼梯，楼两端已有两部封闭的必要楼梯。",
+    "通往不住人的储藏阁楼的楼梯（≤ 2 层住宅里 50 cm、21/21 即可）。",
+    "只通到地下储藏室、不通往居室的地下室楼梯（≤ 2 层住宅里 80 cm、21/21）。",
+    "净宽不到 80 cm 的螺旋楼梯：书中明确它只能作非必要楼梯，用于地下室、阁楼、附属房间，或已有主疏散路线时。",
+    "只服务一个房间的夹层或书架廊楼梯。"
+   ],
+   "is_not": [
+    "楼里唯一的楼梯，哪怕做得很装饰性 → 必要楼梯。",
+    "跃层户内楼梯，但下层没有别的出口、上层也没有别的楼梯 → 实际承担疏散，按必要楼梯判。"
+   ],
+   "ifc": "一部 IfcStair 是非必要楼梯，当它同时满足：(1) 同一层已有另一部必要楼梯通到出口；(2) 它在一户或一个房间的内部，即包含它的 IfcSpace 不是走廊、大厅、楼梯间这类公共交通空间。或者它只连接地下室或阁楼，且那里没有居室。",
+   "scan_now": "现在的扫描还不能区分必要与非必要，R56 只标出“这里有楼梯，情形存在”，不给满足 / 不满足。",
+   "basis": [
+    {
+     "book_page": "120",
+     "page": "page_0132",
+     "quote": "stairs not deemed by building regulations to be legally essential (as fire escape routes) 0.50 m, 21/21"
+    },
+    {
+     "book_page": "121",
+     "page": "page_0133",
+     "quote": "5 | all buildings | non-essential (additional) stairs | 50 | 21 | 21"
+    },
+    {
+     "book_page": "123",
+     "page": "page_0135",
+     "quote": "Spiral staircases with less then 80 cm of usable flight width are permitted only as 'legally non-essential stairs'. They are suitable for cellars, lofts, subsidiary rooms or if a primary escape route is already provided."
+    },
+    {
+     "book_page": "121",
+     "page": "page_0133",
+     "quote": "2 | buildings with not more than | cellar stairs, which do not lead to habitable rooms | 80 | 21 | 21"
+    },
+    {
+     "book_page": "121",
+     "page": "page_0133",
+     "quote": "3 | two storeys^1 | loft stairs, which do not lead to habitable rooms | 50 | 21 | 21"
+    }
+   ]
+  },
+  {
+   "id": "daylight",
+   "term": "自然采光",
+   "term_en": "natural lighting (daylight)",
+   "rules": [
+    "R10"
+   ],
+   "definition": "房间靠天空的光照亮，而不是靠灯。光从外墙上的窗或幕墙侧面进来，或从屋顶天窗上面进来。Neufert 按阴天天空的漫射光评价，用采光系数 D 衡量：D = 室内照度 ÷ 同一时刻室外照度 × 100%。工作房间以最深处为参考点，D_min 至少 2%。侧窗的光大约只能用到 7 m 进深，更深的部分要靠人工照明、光导系统或采光井。",
+   "definition_en": "A room lit by sky light rather than lamps, through side windows / curtain walls or through rooflights. Measured by the daylight factor D = indoor ÷ outdoor illuminance under an overcast sky; in workrooms D_min ≥ 2 % at the deepest point. Side light reaches about 7 m into a room.",
+   "is_": [
+    "一面外墙有窗的单间办公室，进深 5 m：整个房间都在天光范围内。",
+    "沿幕墙布置的开放办公区里，离幕墙 7 m 以内的工位。",
+    "两面外墙都有窗的角部会议室：两侧采光，进深可以更大。",
+    "顶层带天窗的房间：光从上方来，也是自然采光；7 m 进深限制只针对侧窗。"
+   ],
+   "is_not": [
+    "中廊式办公楼中间的走廊，以及没有外墙的储藏间、卫生间、机房：书中把这种中廊叫“unlit central corridor”。",
+    "开放办公区里离窗 10 m 的工位：房间本身有窗，但超出约 7 m 的那部分靠不上天光。",
+    "只朝内走廊开玻璃隔断的房间：它得到的是隔壁的二手光，没有自己的采光面。这一条是我们的判读，书中没有直接写。"
+   ],
+   "ifc": "采光面 = 房间相邻的外墙上有 IfcWindow 开向室外，或房间贴着 IfcCurtainWall；天窗 = 屋顶 IfcSlab 上的 IfcWindow。进深从采光面起，沿垂直于它的方向量到对面墙。",
+   "scan_now": "现在的扫描只看办公房间：有外窗或贴着外立面就算有采光面，进深按窗的长轴判断方向；天窗没有单独处理。",
+   "basis": [
+    {
+     "book_page": "495",
+     "page": "page_0507",
+     "quote": "Daylight entering an interior through a window at the side is measured by the daylight factor D."
+    },
+    {
+     "book_page": "495",
+     "page": "page_0507",
+     "quote": "The evaluation of the daylight inside buildings is always based on the illuminance of the clouded sky (i.e. diffuse radiation)."
+    },
+    {
+     "book_page": "495",
+     "page": "page_0507",
+     "quote": "windows in workrooms: reference point = deepest point in room"
+    },
+    {
+     "book_page": "241",
+     "page": "page_0253",
+     "quote": "Daylight can mostly be exploited into a room depth of about 7.00 m."
+    },
+    {
+     "book_page": "241",
+     "page": "page_0253",
+     "quote": "Lightwells can illuminate the centre of three-row buildings naturally"
+    },
+    {
+     "book_page": "497",
+     "page": "page_0509",
+     "quote": "The lighting of interiors with daylight from above is subject to the same basic principles and conditions as for windows at the sides"
+    },
+    {
+     "book_page": "145",
+     "page": "page_0157",
+     "quote": "when the building is deeper, the unlit central corridor can be widened into a central hall."
+    }
+   ]
+  },
+  {
+   "id": "internal_door",
+   "term": "内门",
+   "term_en": "internal door",
+   "rules": [
+    "R07"
+   ],
+   "definition": "建筑内部、两个室内空间之间的门。Neufert 列举了房间门、户门（住户入口门）、地下室门、浴室 / WC 门和附属房间门。与之相对的外门是通向室外的门：房屋正门、后门或院门、阳台门和露台门。R07 的净高 ≥ 2.10 m 只针对内门。",
+   "definition_en": "A door between two indoor spaces: room doors, flat entry doors, cellar doors, bathroom / WC and subsidiary-room doors. External doors (front, back / yard, balcony, patio) are the counterpart. The 2.10 m clear height applies to internal doors.",
+   "is_": [
+    "办公室通向走廊的房间门。",
+    "公寓楼里从公共楼梯间进入一户的户门：它在楼内，所以是内门。",
+    "卫生间、WC、浴室门。",
+    "地下室门、储藏室门、设备间门。"
+   ],
+   "is_not": [
+    "建筑主入口门、后门、院门 → 外门。",
+    "阳台门、露台门、落地窗门 → 外门。",
+    "橱柜门、管井检修门：不是供人通行的门。"
+   ],
+   "ifc": "内 / 外看 Pset_DoorCommon.IsExternal：False 为内门。缺这个属性时，看门是否在外墙上：门所在的 IfcWall 是外墙，或门一侧没有 IfcSpace。净高、净宽要用门框内侧的净尺寸，不是洞口尺寸。",
+   "scan_now": "现在的扫描对所有有高度值的门（含外门）检查 ≥ 2.10 m，用的是 IFC 的 OverallHeight，即名义尺寸而非净尺寸。",
+   "basis": [
+    {
+     "book_page": "113",
+     "page": "page_0125",
+     "quote": "Internal doors: Room doors, entry doors of flats, cellar doors, doors for bathroom, WC and subsidiary rooms."
+    },
+    {
+     "book_page": "113",
+     "page": "page_0125",
+     "quote": "External doors: House front door, back door or yard door, balcony and patio doors."
+    },
+    {
+     "book_page": "113",
+     "page": "page_0125",
+     "quote": "clear opening height of internal doors\nminimum\t210 cm"
+    },
+    {
+     "book_page": "114",
+     "page": "page_0126",
+     "quote": "In order to determine the door width, the frame detail has to be taken into account in the calculation of the structural opening"
+    }
+   ]
+  },
+  {
+   "id": "accessible_door",
+   "term": "无障碍门（公众可达建筑中服务公众的门）",
+   "term_en": "door in an accessible public building",
+   "rules": [
+    "R07"
+   ],
+   "definition": "公众可达的建筑里，凡是服务一般公众的部分，残疾人、老人、带小孩的人都要能不靠旁人帮助进出和使用。这些部分里的门净通行宽度至少 0.90 m，而且至少一个入口净宽 ≥ 0.90 m、没有台阶。Neufert 点名的公众可达建筑有：文化、教育、体育、休闲、医疗设施，办公和行政建筑、法院，商店和餐饮，停车场、车库和厕所。住宅里，电梯可达的户门也要净宽 90 cm、高至少 2.10 m。",
+   "definition_en": "In publicly accessible buildings, the parts serving the general public must be usable without help: door clear width ≥ 0.90 m and at least one step-free entrance ≥ 0.90 m clear. Offices, administration, education, culture, health, retail, catering, garages and toilets are named. Flat front doors reached by lift: 90 cm, ≥ 2.10 m high.",
+   "is_": [
+    "办公楼的主入口门：既要 ≥ 0.90 m，又要无台阶。",
+    "门厅到走廊、走廊到会议室的门。",
+    "公共卫生间门：净宽 ≥ 0.90 m，且必须向外开。",
+    "电梯可达的住宅户门：净宽 90 cm，高 ≥ 2.10 m。"
+   ],
+   "is_not": [
+    "办公楼里只有员工和维修人员进的设备间、清洁间门：不是服务公众的部分。",
+    "独栋住宅户内的房间门：书中住宅房间门约 80 cm、浴室 / WC 门约 70 cm，不按 0.90 m 要求。",
+    "净宽 0.88 m 的门：名义宽度可能是 0.90 m，但净宽不够。"
+   ],
+   "ifc": "建筑是否公众可达：IFC 里通常没有，按建筑用途推断（办公、学校、商店等 → 是），或看 model card。门是否服务公众：门两侧的 IfcSpace 是走廊、大厅、会议室、公共卫生间时为是；机房、储藏间为否。",
+   "scan_now": "现在的扫描在办公楼里对所有内门（宽度 > 0.5 m）检查名义宽度 ≥ 0.885 m，不区分门是否服务公众，也没有单独检查入口无台阶。",
+   "basis": [
+    {
+     "book_page": "25",
+     "page": "page_0037",
+     "quote": "(2) Buildings which are publicly accessible, must in their parts serving the general public be capable of being accessed and used, according to their purpose, by disabled people, old people and people with small children, without outside help."
+    },
+    {
+     "book_page": "25",
+     "page": "page_0037",
+     "quote": "This requirement applies notably to cultural, educational, sport, leisure and health facilities, offices, administration buildings and courts, sales and catering establishments, parking, garages and toilets."
+    },
+    {
+     "book_page": "22",
+     "page": "page_0034",
+     "quote": "Clear passage width of doors \\( \\geq 0.90 \\) m"
+    },
+    {
+     "book_page": "22",
+     "page": "page_0034",
+     "quote": "Doors to toilets, showers and changing rooms must open outward."
+    },
+    {
+     "book_page": "25",
+     "page": "page_0037",
+     "quote": "must be accessible through an entrance with a clear opening width of at least 0.90 m without steps."
+    },
+    {
+     "book_page": "146",
+     "page": "page_0158",
+     "quote": "According to the MBO, front doors of flats which are accessed by lifts must have a clear opening width of 90 cm (for wheelchair access). The door height in this case should be at least 2.10 m."
+    },
+    {
+     "book_page": "113",
+     "page": "page_0125",
+     "quote": "single-leaf doors\nroom doors      approx. 80 cm\nbath, WC        approx. 70 cm"
+    }
+   ]
+  },
+  {
+   "id": "emergency_exit",
+   "term": "紧急出口",
+   "term_en": "emergency exit",
+   "rules": [
+    "R43"
+   ],
+   "definition": "疏散路线尽头、让人离开危险区域的门：通向室外，或通向必要楼梯间这样的安全区域。从有人停留的房间里任意一点出发，35 m 内必须到达一个这样的出口。平时的水平和竖向交通路线通常同时就是疏散路线，所以主入口、楼梯间门往往也是紧急出口。Neufert 区分两种：不对公众开放、使用者熟悉环境的区域叫紧急出口（emergency exit）；对公众开放、使用者不熟悉环境的区域用防恐慌门（panic door）。两种门的五金都必须作为整套系统检测和认证。紧急出口不得用普通推拉门或旋转门，因为危险时它们会卡住。",
+   "definition_en": "The door at the end of an escape route that leads out of danger: to the open air or into a legally essential stairwell, reachable within 35 m from any point of an occupied room. Non-public areas with people who know the building: emergency exits; public areas: panic doors. No sliding or revolving doors.",
+   "is_": [
+    "办公楼首层楼梯间直通室外的门。",
+    "每层从走廊进入封闭必要楼梯间的门。",
+    "大楼主入口门：它同时是第一条疏散路线的出口。",
+    "通往院子的后门，作为第二条疏散路线的出口。",
+    "餐厅或多功能厅通向室外的侧门：宽度按每 150 人 1.0 m 计。"
+   ],
+   "is_not": [
+    "办公室、会议室、卫生间的房间门：它们在疏散路线的起点，不是出口。",
+    "旋转门本身：可以做主入口，但不算紧急出口。书中旋转门的图示旁边要另配紧急出口。",
+    "可作救援路线的窗：它有自己的要求，即净开口 ≥ 0.9 × 1.2 m、窗台 ≤ 1.2 m，不按紧急出口门判。",
+    "经检测认证的自动推拉门（带光栅控制）是例外：书中写它适合装在办公楼、公共建筑、超市的紧急出口上。R43 禁的是普通推拉门。"
+   ],
+   "ifc": "紧急出口 = 满足任一条的 IfcDoor：(1) IsExternal = True，且门在首层或通向室外地面；(2) 门的一侧是楼梯间 IfcSpace，另一侧是走廊或大厅。门型看 IfcDoor.OperationType 或类型名中的 sliding / revolving / Schiebe / Karussell。",
+   "scan_now": "现在的扫描只把 IsExternal = True 的门当作紧急出口，楼梯间门没有算进去；推拉门和旋转门按类型名关键词识别，不区分认证的自动推拉门。",
+   "basis": [
+    {
+     "book_page": "117",
+     "page": "page_0129",
+     "quote": "Emergency exits are provided in buildings and areas which are not open to the public and where people familiar with the location understand the function of the escape doors."
+    },
+    {
+     "book_page": "117",
+     "page": "page_0129",
+     "quote": "Panic doors are used in buildings and areas which are open to the public and in which people familiar with the location do not understand the function of the escape doors."
+    },
+    {
+     "book_page": "117",
+     "page": "page_0129",
+     "quote": "These doors must be tested, approved and labelled as a complete system."
+    },
+    {
+     "book_page": "511",
+     "page": "page_0523",
+     "quote": "From every location in an occupied room, there must be within max. 35 m at least one exit into a legally essential stairwell or into the open air"
+    },
+    {
+     "book_page": "194",
+     "page": "page_0206",
+     "quote": "Horizontal and vertical access routes are normally also emergency escape routes."
+    },
+    {
+     "book_page": "113",
+     "page": "page_0125",
+     "quote": "Sliding doors and revolving doors are not permissible at emergency exits, which they can block in circumstances of danger."
+    },
+    {
+     "book_page": "115",
+     "page": "page_0127",
+     "quote": "6 Revolving door with additional emergency exits"
+    },
+    {
+     "book_page": "115",
+     "page": "page_0127",
+     "quote": "Unidirectional or reflecting light barriers controlling automatic sliding doors, with six panels up to 8 m wide, are ideal for installation on emergency exits in office blocks, public buildings, and"
+    },
+    {
+     "book_page": "97",
+     "page": "page_0109",
+     "quote": "If the window serves as an escape route, it must have a clear opening of at least 0.9 × 1.2 m and a sill height of max. 1.2 m above floor level."
+    },
+    {
+     "book_page": "175",
+     "page": "page_0187",
+     "quote": "Emergency exits 1.0 m wide per 150 people using them."
+    }
+   ]
+  },
+  {
+   "id": "heated_room",
+   "term": "采暖房间",
+   "term_en": "heated room",
+   "rules": [
+    "R44",
+    "R08"
+   ],
+   "definition": "冬天供暖、保持在正常室温的房间，它在建筑的保温外壳之内。Neufert 引用的节能规范按室内温度分两档：住宅，以及非住宅中室温高于 19 °C 的区域，是正常采暖，要求最严；非住宅中 12–19 °C 的区域是低温采暖，要求较松。工作场所的室温应在 19–26 °C 之间。采暖房间的外窗和落地窗至少要用中空或双层玻璃。",
+   "definition_en": "A room heated to normal room temperature in winter, inside the thermal envelope. The energy-saving tables split zones into > 19 °C (housing and normal non-residential zones) and 12–19 °C (low-temperature non-residential zones). Workplaces 19–26 °C. External windows of heated rooms need at least insulating or double glazing.",
+   "is_": [
+    "办公室、会议室、教室：工作场所，室温 19–26 °C。",
+    "住宅的起居室、卧室、厨房、浴室。",
+    "办公楼里的员工休息室、WC：书中工厂例子把社交用房、办公室、WC 都定在 20 °C。",
+    "带供暖、属于采暖体积的冬季花园：书中说它们常是采暖建筑体积的一部分。",
+    "12–19 °C 的低温区，例如部分仓储或生产区：也采暖，但窗的 U 值要求较松（1.90 而非 1.30）。"
+   ],
+   "is_not": [
+    "不采暖的地下储藏室、车库。",
+    "不住人的冷阁楼。",
+    "不采暖的封闭阳光房：书中计面积时把它和“unheated”并列。",
+    "室外的阳台、凉廊、露台。"
+   ],
+   "ifc": "IFC 通常不直接写“采暖”。可以看 Pset_SpaceThermalRequirements（SpaceTemperatureMin 等），或按空间名称和用途推断：办公、居室、卫浴为是；车库、储藏、冷阁楼为否。窗属于哪个房间，看 IfcWindow 填充的外墙两侧的 IfcSpace。",
+   "scan_now": "现在的扫描不判断房间是否采暖：它对所有外窗读 Pset_WindowCommon.ThermalTransmittance，U ≤ 3.0 视为至少双层玻璃；没有 U 值则为缺数据。",
+   "basis": [
+    {
+     "book_page": "99",
+     "page": "page_0111",
+     "quote": "External windows and French windows of heated rooms must be constructed with at least insulating or double glazing."
+    },
+    {
+     "book_page": "99",
+     "page": "page_0111",
+     "quote": "Residential buildings and zones of non-residential buildings with interior temperatures >19°C | Zones of non-residential buildings with interior temperatures 12–19°C"
+    },
+    {
+     "book_page": "242",
+     "page": "page_0254",
+     "quote": "The room temperature should be min. 19°C and max. 26°C (legal interpretation of the Workplace Regulations)."
+    },
+    {
+     "book_page": "279",
+     "page": "page_0291",
+     "quote": "social rooms, offices, WC, 20°C"
+    },
+    {
+     "book_page": "156",
+     "page": "page_0168",
+     "quote": "In many cases they are part of the heated building volume with corresponding requirements for their outer envelope."
+    },
+    {
+     "book_page": "136",
+     "page": "page_0148",
+     "quote": "unheated and fully enclosed conservatories"
+    }
+   ]
+  },
+  {
+   "id": "building_use",
+   "term": "建筑用途",
+   "term_en": "building use",
+   "rules": [
+    "R02",
+    "R09",
+    "R11",
+    "R18",
+    "R23",
+    "R25",
+    "R33",
+    "R34",
+    "R36",
+    "R39",
+    "R47",
+    "R58"
+   ],
+   "definition": "建筑按主要使用功能分的类型：住宅、办公、学校、医疗、酒店、商业餐饮等。很多规则的限值随用途变：疏散距离办公 35 m、高层 25 m；楼梯尺寸住宅和“其他建筑”用不同的表行；办公楼的净高、工位面积、茶水间等规则只对办公楼成立。看的是整栋楼的主要用途；混合用途的楼按各部分分别判。",
+   "definition_en": "The type of the building by its main use (housing, office, school, health, hotel, retail / catering). Many limits depend on it: escape distance 35 m for ordinary buildings, 25 m for high-rise; stair tables differ for housing and \"other buildings\"; office rules apply only to offices. Mixed-use buildings are judged part by part.",
+   "is_": [
+    "办公楼：大部分房间是办公室、会议室，有成排的工位。",
+    "公寓楼：每层几户，每户有起居室、卧室、厨房、卫生间。",
+    "首层商店、楼上住宅的混合楼：商店部分按商业判，住宅部分按住宅判。",
+    "学校：教室、走廊、行政办公，教室按学校规定，行政部分不按办公楼判。"
+   ],
+   "is_not": [
+    "住宅里有一张书桌的书房：仍是住宅，不因为有桌子变成办公楼。",
+    "房间全叫“Room 1、Room 2”、也没有家具的模型：用途判不出来，不能默认是办公。"
+   ],
+   "ifc": "IFC 有 Pset_BuildingCommon.OccupancyType 可以写用途，但 370 个模型一个都没填。只能从房间名称（office、Büro、Wohnen、bedroom…）和家具（桌、床、病床）推断，模型的 model card 或任务书是更可靠的来源。",
+   "scan_now": "现在的扫描按房间名关键词给住宅、办公、教育、医疗、酒店、商业打分，命中 ≥ 2 取最高；否则看家具：床 ≥ 2 记“住宅?”，桌 ≥ 5 记“办公?”。370 个里 17 个判不出，40 个带问号；约 15% 的房间名是编号或“Room”这类泛称。",
+   "basis": [
+    {
+     "book_page": "121",
+     "page": "page_0133",
+     "quote": "- buildings without special status, according to LBO | 35 m"
+    },
+    {
+     "book_page": "121",
+     "page": "page_0133",
+     "quote": "- high-rise buildings | 25 m"
+    },
+    {
+     "book_page": "121",
+     "page": "page_0133",
+     "quote": "4 | other buildings | legally essential stairs | 100 | 19 | 26"
+    },
+    {
+     "book_page": "239",
+     "page": "page_0251",
+     "quote": "Single-room offices: Single and double rooms are arranged in rows along a mostly artificially lit corridor."
+    }
+   ]
+  },
+  {
+   "id": "public_access",
+   "term": "公众可达建筑",
+   "term_en": "publicly accessible building",
+   "rules": [
+    "R57",
+    "R71",
+    "R72",
+    "R87"
+   ],
+   "definition": "建筑或其中一部分对一般公众开放，访客不需要事先认识这栋楼就会进来。这样的建筑在服务公众的部分要做到无障碍：残疾人、老人、带小孩的人不靠别人帮助就能进出和使用。Neufert 点名的类型：文化、教育、体育、休闲、医疗设施，办公和行政建筑、法院，商店和餐饮，停车场、车库和厕所。判断看“服务公众的部分”，不是整栋楼的每个房间。",
+   "definition_en": "A building, or part of one, open to the general public. Its parts serving the public must be usable without help by disabled and elderly people and people with small children. Named types: culture, education, sport, leisure, health, offices, administration, courts, retail, catering, parking, garages, toilets.",
+   "is_": [
+    "办公楼的门厅、走廊、会议区、公共卫生间。",
+    "学校、图书馆、诊所、餐厅、商店的营业区。",
+    "对外开放的地下车库。"
+   ],
+   "is_not": [
+    "独栋住宅、联排住宅：不对公众开放。",
+    "办公楼里只有员工进的设备间、库房、机房：不是服务公众的部分。",
+    "公寓楼：按“住宅无障碍”另有规定，即 2 户以上的楼一层的住户要可达，不按公众可达建筑判。"
+   ],
+   "ifc": "IFC 有 Pset_SpaceCommon.PubliclyAccessible，但 370 个模型一个都没填。只能先由建筑用途推断，再按房间判断是否服务公众：门厅、走廊、会议室、公共卫生间为是；机房、储藏、员工专用区为否。",
+   "scan_now": "现在的扫描只看建筑用途：判成办公、办公?、教育、医疗、酒店、商业，整栋楼都当作公众可达，不区分房间。",
+   "basis": [
+    {
+     "book_page": "25",
+     "page": "page_0037",
+     "quote": "(2) Buildings which are publicly accessible, must in their parts serving the general public be capable of being accessed and used, according to their purpose, by disabled people, old people and people with small children, without outside help."
+    },
+    {
+     "book_page": "25",
+     "page": "page_0037",
+     "quote": "This requirement applies notably to cultural, educational, sport, leisure and health facilities, offices, administration buildings and courts, sales and catering establishments, parking, garages and toilets."
+    },
+    {
+     "book_page": "25",
+     "page": "page_0037",
+     "quote": "(1) In buildings with more than two flats, the flats on one floor must be accessible."
+    }
+   ]
+  },
+  {
+   "id": "workplace",
+   "term": "工作场所",
+   "term_en": "workplace",
+   "rules": [
+    "R06",
+    "R11",
+    "R02"
+   ],
+   "definition": "人为了工作经常停留的地方：办公室、会议室、车间、实验室、商店营业区、厨房等。工作场所受《工作场所条例》约束，比住宅要求更严：护栏在坠落高度 < 12 m 时要 1.00 m 而不是 0.90 m；室温 19–26 °C；工位超过一定数量要配厕所。看的是这个空间的使用方式，不是整栋楼的名字。",
+   "definition_en": "A place where people regularly stay to work: offices, meeting rooms, workshops, labs, sales floors, kitchens. Workplace Regulations apply: railings 1.00 m instead of 0.90 m below a 12 m drop, 19–26 °C, toilets by number of workplaces.",
+   "is_": [
+    "办公楼里的办公室、会议室、前台。",
+    "餐厅的后厨、商店的营业区和仓库。",
+    "学校里的教师办公室和实验室：对教师来说是工作场所。"
+   ],
+   "is_not": [
+    "住宅的起居室、卧室、户内楼梯：护栏按 0.90 m。",
+    "住宅里的家庭办公角：不按工作场所条例。",
+    "只偶尔有人进去检修的设备间、屋顶机房。"
+   ],
+   "ifc": "IFC 没有“工作场所”属性。按房间用途推断：房间名是办公、会议、车间、实验室、厨房、营业区，或房间里有工位家具。护栏属于哪个工作场所，看它所在楼梯 / 楼层边缘旁的房间。",
+   "scan_now": "现在的扫描不按房间判断：R06 在整栋楼被判为公众可达时，所有护栏都按 1.00 m 判，否则按 0.90 m；R11 看办公楼的工位数是否 > 5。",
+   "basis": [
+    {
+     "book_page": "122",
+     "page": "page_0134",
+     "quote": "drop <12 m, h = 1.00 m for workplaces and if the stairwell is at least 20 cm wide, also for over 12 m h."
+    },
+    {
+     "book_page": "120",
+     "page": "page_0132",
+     "quote": "For workplaces, the regulations of the relevant health and safety body are to be observed."
+    },
+    {
+     "book_page": "242",
+     "page": "page_0254",
+     "quote": "The room temperature should be min. 19°C and max. 26°C (legal interpretation of the Workplace Regulations)."
+    },
+    {
+     "book_page": "235",
+     "page": "page_0247",
+     "quote": "According to the new Workplace Regulations, there are no longer any fixed minimum dimensions for workplaces."
+    }
+   ]
+  },
+  {
+   "id": "building_class",
+   "term": "建筑等级",
+   "term_en": "building class (MBO)",
+   "rules": [
+    "R21"
+   ],
+   "definition": "德国示范建筑条例 MBO 按楼高和使用单元的数量、面积把建筑分成 1–5 级，等级越高防火要求越严：承重墙在 1–2 级只要“防火延缓”，4 级要“高度防火延缓”，5 级要“防火”；非承重外墙在 1–3 级以外必须用不燃材料。Neufert 在多处引用这些等级，但没有给出分级表。下面的阈值来自 MBO 第 2 条，不是 Neufert 原文：1 级 = 独立建筑，最高楼面 ≤ 7 m，≤ 2 个单元，合计 ≤ 400 m²；2 级 = 同样条件但非独立；3 级 = 其他最高楼面 ≤ 7 m 的建筑；4 级 = 最高楼面 ≤ 13 m，每个单元 ≤ 400 m²；5 级 = 其余建筑，包括地下建筑。",
+   "definition_en": "Classes 1–5 of the German model building code (MBO) by height of the top floor and number / size of units; higher classes have stricter fire requirements. Neufert uses the classes but prints no table; the thresholds (7 m / 13 m, ≤ 2 units, 400 m²) come from MBO §2, not from the book.",
+   "is_": [
+    "独栋住宅，两层，最高楼面 +2.80 m → 1 级。",
+    "联排住宅中间一户 → 2 级。",
+    "三层小公寓楼，最高楼面 +5.60 m，6 户 → 3 级。",
+    "四层办公楼，最高楼面 +11.1 m，每层一个约 350 m² 的租户 → 4 级。",
+    "六层办公楼，最高楼面 +18.5 m → 5 级。"
+   ],
+   "is_not": [
+    "高层建筑（最高楼面 > 22 m）：不止是 5 级，还要按高层建筑规定另判。",
+    "只看层数不看高度：层高 4.8 m 的三层楼，最高楼面已 > 7 m，不能按“三层以下”归到 1–3 级。"
+   ],
+   "ifc": "IFC 没有建筑等级属性。可以推：最高楼面高度 = 最高的有人使用楼层的 Elevation − 室外地坪；单元数和面积要靠使用单元，见“使用单元”。高度能算，单元数通常算不准，所以等级大多只能给范围。",
+   "scan_now": "现在的扫描不算建筑等级：R21 只看外墙材料关键词，木外墙一律判不满足，没有按 1–3 级放宽。",
+   "basis": [
+    {
+     "book_page": "514",
+     "page": "page_0526",
+     "quote": "Non-load-bearing external walls and non-load-bearing parts of load-bearing external walls are (except for buildings of building classes 1–3) to be constructed of non-combustible (at least fire-retarding) materials."
+    },
+    {
+     "book_page": "514",
+     "page": "page_0526",
+     "quote": "Load-bearing and bracing walls and columns must be constructed fireproof in buildings of class 5, highly fire-retarding in buildings of class 4 and fire-retarding in buildings of classes 1 and 2)."
+    },
+    {
+     "book_page": "464",
+     "page": "page_0476",
+     "quote": "Waste can be stored temporarily inside buildings with more than two flats or a usable area of 400 m² (building classes 3–5)"
+    },
+    {
+     "book_page": "64",
+     "page": "page_0076",
+     "quote": "In front of the outside walls of building classes 1 and 2 with not more than three overground storeys, 3 m depth is also sufficient."
+    }
+   ]
+  },
+  {
+   "id": "usage_unit",
+   "term": "使用单元",
+   "term_en": "usage unit (residential or commercial unit)",
+   "rules": [
+    "R30"
+   ],
+   "definition": "由一个使用者独立使用、和别的部分用分隔墙隔开的一块区域：一户住宅、一个租户的办公区、一家诊所。每个使用单元每层都要有两条独立的疏散路线；单元之间的分隔墙要达到所在楼层承重构件的耐火要求。使用单元合计 < 400 m² 时，单元里的走廊不按疏散走廊要求；≥ 400 m² 时走廊侧墙要 F 30。",
+   "definition_en": "An area used by one occupant and separated from the rest: one flat, one tenant's office, one practice. Each needs two escape routes per storey; separating walls match the storey's load-bearing fire rating; below 400 m² its corridors are not escape-route corridors.",
+   "is_": [
+    "公寓楼里的每一户。",
+    "办公楼里一层租给一家公司，整层就是一个使用单元。",
+    "办公楼一层分租给三家公司，用分隔墙隔开：三个使用单元，面积分别计算。"
+   ],
+   "is_not": [
+    "一个单元里的单个房间：会议室、卫生间不是单独的单元。",
+    "公共走廊、楼梯间、门厅：属于各单元共用的交通部分，不属于任何一个单元。",
+    "整栋楼：只有一家使用时，才和单元重合。"
+   ],
+   "ifc": "IFC 可以用 IfcZone 把房间编成单元，但只有 36 个模型用了分区，而且分区未必是使用单元。可以从分隔墙推：被同一圈分隔墙、只经一扇户门 / 单元门连到公共交通空间的那组房间就是一个单元。墙的“分隔墙”身份同样常缺。",
+   "scan_now": "现在的扫描把每一层当成一个使用单元：单元面积 = 总楼面面积 ÷ 地上层数。",
+   "basis": [
+    {
+     "book_page": "511",
+     "page": "page_0523",
+     "quote": "Residential or commercial units with at least one occupied room must have at least two independent escape routes leading to the open air on each storey."
+    },
+    {
+     "book_page": "241",
+     "page": "page_0253",
+     "quote": "For combined use units of less than 400 m², the corridors are not subject to the requirements for escape routes."
+    },
+    {
+     "book_page": "514",
+     "page": "page_0526",
+     "quote": "The fire resistance duration of separating walls between residential or commercial units (or units and rooms used otherwise) must correspond to the quality of the load-bearing components of the storey."
+    }
+   ]
+  },
+  {
+   "id": "full_storey",
+   "term": "完整楼层",
+   "term_en": "full storey",
+   "rules": [
+    "R58",
+    "R48"
+   ],
+   "definition": "在规划和建筑法规里“算数”的楼层：容积率只计完整楼层的面积，住宅超过 5 个完整楼层要设电梯。Neufert 用这个词但没有定义。MBO 第 2 条的定义（非 Neufert 原文）：楼面平均高出室外地坪 1.40 m 以上，且至少 2/3 的面积净高 ≥ 2.30 m 的地上楼层。所以低矮的阁楼、半地下室常常不算完整楼层。",
+   "definition_en": "A storey that counts for planning and building law: FAR counts only full storeys; housing over five full storeys needs a lift. Neufert uses the term without defining it; MBO §2: above ground (> 1.40 m on average) with ≥ 2/3 of its area ≥ 2.30 m clear height.",
+   "is_": [
+    "正常的标准层，层高 3.0 m。",
+    "首层，楼面就在室外地坪附近：它是地上楼层，算。",
+    "坡屋顶下的阁楼，2/3 以上面积净高 ≥ 2.30 m：算。"
+   ],
+   "is_not": [
+    "坡屋顶下的阁楼，只有中间一条净高够 2.30 m：不算。",
+    "地下室，楼面低于室外地坪：不算。",
+    "IFC 里的“Roof”“Roof Line”“TO Parapet”“Ceiling”这类参考标高：不是楼层，不算。"
+   ],
+   "ifc": "IFC 的 IfcBuildingStorey 只给标高，不说它是不是完整楼层，学生模型还常把参考标高也做成楼层。可以推：Elevation ≥ 0、且该层 IfcSpace 有居住或工作房间、净高 ≥ 2.30 m 的面积占 2/3 以上。斜屋顶下的净高要从几何算。",
+   "scan_now": "现在的扫描数地上 IfcBuildingStorey 的个数，不看层高、不看面积比例，也不剔除参考标高；R48 不算完整楼层面积。",
+   "basis": [
+    {
+     "book_page": "63",
+     "page": "page_0075",
+     "quote": "the floor-area ratio (determines the permissible ratio of storey area (external dimensions of all full floors, without subsidiary areas..., balconies, loggias, terraces and structures which are permissible inside setback areas) to the plot area."
+    },
+    {
+     "book_page": "142",
+     "page": "page_0154",
+     "quote": "Lifts are required for residential buildings of more than five full floors"
+    },
+    {
+     "book_page": "56",
+     "page": "page_0068",
+     "quote": "measures of building use (e.g. floor area ratio, plot coverage ratio, full storeys → p. 63)"
+    }
+   ]
+  },
+  {
+   "id": "plot_area",
+   "term": "地块面积（容积率与建筑密度的分母）",
+   "term_en": "plot area",
+   "rules": [
+    "R48"
+   ],
+   "definition": "建筑所在地块按土地登记的面积。建筑密度 = 建筑占地面积 ÷ 地块面积，容积率 = 所有完整楼层面积 ÷ 地块面积，两个比例都以它为分母。它由规划和产权决定，不由建筑设计决定。",
+   "definition_en": "The registered area of the plot the building stands on. Plot coverage ratio = built area ÷ plot area; floor-area ratio = all full-storey areas ÷ plot area. It comes from planning / land records, not from the building design.",
+   "is_": [
+    "任务书给出的地块：45 × 30 m = 1,350 m²。",
+    "城市规划图上的地块红线围合的面积。"
+   ],
+   "is_not": [
+    "IfcSite 的几何如果只是一块随手画的地形或草坪，它的面积不是地块面积。",
+    "建筑外轮廓面积：那是分子，不是分母。"
+   ],
+   "ifc": "IFC 可以在 IfcSite 上存地块面积或地块边界，但 370 个模型只有 8 个的场地带面积。只能从任务书或 model card 补。",
+   "scan_now": "现在的扫描 R48 一律判“缺数据”。",
+   "basis": [
+    {
+     "book_page": "137",
+     "page": "page_0149",
+     "quote": "the plot coverage ratio (the built area related to the plot area), and the floor-area ratio (the total area of all floors related to the plot area)"
+    },
+    {
+     "book_page": "63",
+     "page": "page_0075",
+     "quote": "the plot coverage ratio determines the permissible ratio of built area on the plot (plan area of building including garages, parking places and their access, subsidiary areas... and underground facilities beneath the plot)"
+    }
+   ]
+  },
+  {
+   "id": "escape_route",
+   "term": "疏散路线与必要走廊",
+   "term_en": "escape route and legally essential corridor",
+   "rules": [
+    "R65",
+    "R87",
+    "R23",
+    "R30"
+   ],
+   "definition": "疏散路线是从有人停留的房间走到安全处（室外或必要楼梯间）的路径。平时的水平和竖向交通路线通常同时就是疏散路线。必要走廊是疏散路线必经的那段走廊，有专门的防火要求：侧墙 F 30、超过 30 m 要用自闭防烟门分段、里面不能放家具。使用单元 < 400 m² 时，单元内部的走廊不算必要走廊。",
+   "definition_en": "The path from an occupied room to safety (open air or an essential stairwell); everyday circulation usually doubles as escape route. A legally essential corridor is the part every escape passes through: F 30 side walls, divided by self-closing smoke doors beyond 30 m, no furniture. Corridors inside units < 400 m² are exempt.",
+   "is_": [
+    "办公楼里连接各办公室和两端楼梯间的中廊。",
+    "公寓楼每层从户门到楼梯间的那段公共走廊。",
+    "学校教室外的走廊，通往楼梯间和出口。"
+   ],
+   "is_not": [
+    "一户住宅内部的过道：在使用单元里面，不是必要走廊。",
+    "一家小租户（< 400 m²）办公区里的内部过道。",
+    "只通向储藏间的尽端小走道：没有人从这里疏散。",
+    "开放办公区里的通行带：没有墙围合，不是走廊，但书中“疏散路线不能放家具”仍然适用。"
+   ],
+   "ifc": "IFC 没有“疏散路线”属性。可以从图推：房间 → 门 → 走廊空间 → 门 → 楼梯间或室外，必经的走廊空间就是必要走廊。走廊空间本身要靠房间名（corridor、Flur、Gang）识别；门连通关系由几何推出。",
+   "scan_now": "现在的扫描按房间名找走廊；R65 只看最长走廊是否 > 30 m 及有没有防火 / 防烟门；R87 看走廊里是否有家具；R23 的步行距离还没算。",
+   "basis": [
+    {
+     "book_page": "511",
+     "page": "page_0523",
+     "quote": "For legally essential corridors, through which the escape routes from occupied rooms or units lead to legally essential stairwells or to the open air, there are also particular fire protection requirements."
+    },
+    {
+     "book_page": "194",
+     "page": "page_0206",
+     "quote": "Horizontal and vertical access routes are normally also emergency escape routes."
+    },
+    {
+     "book_page": "241",
+     "page": "page_0253",
+     "quote": "For combined use units of less than 400 m², the corridors are not subject to the requirements for escape routes."
+    },
+    {
+     "book_page": "239",
+     "page": "page_0251",
+     "quote": "Jointly used infrastructure occupies expensive window space in occupied rooms, because no furniture is allowed in escape routes."
+    },
+    {
+     "book_page": "517",
+     "page": "page_0529",
+     "quote": "Closures between stairways and corridors legally essential as escape routes and also for the division of legally essential corridors more than 30 m long must be self-closing and smoke-proof"
+    }
+   ]
+  },
+  {
+   "id": "fire_resistance",
+   "term": "耐火等级",
+   "term_en": "fire resistance class",
+   "rules": [
+    "R30",
+    "R21",
+    "R65"
+   ],
+   "definition": "构件在标准火灾试验中能坚持多少分钟：F 30、F 60、F 90 等，按 DIN 4102 / DIN EN 13501。法规用三档说法：防火延缓（F 30）、高度防火延缓（F 60）、防火（F 90）。后缀 A 表示由不燃材料组成，B 表示含可燃材料。门用 T 30 / T 90，玻璃用 F 或 G。疏散走廊侧墙要 F 30，防火分区墙要 F 90A。",
+   "definition_en": "How many minutes a component withstands a standard fire: F 30 / 60 / 90 (DIN 4102, DIN EN 13501). Regulations say fire-retarding (F 30), highly fire-retarding (F 60), fireproof (F 90); suffix A = non-combustible. Doors T 30 / T 90.",
+   "is_": [
+    "疏散走廊侧墙，F 30。",
+    "防火分区墙，F 90A。",
+    "楼梯间通往地下室的门，T 30 自闭门。",
+    "走廊墙上的采光玻璃，G 30 或 F 30，玻璃下沿 ≥ 1.80 m。"
+   ],
+   "is_not": [
+    "普通办公室之间的轻质隔墙：通常没有耐火要求。",
+    "墙的材料是混凝土，不等于它有 F 90：耐火等级还取决于厚度和构造，要标注或计算。"
+   ],
+   "ifc": "IFC 有 Pset_WallCommon.FireRating、Pset_DoorCommon.FireRating，标准里就有，但学生模型几乎不填：70,734 面墙里 816 面有值（集中在 14 个模型），34,966 扇门里 751 扇有值。从材料和厚度只能粗估。",
+   "scan_now": "现在的扫描：R30 只要模型里任何一面墙有 FireRating 就判满足，否则判缺数据；R65 把门名里含 T30 / T90 / Brandschutz / fire 的也算作防火门。",
+   "basis": [
+    {
+     "book_page": "512",
+     "page": "page_0524",
+     "quote": "The model building regulations (MBO) differentiate requirements for fire resistance into: fire-resistant, highly fire-retarding and fire-retarding building components made of completely non-flammable materials or with just the structural parts made of non-flammable materials"
+    },
+    {
+     "book_page": "516",
+     "page": "page_0528",
+     "quote": "A typical area of application for G-glazing is the openings for lighting installed in corridor walls, which have to be constructed fire-retarding (F 30) as the side walls of escape routes."
+    },
+    {
+     "book_page": "513",
+     "page": "page_0525",
+     "quote": "Fire compartment walls must be fireproof, structurally stable when exposed to fire and consist of non-combustible materials (F 90A)."
+    }
+   ]
+  },
+  {
+   "id": "self_closing_door",
+   "term": "自闭防烟门",
+   "term_en": "self-closing, smoke-proof door",
+   "rules": [
+    "R65"
+   ],
+   "definition": "装有闭门器、开过之后自己关上，关上后烟气不能穿过的门。它把楼梯间和走廊隔开，把超过 30 m 的必要走廊分段，也用在楼梯间通往地下室、不住人的屋顶空间、车间、商店、储藏间的开口上（T 30 自闭门）。",
+   "definition_en": "A door with a closer that shuts itself and stops smoke when closed. Required between stairwells and escape corridors, to divide escape corridors over 30 m, and on openings from stairwells into cellars, lofts, workshops, stores (T 30).",
+   "is_": [
+    "楼梯间与每层走廊之间的门。",
+    "40 m 长的办公走廊中间那道分段门。",
+    "楼梯间通往地下室的 T 30 门。"
+   ],
+   "is_not": [
+    "办公室房间门：一般没有自闭要求。",
+    "常开的门，没有接火灾报警自动关闭：不满足“自闭”。"
+   ],
+   "ifc": "IFC 有 Pset_DoorCommon.SelfClosing 和 SmokeStop，但 34,966 扇门里只有 88 扇填了 SelfClosing。门的位置可以推（一侧是楼梯间、另一侧是走廊），门本身是否自闭推不出来，只能看属性或类型名。",
+   "scan_now": "现在的扫描不读 SelfClosing：R65 在最长走廊 > 30 m 时，只要模型里有一扇带 FireRating 或名字含 Rauch / smoke / Brandschutz / fire / T30 / T90 的门就判满足。",
+   "basis": [
+    {
+     "book_page": "517",
+     "page": "page_0529",
+     "quote": "Closures between stairways and corridors legally essential as escape routes and also for the division of legally essential corridors more than 30 m long must be self-closing and smoke-proof"
+    },
+    {
+     "book_page": "121",
+     "page": "page_0133",
+     "quote": "Any openings from stairwells into cellars, uninhabited roof spaces, workshops, shops, storerooms, and similar must be fitted with self-closing doors with a fire resistance rating of 30 minutes."
+    },
+    {
+     "book_page": "246",
+     "page": "page_0258",
+     "quote": "After 20 m, a smoke-proof self-closing door must be installed."
+    }
+   ]
+  },
+  {
+   "id": "combustibility",
+   "term": "材料的燃烧性能",
+   "term_en": "combustibility of building materials",
+   "rules": [
+    "R21"
+   ],
+   "definition": "建筑材料遇火时的表现，分为不燃（A1、A2）、难燃（B1）、可燃（B2）、易燃（B3）。混凝土、砖、石材、玻璃、矿物纤维是不燃 A1；木材是可燃 B2。1–3 级以外的建筑，非承重外墙必须用不燃材料，外墙饰面连同保温层和龙骨要难燃。",
+   "definition_en": "How a material behaves in fire: non-combustible (A1, A2), flame-resistant (B1), normally flammable (B2), readily flammable (B3). Concrete, brick, stone, glass, mineral fibre are A1; timber is B2. Outside classes 1–3, non-load-bearing external walls must be non-combustible.",
+   "is_": [
+    "钢筋混凝土外墙 → A1 不燃。",
+    "砖砌外墙 → A1 不燃。",
+    "岩棉外保温 → A1 或 A2。"
+   ],
+   "is_not": [
+    "木框架外墙、木饰面 → B2 可燃。",
+    "EPS 聚苯外保温 → 通常 B1，要看产品认证。",
+    "材料名只写“Default Wall”“Generic 200 mm” → 无法判断。"
+   ],
+   "ifc": "材料名在 99% 的墙上都有，但 IFC 不带燃烧等级。要靠材料名对照表推（Beton / concrete → A1，Holz / timber → B2），德语、英语、厂商名混用，未知名称只能判缺数据。",
+   "scan_now": "现在的扫描按材料名关键词把外墙分成混凝土、砌体、木三类，纯木外墙判不满足，其余判满足，不看建筑等级。",
+   "basis": [
+    {
+     "book_page": "512",
+     "page": "page_0524",
+     "quote": "and associated building materials, divided, according to their fire behaviour, into non-combustible, flame-resistant, normally flammable and readily flammable."
+    },
+    {
+     "book_page": "514",
+     "page": "page_0526",
+     "quote": "mortar, concrete, reinforced and pre-stressed concrete, blocks and building boards of mineral composition | A1"
+    },
+    {
+     "book_page": "514",
+     "page": "page_0526",
+     "quote": "External wall claddings, including insulation and support construction, have to be made of flame-resistant materials."
+    }
+   ]
+  },
+  {
+   "id": "occupants",
+   "term": "使用人数",
+   "term_en": "number of occupants",
+   "rules": [
+    "R43",
+    "R83"
+   ],
+   "definition": "同一时间在一个房间、一层或一栋楼里的人数。出口和疏散路线的宽度按它算（每 150 人 1.0 m），会议厅、讲演厅的容积也按它算（每人多少 m³）。对有固定座位的厅，人数 = 座位数；对办公楼，大致等于工位数加访客。",
+   "definition_en": "How many people are present at once in a room, storey or building. Exit and escape-route widths are sized by it (1.0 m per 150 people), and so is hall volume per person. Fixed seating: seats; offices: roughly workplaces plus visitors.",
+   "is_": [
+    "200 座的报告厅 → 200 人，出口总宽至少 200 ÷ 150 × 1.0 ≈ 1.34 m。",
+    "每层 40 个工位的办公楼层 → 约 40 人加访客。",
+    "120 座的餐厅 → 120 位客人加员工。"
+   ],
+   "is_not": [
+    "房间面积 ÷ 某个默认指标得到的数：只能作估计，不是模型里的事实。",
+    "没有家具的会议室：座位数不知道，人数判不出来。"
+   ],
+   "ifc": "IFC 有 Pset_SpaceOccupancyRequirements（OccupancyNumber 等），但只有 1 个模型、55 个房间填了。只能用家具数推：椅子数 ≈ 座位，桌子数 ≈ 工位。",
+   "scan_now": "现在的扫描：R43 不用人数，只看外门的门型和数量；R83 用房间里的椅子数当座位数。",
+   "basis": [
+    {
+     "book_page": "175",
+     "page": "page_0187",
+     "quote": "Emergency exits 1.0 m wide per 150 people using them."
+    },
+    {
+     "book_page": "194",
+     "page": "page_0206",
+     "quote": "Escape routes must have a clear width of min. 1.00 m/150 people"
+    },
+    {
+     "book_page": "483",
+     "page": "page_0495",
+     "quote": "Guideline values are 4 m³/person for speech and 10 m³/person for (concert) music."
+    }
+   ]
+  },
+  {
+   "id": "hall_use",
+   "term": "厅的用途：讲话还是音乐",
+   "term_en": "hall use: speech or music",
+   "rules": [
+    "R83"
+   ],
+   "definition": "一个厅主要用来听讲话（报告、会议、授课）还是听音乐。两者对房间的要求相反：讲话要清晰，混响短，每人约 4 m³；音乐要丰满，混响长，每人约 10 m³。多功能厅按主要用途定，或按可调声学设计。",
+   "definition_en": "Whether a hall is mainly for speech (lectures, meetings) or music. Speech wants short reverberation, about 4 m³ per person; music wants long reverberation, about 10 m³ per person. Multi-purpose halls follow their main use.",
+   "is_": [
+    "公司会议室、报告厅、教室 → 讲话。",
+    "音乐厅、排练厅 → 音乐。"
+   ],
+   "is_not": [
+    "从房间名“Saal”“Halle”“Hall”看不出用途：可能是体育馆、展厅、多功能厅。",
+    "音乐厅兼作会议：书中说也可以，但设计基准仍是音乐。"
+   ],
+   "ifc": "IFC 没有声学用途属性。只能从房间名（Konferenz、meeting、lecture → 讲话；concert、music、Probe → 音乐）或任务书判断。",
+   "scan_now": "现在的扫描把会议室和集会厅都按讲话 4 m³ / 人判，没有区分音乐厅。",
+   "basis": [
+    {
+     "book_page": "483",
+     "page": "page_0495",
+     "quote": "Guideline values are 4 m³/person for speech and 10 m³/person for (concert) music. If the volume is too small, this allows too little reverberation."
+    },
+    {
+     "book_page": "482",
+     "page": "page_0494",
+     "quote": "Because rooms intended for music should be designed for a longer reverberation time, they are normally regarded as less critical with regard to echoes."
+    },
+    {
+     "book_page": "219",
+     "page": "page_0231",
+     "quote": "Intended for musical performances, but other uses are also possible (congresses, lectures etc.)"
+    }
+   ]
+  },
+  {
+   "id": "slab_type",
+   "term": "楼板类型",
+   "term_en": "slab type",
+   "rules": [
+    "R47"
+   ],
+   "definition": "钢筋混凝土楼板的结构形式，决定它能跨多远：实心板 2.5–5.5 m，肋形板 5.0–7.5 m，两者主梁间距最多 12.5 m；预应力板可以跨到 25 m。办公楼的楼面活荷载一般按 5 kN/m² 加 2 kN/m² 找平层考虑。",
+   "definition_en": "The structural form of a concrete slab, which sets its span: solid 2.5–5.5 m, ribbed 5.0–7.5 m (main beams ≤ 12.5 m apart), pre-stressed up to 25 m. Office floors: 5 kN/m² plus 2 kN/m² for screed.",
+   "is_": [
+    "20 cm 实心钢筋混凝土板，柱距 5.4 m → 实心板范围内。",
+    "下面带肋的楼板，跨 7.2 m → 肋形板。",
+    "跨 16 m 的大空间楼板 → 只能是预应力板或钢结构。"
+   ],
+   "is_not": [
+    "只知道楼板是混凝土、厚 30 cm：分不出是实心、肋形还是预应力。",
+    "钢梁 + 压型钢板组合楼板：不在这三种钢筋混凝土板型里。"
+   ],
+   "ifc": "IFC 的 IfcSlab 有材料层和厚度，材料在 95% 的楼板上都有，能分出混凝土还是钢 / 木；但实心、肋形、预应力 IFC 不区分，只能看类型名（Rippendecke、ribbed、Spannbeton）。跨度可以从柱或承重墙间距推。",
+   "scan_now": "现在的扫描 R47 只标出“办公楼有楼板，情形存在”，不判满足或不满足。",
+   "basis": [
+    {
+     "book_page": "245",
+     "page": "page_0257",
+     "quote": "Solid reinforced concrete slabs span 2.5–5.5 m, ribbed slabs 5.0–7.5 m, both with a maximum 12.5 m between main beams. Pre-stressed concrete can span up to 25 m with only 0.75 m structural depth"
+    },
+    {
+     "book_page": "243",
+     "page": "page_0255",
+     "quote": "normal 5 KN/m², additional 2 KN/m² for screed (8 cm for floor duct and supply connections)"
+    }
+   ]
+  },
+  {
+   "id": "insulating_glazing",
+   "term": "中空玻璃 / 双层玻璃",
+   "term_en": "insulating or double glazing",
+   "rules": [
+    "R44"
+   ],
+   "definition": "两层或更多层玻璃之间隔一层空气或惰性气体的玻璃。双层玻璃单元由两片玻璃在边缘用气密的间隔条连接而成；三层玻璃更好。采暖房间的外窗至少要用这种玻璃。保温效果用 U 值衡量，新建建筑的窗 U 值上限：住宅及 > 19 °C 的区域 1.30，12–19 °C 的区域 1.90 W/(m²·K)。",
+   "definition_en": "Two or more panes separated by air or gas, sealed at the edge by a spacer; triple glazing is better. Required at least for external windows of heated rooms. Performance is the U-value: new windows ≤ 1.30 (housing, > 19 °C) or 1.90 (12–19 °C).",
+   "is_": [
+    "4-16-4 中空玻璃，充氩气，U ≈ 1.1。",
+    "三层玻璃，U ≈ 0.7。",
+    "两扇窗扇前后叠合的“双层窗”。"
+   ],
+   "is_not": [
+    "单层玻璃，U ≈ 5.8。",
+    "车库、不采暖楼梯间的单层玻璃窗：不在要求范围内。"
+   ],
+   "ifc": "IFC 有 Pset_WindowCommon.ThermalTransmittance（U 值）和 GlazingAreaFraction，35,461 扇窗里约三成填了 U 值。玻璃层数可能写在材料或类型名里（Isolierverglasung、Zweifach、double）。",
+   "scan_now": "现在的扫描读 U 值，U ≤ 3.0 视为至少双层玻璃；没有 U 值的窗判缺数据，不看材料名。",
+   "basis": [
+    {
+     "book_page": "99",
+     "page": "page_0111",
+     "quote": "External windows and French windows of heated rooms must be constructed with at least insulating or double glazing."
+    },
+    {
+     "book_page": "105",
+     "page": "page_0117",
+     "quote": "Double-glazed units normally consist of two panes. These are connected at the edge with an air-tight and gas-tight spacer."
+    },
+    {
+     "book_page": "99",
+     "page": "page_0111",
+     "quote": "2a | external windows, French windows | 1.30 2) | 1.90 2)"
+    }
+   ]
+  },
+  {
+   "id": "insulation_material",
+   "term": "保温层与高保温材料",
+   "term_en": "insulation layer and high-insulation material",
+   "rules": [
+    "R95",
+    "R08"
+   ],
+   "definition": "保温层是专门用来减少传热的材料层，例如矿棉、聚苯板、木纤维板。高保温材料是本身就保温好的砌块，例如加气混凝土砌块、多孔砖、轻骨料混凝土。混凝土外墙本身不保温，必须加保温层；单层砌体外墙要么用高保温砌块，要么也加保温层。",
+   "definition_en": "An insulation layer is a layer made to cut heat flow (mineral wool, EPS, wood fibre). A high-insulation material insulates by itself (aerated blocks, porous brick, lightweight concrete). Concrete external walls need an added layer; single-leaf masonry needs high-insulation blocks or an added layer.",
+   "is_": [
+    "混凝土墙 + 16 cm 外保温（ETICS）。",
+    "36.5 cm 加气混凝土砌块单层外墙。",
+    "夹心墙：内叶砌体 + 保温层 + 空气层 + 外叶砖。"
+   ],
+   "is_not": [
+    "普通实心砖或灰砂砖单层外墙，没有保温层。",
+    "20 cm 混凝土外墙，只有内外抹灰。",
+    "材料层叫“Default Wall”“Basic Wall 300”：看不出有没有保温。"
+   ],
+   "ifc": "IFC 有材料层（IfcMaterialLayerSet），99% 的墙都带材料名，但没有导热系数，也不标哪一层是保温层。要靠材料名推：Dämmung、insulation、Mineralwolle、EPS → 保温层；Porenbeton、Ytong、aerated、Poroton → 高保温砌块。",
+   "scan_now": "现在的扫描按材料名关键词判断：R08 看混凝土外墙有没有保温层；R95 看单层砌体外墙的材料名是否属于高保温砌块，不属于判缺数据。",
+   "basis": [
+    {
+     "book_page": "78",
+     "page": "page_0090",
+     "quote": "Solid concrete walls can be used as external walls only with an additional thermal insulation layer."
+    },
+    {
+     "book_page": "75",
+     "page": "page_0087",
+     "quote": "can only be built with materials with high thermal insulation value (e.g. aerated blocks) and special thermally insulated mortars and plasters."
+    },
+    {
+     "book_page": "75",
+     "page": "page_0087",
+     "quote": "Single-leaf walls with additional insulation layers → ③ – ⑥ (external, internal insulation → Building physics, p. 471 ff.) are therefore a common alternative."
+    }
+   ]
+  },
+  {
+   "id": "door_clear_width",
+   "term": "门的净宽与洞口宽度",
+   "term_en": "clear opening width vs. wall opening",
+   "rules": [
+    "R07",
+    "R42"
+   ],
+   "definition": "门洞宽度是墙上留的洞，按 125 mm 的模数，例如 875、1000 mm；净宽是门扇开到 90° 后门框之间人真正能通过的宽度，要扣掉门框和门扇厚度，通常比洞口小 3–5 cm。无障碍的 0.90 m、最小通行宽度 55 cm 都指净宽。",
+   "definition_en": "The wall opening is the hole in the wall on a 125 mm module (875, 1000 mm); the clear width is what a person can pass between the frames with the leaf at 90°, typically 3–5 cm less. Accessibility (0.90 m) and the 55 cm minimum refer to clear width.",
+   "is_": [
+    "洞口 875 mm 的标准门：净宽约 841 mm，达不到无障碍 0.90 m。",
+    "洞口 1000 mm 的门：净宽约 966 mm，满足 0.90 m。"
+   ],
+   "is_not": [
+    "IFC 里 OverallWidth = 0.90 m 的门：这通常是名义宽度或洞口宽度，净宽可能只有 0.86 m。",
+    "双扇门两扇的总宽：无障碍要求看的是常用的那一扇能开出的净宽。"
+   ],
+   "ifc": "IFC 的 IfcDoor 有 OverallWidth / OverallHeight，指的是洞口或门的外框尺寸。净宽要扣掉门框（IfcDoorLiningProperties 的厚度），而门框参数学生模型基本没有。实际做法是按 DIN 18100 表从洞口宽度推净宽。",
+   "scan_now": "现在的扫描用 OverallWidth 当净宽：R07 要求 ≥ 0.885 m；R42 看 OverallWidth 是否接近 125 mm 的整数倍。",
+   "basis": [
+    {
+     "book_page": "114",
+     "page": "page_0126",
+     "quote": "In order to determine the door width, the frame detail has to be taken into account in the calculation of the structural opening"
+    },
+    {
+     "book_page": "114",
+     "page": "page_0126",
+     "quote": "4 | 875 | 2000 | 860 | 1985 | 834 | 1972 | 841 | 1983"
+    },
+    {
+     "book_page": "114",
+     "page": "page_0126",
+     "quote": "5 | 1000 | 2000 | 985 | 1985 | 959 | 1972 | 966 | 1983"
+    },
+    {
+     "book_page": "113",
+     "page": "page_0125",
+     "quote": "Minimum clear width for walking through is 55 cm."
+    }
+   ]
+  }
+ ]
+}

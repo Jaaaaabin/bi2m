@@ -1,0 +1,1588 @@
+{
+  "model": "0002.ifc",
+  "fileKey": "7f1323ec04b84cce",
+  "elements": [
+    {
+      "guid": "12auMDrW153PHjVFo$Zdk7",
+      "step": 9402,
+      "ifcClass": "IfcDoor",
+      "label": "门 01 · 幕墙门",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "Türen : TU Fassade - 1-flg-Drehflügel : GG - Türe 10 mm Holz",
+        "门框内宽": "待核实",
+        "门框处净开口高度": "待核实",
+        "结构门洞宽 × 高": "不适用",
+        "构件外包宽 × 高": "955 × 2050 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "现有证据支持对外门。",
+          "result": "本项检查室内门洞。",
+          "context": [
+            "12auMDrW153PHjVFo$Zdxz",
+            "12auMDrW153PHjVFo$Zdk0",
+            "12auMDrW153PHjVFo$Zdk6",
+            "0JWBkGs5r89xU5It_O$pWP",
+            "1D9sIlb3f45xpDWerndsWv",
+            "1D9sIlb3f45xpDWerndsWu",
+            "2VXP$qtBj5DRPDW1VCLNVU",
+            "2VXP$qtBj5DRPDW1VCLNVV",
+            "2VXP$qtBj5DRPDW1VCLNUw",
+            "2VXP$qtBj5DRPDW1VCLNUx",
+            "2VXP$qtBj5DRPDW1VCLNUu",
+            "12auMDrW153PHjVFo$ZdXQ",
+            "12auMDrW153PHjVFo$ZdXP",
+            "12auMDrW153PHjVFo$ZdXO",
+            "12auMDrW153PHjVFo$ZdWr",
+            "12auMDrW153PHjVFo$ZdWq"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "幕墙门未关联独立的结构门洞。",
+          "result": "本项检查墙体门洞模数。",
+          "context": [
+            "12auMDrW153PHjVFo$Zdxz",
+            "12auMDrW153PHjVFo$Zdk0",
+            "12auMDrW153PHjVFo$Zdk6",
+            "0JWBkGs5r89xU5It_O$pWP",
+            "1D9sIlb3f45xpDWerndsWv",
+            "1D9sIlb3f45xpDWerndsWu",
+            "2VXP$qtBj5DRPDW1VCLNVU",
+            "2VXP$qtBj5DRPDW1VCLNVV",
+            "2VXP$qtBj5DRPDW1VCLNUw",
+            "2VXP$qtBj5DRPDW1VCLNUx",
+            "2VXP$qtBj5DRPDW1VCLNUu",
+            "12auMDrW153PHjVFo$ZdXQ",
+            "12auMDrW153PHjVFo$ZdXP",
+            "12auMDrW153PHjVFo$ZdXO",
+            "12auMDrW153PHjVFo$ZdWr",
+            "12auMDrW153PHjVFo$ZdWq"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D09",
+          "status": "unknown",
+          "role": "幕墙外门候选",
+          "evidence": "外立面门 Türen : TU Fassade - 1-flg-Drehflügel : GG - Türe 10 mm Holz 由 IfcRelAggregates 挂在幕墙 #7748 下。门的 IsExternal 为 false，宿主为 true。空间图推导邻接为 Büro。",
+          "result": "构件外包宽高 955 × 2050 mm。公众使用情况、门框内宽、室外连续无台阶路线和门前活动区待确认。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne",
+            "12auMDrW153PHjVFo$Zdxz",
+            "12auMDrW153PHjVFo$Zdk0",
+            "12auMDrW153PHjVFo$Zdk6",
+            "0JWBkGs5r89xU5It_O$pWP",
+            "1D9sIlb3f45xpDWerndsWv",
+            "1D9sIlb3f45xpDWerndsWu",
+            "2VXP$qtBj5DRPDW1VCLNVU",
+            "2VXP$qtBj5DRPDW1VCLNVV",
+            "2VXP$qtBj5DRPDW1VCLNUw",
+            "2VXP$qtBj5DRPDW1VCLNUx",
+            "2VXP$qtBj5DRPDW1VCLNUu",
+            "12auMDrW153PHjVFo$ZdXQ",
+            "12auMDrW153PHjVFo$ZdXP",
+            "12auMDrW153PHjVFo$ZdXO",
+            "12auMDrW153PHjVFo$ZdWr",
+            "12auMDrW153PHjVFo$ZdWq"
+          ],
+          "measurements": {
+            "构件外包宽 (mm)": 955,
+            "构件外包高 (mm)": 2050
+          }
+        }
+      ]
+    },
+    {
+      "guid": "12auMDrW153PHjVFo$ZcMZ",
+      "step": 20939,
+      "ifcClass": "IfcDoor",
+      "label": "门 02 · 幕墙门",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "Türen : TU Fassade - 1-flg-Drehflügel : GG - Türe 10 mm",
+        "门框内宽": "待核实",
+        "门框处净开口高度": "待核实",
+        "结构门洞宽 × 高": "不适用",
+        "构件外包宽 × 高": "955 × 2050 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "现有证据支持对外门。",
+          "result": "本项检查室内门洞。",
+          "context": [
+            "12auMDrW153PHjVFo$ZdwI",
+            "12auMDrW153PHjVFo$ZcMy",
+            "12auMDrW153PHjVFo$ZcMY",
+            "2VXP$qtBj5DRPDW1VCLNbC",
+            "1D9sIlb3f45xpDWerndt8i",
+            "1D9sIlb3f45xpDWerndt8h",
+            "1D9sIlb3f45xpDWerndtbu",
+            "1D9sIlb3f45xpDWerndtbd",
+            "1D9sIlb3f45xpDWerndtbe",
+            "1D9sIlb3f45xpDWerndtbN",
+            "1D9sIlb3f45xpDWerndtbM",
+            "12auMDrW153PHjVFo$ZcM5",
+            "12auMDrW153PHjVFo$ZcM4",
+            "12auMDrW153PHjVFo$ZcMB",
+            "12auMDrW153PHjVFo$Zdfw",
+            "12auMDrW153PHjVFo$Zdfv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "na",
+          "role": "幕墙外门候选",
+          "evidence": "幕墙门未关联独立的结构门洞。",
+          "result": "本项检查墙体门洞模数。",
+          "context": [
+            "12auMDrW153PHjVFo$ZdwI",
+            "12auMDrW153PHjVFo$ZcMy",
+            "12auMDrW153PHjVFo$ZcMY",
+            "2VXP$qtBj5DRPDW1VCLNbC",
+            "1D9sIlb3f45xpDWerndt8i",
+            "1D9sIlb3f45xpDWerndt8h",
+            "1D9sIlb3f45xpDWerndtbu",
+            "1D9sIlb3f45xpDWerndtbd",
+            "1D9sIlb3f45xpDWerndtbe",
+            "1D9sIlb3f45xpDWerndtbN",
+            "1D9sIlb3f45xpDWerndtbM",
+            "12auMDrW153PHjVFo$ZcM5",
+            "12auMDrW153PHjVFo$ZcM4",
+            "12auMDrW153PHjVFo$ZcMB",
+            "12auMDrW153PHjVFo$Zdfw",
+            "12auMDrW153PHjVFo$Zdfv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D09",
+          "status": "unknown",
+          "role": "幕墙外门候选",
+          "evidence": "外立面门 Türen : TU Fassade - 1-flg-Drehflügel : GG - Türe 10 mm 由 IfcRelAggregates 挂在幕墙 #19629 下。门的 IsExternal 为 false，宿主为 true。空间图推导邻接为 Büro。",
+          "result": "构件外包宽高 955 × 2050 mm。公众使用情况、门框内宽、室外连续无台阶路线和门前活动区待确认。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nk",
+            "12auMDrW153PHjVFo$ZdwI",
+            "12auMDrW153PHjVFo$ZcMy",
+            "12auMDrW153PHjVFo$ZcMY",
+            "2VXP$qtBj5DRPDW1VCLNbC",
+            "1D9sIlb3f45xpDWerndt8i",
+            "1D9sIlb3f45xpDWerndt8h",
+            "1D9sIlb3f45xpDWerndtbu",
+            "1D9sIlb3f45xpDWerndtbd",
+            "1D9sIlb3f45xpDWerndtbe",
+            "1D9sIlb3f45xpDWerndtbN",
+            "1D9sIlb3f45xpDWerndtbM",
+            "12auMDrW153PHjVFo$ZcM5",
+            "12auMDrW153PHjVFo$ZcM4",
+            "12auMDrW153PHjVFo$ZcMB",
+            "12auMDrW153PHjVFo$Zdfw",
+            "12auMDrW153PHjVFo$Zdfv"
+          ],
+          "measurements": {
+            "构件外包宽 (mm)": 955,
+            "构件外包高 (mm)": 2050
+          }
+        }
+      ]
+    },
+    {
+      "guid": "3yfXkG6zfFfeRaivXB8m3f",
+      "step": 56518,
+      "ifcClass": "IfcDoor",
+      "label": "门 03",
+      "storey": "Level 1",
+      "parameters": {
+        "构件名称": "Türen : TU DF 2 - Rahmenstock flächenbündig : DL - 1600 x 2000",
+        "门框内宽": "1600 mm",
+        "门框处净开口高度": "2000 mm",
+        "结构门洞宽 × 高": "1690 × 2225 mm",
+        "构件外包宽 × 高": "1690 × 2045 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne",
+            "34fQX15s1CPPwUjfQib_nj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne",
+            "34fQX15s1CPPwUjfQib_nj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne",
+            "34fQX15s1CPPwUjfQib_nj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne",
+            "34fQX15s1CPPwUjfQib_nj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne",
+            "34fQX15s1CPPwUjfQib_nj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne",
+            "34fQX15s1CPPwUjfQib_nj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne",
+            "34fQX15s1CPPwUjfQib_nj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "1PRQHoZhz0leGFZefa$NMy"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #74112，几何宽高 1690 × 2225 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "1PRQHoZhz0leGFZefa$NMy"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1690,
+            "结构门洞高 (mm)": 2225
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对公众可用的无障碍入口。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_ne",
+            "34fQX15s1CPPwUjfQib_nj"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "3yfXkG6zfFfeRaivXB8m6T",
+      "step": 57107,
+      "ifcClass": "IfcDoor",
+      "label": "门 04",
+      "storey": "Level 1",
+      "parameters": {
+        "构件名称": "Türen : TU DF 2 - Rahmenstock flächenbündig : DL - 1600 x 2000",
+        "门框内宽": "1600 mm",
+        "门框处净开口高度": "2000 mm",
+        "结构门洞宽 × 高": "1690 × 2245 mm",
+        "构件外包宽 × 高": "1690 × 2045 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nj",
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nj",
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nj",
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nj",
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nj",
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nj",
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nj",
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "1PRQHoZhz0leGFZefa$NGr"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #74132，几何宽高 1690 × 2245 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "1PRQHoZhz0leGFZefa$NGr"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1690,
+            "结构门洞高 (mm)": 2245
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对公众可用的无障碍入口。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nj",
+            "34fQX15s1CPPwUjfQib_nk"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "3yfXkG6zfFfeRaivXB8m5D",
+      "step": 57126,
+      "ifcClass": "IfcDoor",
+      "label": "门 05",
+      "storey": "Level 5",
+      "parameters": {
+        "构件名称": "Türen : TU DF 2 - Rahmenstock flächenbündig : DL - 1600 x 2000",
+        "门框内宽": "1600 mm",
+        "门框处净开口高度": "2000 mm",
+        "结构门洞宽 × 高": "1690 × 2245 mm",
+        "构件外包宽 × 高": "1690 × 2045 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nq",
+            "34fQX15s1CPPwUjfQib_nu"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nq",
+            "34fQX15s1CPPwUjfQib_nu"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nq",
+            "34fQX15s1CPPwUjfQib_nu"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nq",
+            "34fQX15s1CPPwUjfQib_nu"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nq",
+            "34fQX15s1CPPwUjfQib_nu"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nq",
+            "34fQX15s1CPPwUjfQib_nu"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nq",
+            "34fQX15s1CPPwUjfQib_nu"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "1PRQHoZhz0leGFZefa$N8R"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #74400，几何宽高 1690 × 2245 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "1PRQHoZhz0leGFZefa$N8R"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1690,
+            "结构门洞高 (mm)": 2245
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对公众可用的无障碍入口。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nq",
+            "34fQX15s1CPPwUjfQib_nu"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "3yfXkG6zfFfeRaivXB8m4P",
+      "step": 57713,
+      "ifcClass": "IfcDoor",
+      "label": "门 06",
+      "storey": "Level 5",
+      "parameters": {
+        "构件名称": "Türen : TU DF 2 - Rahmenstock flächenbündig : DL - 1600 x 2000",
+        "门框内宽": "1600 mm",
+        "门框处净开口高度": "2000 mm",
+        "结构门洞宽 × 高": "1690 × 2245 mm",
+        "构件外包宽 × 高": "1690 × 2045 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nu",
+            "34fQX15s1CPPwUjfQib_nz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nu",
+            "34fQX15s1CPPwUjfQib_nz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nu",
+            "34fQX15s1CPPwUjfQib_nz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nu",
+            "34fQX15s1CPPwUjfQib_nz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nu",
+            "34fQX15s1CPPwUjfQib_nz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nu",
+            "34fQX15s1CPPwUjfQib_nz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "模型内已命名空间均为办公室。空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nu",
+            "34fQX15s1CPPwUjfQib_nz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "1PRQHoZhz0leGFZefa$N8O"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #74420，几何宽高 1690 × 2245 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "1PRQHoZhz0leGFZefa$N8O"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1690,
+            "结构门洞高 (mm)": 2245
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公区内部双扇门",
+          "evidence": "空间图推导邻接为 Büro、Büro。",
+          "result": "本项针对公众可用的无障碍入口。",
+          "context": [
+            "34fQX15s1CPPwUjfQib_nu",
+            "34fQX15s1CPPwUjfQib_nz"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "1WjVLaAxj0vPnoZgft_Xgn",
+      "step": 54150,
+      "ifcClass": "IfcStair",
+      "label": "楼梯 01",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "Treppen : Betonfertigteil-Treppe : Treppe",
+        "梯段数量": "1",
+        "踏步数（逐梯段）": "15 级（IFC）",
+        "踏步高度（逐梯段）": "200 mm（IFC 标称）",
+        "踏步进深（逐梯段）": "235 mm（IFC 标称）",
+        "梯段几何宽（外包）": "2000 mm",
+        "梯段几何总升高": "3000 mm",
+        "连接楼层": "待核实",
+        "楼层标高差（逐层）": "待核实",
+        "IFC 聚合平台数": "0"
+      },
+      "checks": [
+        {
+          "id": "S02d",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #54403。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若按必要楼梯第 4 行，踏高 200 mm 超出 190 mm，进深 235 mm 小于 260 mm。有效净宽及短踏步前缘构造待核实。",
+          "context": [
+            "1WjVLaAxj0vPnoZgft_XjC",
+            "1WjVLaAxj0vPnoZgft_Xj8",
+            "1shOuL5J11fhZ_YbJaeDqN",
+            "3QyJ76yPbBawvfLvwPO3lI",
+            "1shOuL5J11fhZ_YbJaeDhr"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S02e",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #54403。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若确认为附加楼梯，踏高 200 mm、进深 235 mm 在表列范围内。有效净宽及短踏步前缘构造待核实。",
+          "context": [
+            "1WjVLaAxj0vPnoZgft_XjC",
+            "1WjVLaAxj0vPnoZgft_Xj8"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S04a",
+          "status": "pass",
+          "role": "室内直行梯段",
+          "evidence": "IfcStair 聚合到梯段 #54403。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "按踏步尺寸计算 2r + t = 635 mm，落在 590–650 mm。",
+          "context": [],
+          "measurements": {
+            "直行踏步 2r + t (mm)": [
+              635
+            ]
+          }
+        },
+        {
+          "id": "S04b",
+          "status": "na",
+          "role": "室内楼梯",
+          "evidence": "IfcStair 的 IsExternal 为 false。",
+          "result": "本项针对室外楼梯。",
+          "context": [],
+          "measurements": {}
+        },
+        {
+          "id": "S05a",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #54403。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若按必要楼梯核对，模型记录的 15 级在 3–18 级参考范围内。",
+          "context": [
+            "1WjVLaAxj0vPnoZgft_XjC",
+            "1WjVLaAxj0vPnoZgft_Xj8"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S05b",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #54403。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若属必要楼梯，3000 mm 的建模梯段升高触发 2750 mm 的平台条件。模型只有一个连续梯段，未见聚合的中间平台。另建平台和净宽待核实。",
+          "context": [
+            "1shOuL5J11fhZ_YbJaeDqN",
+            "3QyJ76yPbBawvfLvwPO3lI",
+            "1shOuL5J11fhZ_YbJaeDhr"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S05c",
+          "status": "unknown",
+          "role": "平台待确认",
+          "evidence": "楼梯聚合中未找到独立的中间平台。",
+          "result": "需先定位平台并确认行走方向，再检查平台长度。",
+          "context": [
+            "1shOuL5J11fhZ_YbJaeDqN",
+            "3QyJ76yPbBawvfLvwPO3lI",
+            "1shOuL5J11fhZ_YbJaeDhr"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S06a",
+          "status": "unknown",
+          "role": "梯段上方净空",
+          "evidence": "在 30 个踏面采样点向上检查邻近楼板、梁、屋面和饰面。",
+          "result": "采样点上方 2000 mm 内未命中候选障碍。整个通行带的最小净高仍待核实。",
+          "context": [
+            "1shOuL5J11fhZ_YbJaeDqN",
+            "3QyJ76yPbBawvfLvwPO3lI",
+            "1shOuL5J11fhZ_YbJaeDhr"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S06b",
+          "status": "unknown",
+          "role": "梯段扶手",
+          "evidence": "IFC 聚合关系记录了 2 段栏杆。IfcStair 聚合到梯段 #54403。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "该梯段不属于免设情形。栏杆上的可抓握扶手及其相对踏步前缘高度待核实。",
+          "context": [
+            "1WjVLaAxj0vPnoZgft_XjC",
+            "1WjVLaAxj0vPnoZgft_Xj8"
+          ],
+          "measurements": {}
+        }
+      ],
+      "geometryGuids": [
+        "1WjVLaAxj0vPnoZgft_XiX"
+      ]
+    },
+    {
+      "guid": "02HFHo4_b5Mw4OxjP8VLry",
+      "step": 54457,
+      "ifcClass": "IfcStair",
+      "label": "楼梯 02",
+      "storey": "Level 4",
+      "parameters": {
+        "构件名称": "Treppen : Betonfertigteil-Treppe : Treppe",
+        "梯段数量": "1",
+        "踏步数（逐梯段）": "15 级（IFC）",
+        "踏步高度（逐梯段）": "200 mm（IFC 标称）",
+        "踏步进深（逐梯段）": "235 mm（IFC 标称）",
+        "梯段几何宽（外包）": "2000 mm",
+        "梯段几何总升高": "3000 mm",
+        "连接楼层": "待核实",
+        "楼层标高差（逐层）": "待核实",
+        "IFC 聚合平台数": "0"
+      },
+      "checks": [
+        {
+          "id": "S02d",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #54875。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若按必要楼梯第 4 行，踏高 200 mm 超出 190 mm，进深 235 mm 小于 260 mm。有效净宽及短踏步前缘构造待核实。",
+          "context": [
+            "02HFHo4_b5Mw4OxjP8VLq1",
+            "02HFHo4_b5Mw4OxjP8VLq5",
+            "2Ee7sMIwL1OuEM_KyWP$P5",
+            "0PdA78EZ12bhwOxWydzJgN"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S02e",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #54875。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若确认为附加楼梯，踏高 200 mm、进深 235 mm 在表列范围内。有效净宽及短踏步前缘构造待核实。",
+          "context": [
+            "02HFHo4_b5Mw4OxjP8VLq1",
+            "02HFHo4_b5Mw4OxjP8VLq5"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S04a",
+          "status": "pass",
+          "role": "室内直行梯段",
+          "evidence": "IfcStair 聚合到梯段 #54875。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "按踏步尺寸计算 2r + t = 635 mm，落在 590–650 mm。",
+          "context": [],
+          "measurements": {
+            "直行踏步 2r + t (mm)": [
+              635
+            ]
+          }
+        },
+        {
+          "id": "S04b",
+          "status": "na",
+          "role": "室内楼梯",
+          "evidence": "IfcStair 的 IsExternal 为 false。",
+          "result": "本项针对室外楼梯。",
+          "context": [],
+          "measurements": {}
+        },
+        {
+          "id": "S05a",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #54875。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若按必要楼梯核对，模型记录的 15 级在 3–18 级参考范围内。",
+          "context": [
+            "02HFHo4_b5Mw4OxjP8VLq1",
+            "02HFHo4_b5Mw4OxjP8VLq5"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S05b",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #54875。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若属必要楼梯，3000 mm 的建模梯段升高触发 2750 mm 的平台条件。模型只有一个连续梯段，未见聚合的中间平台。另建平台和净宽待核实。",
+          "context": [
+            "2Ee7sMIwL1OuEM_KyWP$P5",
+            "0PdA78EZ12bhwOxWydzJgN"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S05c",
+          "status": "unknown",
+          "role": "平台待确认",
+          "evidence": "楼梯聚合中未找到独立的中间平台。",
+          "result": "需先定位平台并确认行走方向，再检查平台长度。",
+          "context": [
+            "2Ee7sMIwL1OuEM_KyWP$P5",
+            "0PdA78EZ12bhwOxWydzJgN"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S06a",
+          "status": "unknown",
+          "role": "梯段上方净空",
+          "evidence": "在 30 个踏面采样点向上检查邻近楼板、梁、屋面和饰面。",
+          "result": "采样点上方 2000 mm 内未命中候选障碍。整个通行带的最小净高仍待核实。",
+          "context": [
+            "2Ee7sMIwL1OuEM_KyWP$P5",
+            "0PdA78EZ12bhwOxWydzJgN"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S06b",
+          "status": "unknown",
+          "role": "梯段扶手",
+          "evidence": "IFC 聚合关系记录了 2 段栏杆。IfcStair 聚合到梯段 #54875。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "该梯段不属于免设情形。栏杆上的可抓握扶手及其相对踏步前缘高度待核实。",
+          "context": [
+            "02HFHo4_b5Mw4OxjP8VLq1",
+            "02HFHo4_b5Mw4OxjP8VLq5"
+          ],
+          "measurements": {}
+        }
+      ],
+      "geometryGuids": [
+        "02HFHo4_b5Mw4OxjP8VLr$"
+      ]
+    },
+    {
+      "guid": "0BdqoQ2KPCeR1AOFQbUR8i",
+      "step": 66593,
+      "ifcClass": "IfcStair",
+      "label": "楼梯 03",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "Treppen : Betonfertigteil-Treppe : Treppe",
+        "梯段数量": "1",
+        "踏步数（逐梯段）": "15 级（IFC）",
+        "踏步高度（逐梯段）": "200 mm（IFC 标称）",
+        "踏步进深（逐梯段）": "235 mm（IFC 标称）",
+        "梯段几何宽（外包）": "2000 mm",
+        "梯段几何总升高": "3000 mm",
+        "连接楼层": "待核实",
+        "楼层标高差（逐层）": "待核实",
+        "IFC 聚合平台数": "0"
+      },
+      "checks": [
+        {
+          "id": "S02d",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #66843。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若按必要楼梯第 4 行，踏高 200 mm 超出 190 mm，进深 235 mm 小于 260 mm。有效净宽及短踏步前缘构造待核实。",
+          "context": [
+            "0BdqoQ2KPCeR1AOFQbUR8r",
+            "1shOuL5J11fhZ_YbJaeDqN",
+            "3QyJ76yPbBawvfLvwPO3lI",
+            "1shOuL5J11fhZ_YbJaeDdw"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S02e",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #66843。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若确认为附加楼梯，踏高 200 mm、进深 235 mm 在表列范围内。有效净宽及短踏步前缘构造待核实。",
+          "context": [
+            "0BdqoQ2KPCeR1AOFQbUR8r"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S04a",
+          "status": "pass",
+          "role": "室内直行梯段",
+          "evidence": "IfcStair 聚合到梯段 #66843。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "按踏步尺寸计算 2r + t = 635 mm，落在 590–650 mm。",
+          "context": [],
+          "measurements": {
+            "直行踏步 2r + t (mm)": [
+              635
+            ]
+          }
+        },
+        {
+          "id": "S04b",
+          "status": "na",
+          "role": "室内楼梯",
+          "evidence": "IfcStair 的 IsExternal 为 false。",
+          "result": "本项针对室外楼梯。",
+          "context": [],
+          "measurements": {}
+        },
+        {
+          "id": "S05a",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #66843。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若按必要楼梯核对，模型记录的 15 级在 3–18 级参考范围内。",
+          "context": [
+            "0BdqoQ2KPCeR1AOFQbUR8r"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S05b",
+          "status": "conditional",
+          "role": "办公建筑室内直梯，必要性待确认",
+          "evidence": "IfcStair 聚合到梯段 #66843。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "若属必要楼梯，3000 mm 的建模梯段升高触发 2750 mm 的平台条件。模型只有一个连续梯段，未见聚合的中间平台。另建平台和净宽待核实。",
+          "context": [
+            "1shOuL5J11fhZ_YbJaeDqN",
+            "3QyJ76yPbBawvfLvwPO3lI",
+            "1shOuL5J11fhZ_YbJaeDdw"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S05c",
+          "status": "unknown",
+          "role": "平台待确认",
+          "evidence": "楼梯聚合中未找到独立的中间平台。",
+          "result": "需先定位平台并确认行走方向，再检查平台长度。",
+          "context": [
+            "1shOuL5J11fhZ_YbJaeDqN",
+            "3QyJ76yPbBawvfLvwPO3lI",
+            "1shOuL5J11fhZ_YbJaeDdw"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S06a",
+          "status": "unknown",
+          "role": "梯段上方净空",
+          "evidence": "在 30 个踏面采样点向上检查邻近楼板、梁、屋面和饰面。",
+          "result": "采样点上方 2000 mm 内未命中候选障碍。整个通行带的最小净高仍待核实。",
+          "context": [
+            "1shOuL5J11fhZ_YbJaeDqN",
+            "3QyJ76yPbBawvfLvwPO3lI",
+            "1shOuL5J11fhZ_YbJaeDdw"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S06b",
+          "status": "unknown",
+          "role": "梯段扶手",
+          "evidence": "IFC 聚合关系记录了 1 段栏杆。IfcStair 聚合到梯段 #66843。属性为 15 级、踏高 200 mm、进深 235 mm，几何总升高 3000 mm。现有空间关系不足以确认其必要疏散角色。",
+          "result": "该梯段不属于免设情形。栏杆上的可抓握扶手及其相对踏步前缘高度待核实。",
+          "context": [
+            "0BdqoQ2KPCeR1AOFQbUR8r"
+          ],
+          "measurements": {}
+        }
+      ],
+      "geometryGuids": [
+        "0BdqoQ2KPCeR1AOFQbUR8l"
+      ]
+    }
+  ],
+  "checks": {
+    "D02": {
+      "title": "住宅单扇入户门净宽是否达到 900 mm？",
+      "basis": "p.113 的住宅门宽表规定，单扇入户门通行净宽至少 900 mm。这里的入户门是从公共走廊、外廊等进入某一户住宅的门。门洞宽和实际能走过的净宽是两个尺寸，p.114 的门框详图说明了两者的区别。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ],
+        [
+          146,
+          "Rooms · Access · Entrance, figs. 1–6"
+        ]
+      ]
+    },
+    "D03a": {
+      "title": "普通单扇房间门的净宽是否符合书中参考？",
+      "basis": "p.113 的住宅门宽表把普通单扇房间门的通行净宽写为约 800 mm。这里检查住宅内通往卧室、起居室等普通房间的门。浴室／WC 和入户门在表里各有单独条目。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · residential door-width table"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ]
+      ]
+    },
+    "D03b": {
+      "title": "普通浴室／WC 单扇门的净宽是否符合书中参考？",
+      "basis": "p.113 的住宅门宽表把普通单扇浴室或 WC 门的通行净宽写为约 700 mm。这一条按普通住宅浴室／WC 的用途选用。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · residential door-width table"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ]
+      ]
+    },
+    "D03c": {
+      "title": "住宅建筑单扇前门的净宽是否符合书中参考？",
+      "basis": "p.113 把住宅建筑的主要对外前门单列。单扇前门的通行净宽写为可达 1150 mm。书中还把后门、院门、阳台门和露台门列为不同的外门类型。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · residential door-width table"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ]
+      ]
+    },
+    "D03d": {
+      "title": "住宅普通双扇房间门的净宽是否符合书中参考？",
+      "basis": "p.113 给普通住宅双扇房间门的通行净宽参考值为约 1700 mm。按两扇打开后的总净宽比较。若日常只开一扇，可以另外报告这一使用状态的净宽。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · residential door-width table"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ]
+      ]
+    },
+    "D03e": {
+      "title": "住宅建筑双扇前门的净宽是否符合书中参考？",
+      "basis": "p.113 列出住宅建筑双扇前门的通行净宽参考范围为 1400–2250 mm。这里的前门是从室外进入住宅建筑主要入口的门，用两扇全开后的总净宽比较。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · residential door-width table"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ]
+      ]
+    },
+    "D04a": {
+      "title": "住宅室内门洞高度是否达到 2100 mm？",
+      "basis": "p.113 在住宅门宽表下紧接着列出室内门 clear opening height，最小 2100 mm，较佳 2100–2250 mm。该高度条目未明确说明是否适用于所有建筑，本实验将其用于住宅室内门。p.114 图 7 把 clear opening height 标到墙体洞口上缘，另把 clear pass-through height 标到上门框下缘。IFC 取关联墙体门洞几何的竖向尺寸。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · internal clear opening height"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 1–2, 7"
+        ]
+      ]
+    },
+    "D05": {
+      "title": "门洞尺寸是否符合优选模数，宽门洞是否采用双扇？",
+      "basis": "p.114 图 1 的粗框标出 11 个优选门洞组合（宽 × 高，mm）。1875 高为 875 宽。2000 高为 625、750、875、1000、1750、2000 宽。2125 高为 750、875、1000、1125 宽。其中 1750 × 2000 和 2000 × 2000 的虚线标记表示通常配双扇门。正文建议特殊门洞的宽、高各取德国 125 mm 模数的整数倍。",
+      "sources": [
+        [
+          114,
+          "Doors · Construction Details · fig. 1"
+        ]
+      ]
+    },
+    "D07b": {
+      "title": "门的布置是否匹配走廊宽度建议？",
+      "basis": "p.148 图 2 按门位、开启方向和人流量列出走廊宽度建议。在住宅走廊只有一侧有门、门都向房间内开且人流较少时，表中的参考宽度是 900 mm。",
+      "sources": [
+        [
+          148,
+          "Rooms · Access · fig. 2 and corridor widths"
+        ]
+      ]
+    },
+    "D09": {
+      "title": "办公楼对公众开放的无障碍入口是否满足通行要求？",
+      "basis": "p.25 引述的 MBO 条文要求，对公众开放的办公楼应可经至少一个无台阶、通行净宽至少 900 mm 的入口进入，并在门前留出足够的活动空间。p.22 图 1、2 分别示意手动平开门和手动推拉门的活动区。手动平开门图例中，拉门侧至少宽 1500 mm、深 1500 mm，推门侧至少宽 1500 mm、深 1200 mm，两侧均标出门把手一边至少 500 mm 的操作余量。",
+      "sources": [
+        [
+          25,
+          "Accessible Building · MBO § 50 (2)–(3)"
+        ],
+        [
+          22,
+          "Accessible Public Buildings · figs. 1–2"
+        ],
+        [
+          238,
+          "Office Buildings · Entrance area, fig. 1"
+        ]
+      ]
+    },
+    "S02d": {
+      "title": "「其他建筑」的必要楼梯净宽和踏步尺寸是否满足？",
+      "basis": "p.121 图 3 前三行专列不超过两层的住宅建筑。第 4 行的「其他建筑」包括普通办公楼等非住宅建筑，也包括超过两层的普通住宅建筑。第 4 行只查这些建筑中的必要楼梯。结合脚注 2、3，净宽至少 1000 mm，踏步高度 140–190 mm，踏步进深 260–370 mm。短踏步的前缘突出量按图下注释另核。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 15–16"
+        ],
+        [
+          121,
+          "Stairs · Regulations · figs. 1–3 and notes"
+        ],
+        [
+          122,
+          "Stairs · Construction · figs. 1, 11"
+        ]
+      ]
+    },
+    "S02e": {
+      "title": "非必要附加楼梯的净宽和踏步尺寸是否满足？",
+      "basis": "p.121 图 3 第 5 行适用于非必要附加楼梯。结合脚注 2、3，可用净宽至少 500 mm，踏步高度 140–210 mm，踏步进深 210–370 mm。净宽量墙面或扶手内侧之间实际可用的距离，进深量相邻踏步前缘之间的水平距离。短踏步的前缘突出量按图下注释另核。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 15–16"
+        ],
+        [
+          121,
+          "Stairs · Regulations · figs. 1–3 and notes"
+        ],
+        [
+          122,
+          "Stairs · Construction · figs. 1, 11"
+        ]
+      ]
+    },
+    "S04a": {
+      "title": "室内楼梯的步长组合是否落在舒适性参考内？",
+      "basis": "p.121 用成人在平地上迈一步的距离作舒适性参考，约为 590–650 mm。楼梯用两倍踏步高度加一次踏步进深来估算这个值，即 2r + t。书中还举了约 30° 坡度和 170/290 mm 的舒适组合。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 1–3, 11–14"
+        ],
+        [
+          121,
+          "Stairs · Regulations · text"
+        ]
+      ]
+    },
+    "S04b": {
+      "title": "室外楼梯的踏步组合是否接近低台阶建议？",
+      "basis": "p.121 建议室外楼梯采用较低、较深的踏步，并给出高 120 mm、进深 410 mm 和高 160 mm、进深 300 mm 这类组合。它们用来说明室外台阶可以走得更平缓。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 1–3, 11–14"
+        ],
+        [
+          121,
+          "Stairs · Regulations · text"
+        ]
+      ]
+    },
+    "S05a": {
+      "title": "必要楼梯的连续梯段级数是否合适？",
+      "basis": "p.120 把必要楼梯两处平面之间的连续梯段写为至少 3 级，通常建议至多 18 级再设平台。书里把 18 级明确写作建议，并提到纪念性或强调空间表现的楼梯可有例外。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 5, 14"
+        ],
+        [
+          121,
+          "Stairs · Regulations · fig. 6"
+        ]
+      ]
+    },
+    "S05b": {
+      "title": "必要楼梯是否设了平台，平台净宽是否足够？",
+      "basis": "p.121 图 6 说明，层高达到 2.75 m 的必要楼梯需要平台，平台的可用宽度至少应等于梯段的可用宽度。这里比较的是通行带的宽度。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 5, 14"
+        ],
+        [
+          121,
+          "Stairs · Regulations · fig. 6"
+        ]
+      ]
+    },
+    "S05c": {
+      "title": "平台长度是否符合所选步长组合？",
+      "basis": "p.120 给出平台长度的参考算法。步长是人在平地上迈一步的距离，书中的例子用 2 倍踏步高度加 1 个踏步进深来估算。平台长度再用计划在平台上迈的步数乘以这个步长，加 1 个踏步进深。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 5, 14"
+        ],
+        [
+          121,
+          "Stairs · Regulations · fig. 6"
+        ]
+      ]
+    },
+    "S06a": {
+      "title": "楼梯通行范围的净高是否达到 2.0 m？",
+      "basis": "p.120 图 3 和 p.121 图 2 示意楼梯通行范围的净高至少为 2000 mm。净高是人走的踏步位置到正上方梁底、上层梯段底或顶棚的竖向距离。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 3, 6–9, 15, 17"
+        ],
+        [
+          121,
+          "Stairs · Regulations · fig. 2"
+        ],
+        [
+          122,
+          "Stairs · Construction · figs. 2–3"
+        ]
+      ]
+    },
+    "S06b": {
+      "title": "楼梯是否需要扶手？扶手设置和高度是否满足？",
+      "basis": "p.120 图 15 要求楼梯有固定扶手，梯宽超过 4 m 时还要加中央扶手。图 6 画出少于 5 级和坡度小于 1:4 的两种可免设情形。对图 3 所示的常规楼梯，从踏步前缘竖直量到扶手顶，至少应为 900 mm。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 3, 6, 15, 17"
+        ],
+        [
+          121,
+          "Stairs · Regulations · fig. 2"
+        ],
+        [
+          122,
+          "Stairs · Construction · figs. 2–3"
+        ]
+      ]
+    }
+  }
+}

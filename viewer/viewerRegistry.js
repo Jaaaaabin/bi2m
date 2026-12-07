@@ -101,12 +101,6 @@ export function getCameraScope(world) {
   return findViewerByWorld(world)?.cameraScope ?? null;
 }
 
-export function setCameraContext(world, value) {
-  const entry = findViewerByWorld(world);
-  if (entry) entry.cameraContext = value;
-  return value;
-}
-
 export function getCameraContext(world, fallback) {
   const stored = findViewerByWorld(world)?.cameraContext;
   return stored === undefined ? fallback : stored;

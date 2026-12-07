@@ -365,12 +365,12 @@ function restoreSplitItems(splits) {
 // intent panel's Reset. Returns this viewer's own viewerData entry (or
 // undefined) so referByGuids, which needs it right after, doesn't have to
 // look it up a second time.
-export function clearReferForViewer(world) {
+export function clearReferForViewer(world, { resetTransparency = true } = {}) {
   const viewerEntry = findViewerByWorld(world);
   if (viewerEntry?.referSplits) {
     restoreSplitItems(viewerEntry.referSplits);
     viewerEntry.referSplits = null;
-    setTransparencyValue(0);
+    if (resetTransparency) setTransparencyValue(0);
   }
   // Outside the branch above, unlike the transparency reset: the camera scope
   // is what the view-preset buttons frame instead of the whole building,
@@ -382,8 +382,8 @@ export function clearReferForViewer(world) {
   return viewerEntry;
 }
 
-export async function referByGuids(model, world, guidList) {
-  const viewerEntry = clearReferForViewer(world);
+export async function referByGuids(model, world, guidList, { transparency = 90 } = {}) {
+  const viewerEntry = clearReferForViewer(world, { resetTransparency: transparency !== null });
   const guidToLocation = await resolveGuidIndex(model);
   const expressIDs = [];
   const unmatched = [];
@@ -414,7 +414,7 @@ export async function referByGuids(model, world, guidList) {
     // here, which keeps this module free of camera concerns and leaves the
     // Show All path - whose union of every intent is roughly the whole
     // building - with nothing to zoom to.
-    setTransparencyValue(90);
+    if (transparency !== null) setTransparencyValue(transparency);
   }
 
   return { matchedCount: expressIDs.length, totalCount: guidList.length, unmatched };

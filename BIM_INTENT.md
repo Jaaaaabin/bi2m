@@ -41,7 +41,6 @@ site/                 Neufert QA Workbench (static page): build_site.py → inde
 intent/               design-intent extraction pipeline (two extractors + judge); output in runs/intent_pilot_residential
 qa_agent/             closed-book QA agent + judge that answers the knowledge probes; output in runs/qa_probes
 runs/                 all generated outputs: intent_pilot_residential/, qa_probes/<timestamp>/, judge_tune/
-archive/              legacy, not maintained: 0_archi_rag_agent (first RAG agent + tier-1 KB), 3_cuatesting (desktop CUA test)
 ```
 
 ## Rebuild chain (run from this directory, `.venv/bin/python` has the deps)

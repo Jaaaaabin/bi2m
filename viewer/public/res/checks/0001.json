@@ -1,0 +1,3166 @@
+{
+  "model": "0001.ifc",
+  "fileKey": "aead491da195f61a",
+  "elements": [
+    {
+      "guid": "0C_2XpEG18fOG5d_4KIn42",
+      "step": 3182,
+      "ifcClass": "IfcDoor",
+      "label": "门 01",
+      "storey": "Level 1",
+      "parameters": {
+        "构件名称": "1flg Weiß Glasauschn.",
+        "门框内宽": "2360 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "2500 × 2100 mm",
+        "构件外包宽 × 高": "2500 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 2、Aufenthaltsraum 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2iuu0anVfA$AXChheDFfXx",
+            "3iiulDNQnAcQADMyyLvaYF"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 2、Aufenthaltsraum 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2iuu0anVfA$AXChheDFfXx",
+            "3iiulDNQnAcQADMyyLvaYF"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 2、Aufenthaltsraum 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2iuu0anVfA$AXChheDFfXx",
+            "3iiulDNQnAcQADMyyLvaYF"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 2、Aufenthaltsraum 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2iuu0anVfA$AXChheDFfXx",
+            "3iiulDNQnAcQADMyyLvaYF"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 2、Aufenthaltsraum 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2iuu0anVfA$AXChheDFfXx",
+            "3iiulDNQnAcQADMyyLvaYF"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 2、Aufenthaltsraum 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2iuu0anVfA$AXChheDFfXx",
+            "3iiulDNQnAcQADMyyLvaYF"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 2、Aufenthaltsraum 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2iuu0anVfA$AXChheDFfXx",
+            "3iiulDNQnAcQADMyyLvaYF"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "3UIctwUMj2BuELsQdyCNLF"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #2887，几何宽高 2500 × 2100 mm。 IFC 门开启类型为 SINGLE_SWING_RIGHT。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽已对齐 125 mm 模数，高未对齐。门洞宽度超过 1750 mm，本项核对是否采用双扇门。IFC 类型为单扇门，未达到双扇条件。",
+          "context": [
+            "3UIctwUMj2BuELsQdyCNLF"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 2500,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Aufenthaltsraum 2、Aufenthaltsraum 1。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "2iuu0anVfA$AXChheDFfXx",
+            "3iiulDNQnAcQADMyyLvaYF",
+            "3UIctwUMj2BuELsQdyCNLF"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "1OC$PXL5XBqQOHQ5VIReOx",
+      "step": 49720,
+      "ifcClass": "IfcDoor",
+      "label": "门 02",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "2flg Weiß Glasauschn.",
+        "门框内宽": "1460 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1600 × 2100 mm",
+        "构件外包宽 × 高": "1600 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Aufenthaltsraum 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "3p0NPRy$LBswn4jVih4IrO"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #49337，几何宽高 1600 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "3p0NPRy$LBswn4jVih4IrO"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1600,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Aufenthaltsraum 1、Gang 1。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "0ru$fqlaH4URxc9yY18p5K",
+            "3p0NPRy$LBswn4jVih4IrO"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "3GHsUYT0v949enamBAqLOA",
+      "step": 50225,
+      "ifcClass": "IfcDoor",
+      "label": "门 03",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "1flg Weiß Glasauschn.",
+        "门框内宽": "860 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1000 × 2100 mm",
+        "构件外包宽 × 高": "1000 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "3UXKY$kgbEjeDsn35Mlb8x"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "3UXKY$kgbEjeDsn35Mlb8x"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "3UXKY$kgbEjeDsn35Mlb8x"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "3UXKY$kgbEjeDsn35Mlb8x"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "3UXKY$kgbEjeDsn35Mlb8x"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "3UXKY$kgbEjeDsn35Mlb8x"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "3UXKY$kgbEjeDsn35Mlb8x"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "2hWHXuAjnAPuGKFgKQskIl"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #49930，几何宽高 1000 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽已对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "2hWHXuAjnAPuGKFgKQskIl"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1000,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "3UXKY$kgbEjeDsn35Mlb8x",
+            "2hWHXuAjnAPuGKFgKQskIl"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "1DC4prZ0TELOtwbhK3p3yU",
+      "step": 50631,
+      "ifcClass": "IfcDoor",
+      "label": "门 04",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "1flg Weiß Glasauschn.",
+        "门框内宽": "860 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1000 × 2100 mm",
+        "构件外包宽 × 高": "1000 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2gq3b82UH01wygHrph8Os4",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2gq3b82UH01wygHrph8Os4",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2gq3b82UH01wygHrph8Os4",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2gq3b82UH01wygHrph8Os4",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2gq3b82UH01wygHrph8Os4",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2gq3b82UH01wygHrph8Os4",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 1、Gang 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2gq3b82UH01wygHrph8Os4",
+            "0ru$fqlaH4URxc9yY18p5K"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "2hWHXuAjnAPuGKFgKQskIl"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #50336，几何宽高 1000 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽已对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "2hWHXuAjnAPuGKFgKQskIl"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1000,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Büro 1、Gang 1。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "2gq3b82UH01wygHrph8Os4",
+            "0ru$fqlaH4URxc9yY18p5K",
+            "2hWHXuAjnAPuGKFgKQskIl"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "3NCjKXI$zE7wCBcoF60_xv",
+      "step": 51302,
+      "ifcClass": "IfcDoor",
+      "label": "门 05",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "2flg Weiß Glasauschn.",
+        "门框内宽": "1460 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1600 × 2100 mm",
+        "构件外包宽 × 高": "1600 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Großraumbüro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Großraumbüro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Großraumbüro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Großraumbüro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Großraumbüro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Großraumbüro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Großraumbüro。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "0Ya6yQO71D4RuzBvd9dLrZ"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #50921，几何宽高 1600 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "0Ya6yQO71D4RuzBvd9dLrZ"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1600,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Gang 1、Großraumbüro。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0Ya6yQO71D4RuzBvd9dLrZ"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "2wWTg_qCT4nhSs_quX3_js",
+      "step": 90540,
+      "ifcClass": "IfcDoor",
+      "label": "门 06",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "1flg Weiß Glasauschn.",
+        "门框内宽": "860 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1000 × 2100 mm",
+        "构件外包宽 × 高": "1000 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "00If_XKR9DAPQtUV0NMArv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #90245，几何宽高 1000 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽已对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "00If_XKR9DAPQtUV0NMArv"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1000,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Gang 2、Büro 3。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz",
+            "00If_XKR9DAPQtUV0NMArv"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "2fuE4rqvbBc9qvt0snXKaQ",
+      "step": 91037,
+      "ifcClass": "IfcDoor",
+      "label": "门 07",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "1flg Weiß Glasauschn.",
+        "门框内宽": "860 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1000 × 2100 mm",
+        "构件外包宽 × 高": "1000 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 4。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3AeKI6wB52bfHtWBodwbsW"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 4。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3AeKI6wB52bfHtWBodwbsW"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 4。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3AeKI6wB52bfHtWBodwbsW"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 4。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3AeKI6wB52bfHtWBodwbsW"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 4。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3AeKI6wB52bfHtWBodwbsW"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 4。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3AeKI6wB52bfHtWBodwbsW"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 4。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3AeKI6wB52bfHtWBodwbsW"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "17vbIQ1Bb50whRq6ejD4la"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #90742，几何宽高 1000 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽已对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "17vbIQ1Bb50whRq6ejD4la"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1000,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Gang 2、Büro 4。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3AeKI6wB52bfHtWBodwbsW",
+            "17vbIQ1Bb50whRq6ejD4la"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "2qnpQ5A5v0luxxt7rEjCEa",
+      "step": 91708,
+      "ifcClass": "IfcDoor",
+      "label": "门 08",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "2flg Weiß Glasauschn.",
+        "门框内宽": "1460 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1600 × 2100 mm",
+        "构件外包宽 × 高": "1600 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Großraumbüro、Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Großraumbüro、Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Großraumbüro、Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Großraumbüro、Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Großraumbüro、Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Großraumbüro、Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Großraumbüro、Gang 2、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "0vI2TmGCTDaQaIw9ejlckY"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #91327，几何宽高 1600 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "0vI2TmGCTDaQaIw9ejlckY"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1600,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Großraumbüro、Gang 2、Büro 3。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz",
+            "0vI2TmGCTDaQaIw9ejlckY"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "0PBxyxSAz7RBa51gKzSWc0",
+      "step": 92291,
+      "ifcClass": "IfcDoor",
+      "label": "门 09",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": "2flg Weiß Glasauschn.",
+        "门框内宽": "1460 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1600 × 2100 mm",
+        "构件外包宽 × 高": "1600 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 5。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3SlalQKw9BYAhARl8NN$3b"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 5。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3SlalQKw9BYAhARl8NN$3b"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 5。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3SlalQKw9BYAhARl8NN$3b"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 5。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3SlalQKw9BYAhARl8NN$3b"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 5。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3SlalQKw9BYAhARl8NN$3b"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 5。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3SlalQKw9BYAhARl8NN$3b"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Büro 5。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3SlalQKw9BYAhARl8NN$3b"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "0voBcQb8P3hh9FPnt0UqtA"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #91910，几何宽高 1600 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "0voBcQb8P3hh9FPnt0UqtA"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1600,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Gang 2、Büro 5。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "3SlalQKw9BYAhARl8NN$3b",
+            "0voBcQb8P3hh9FPnt0UqtA"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "03iIZtrVb13OUvunrfcEUp",
+      "step": 121856,
+      "ifcClass": "IfcDoor",
+      "label": "门 10",
+      "storey": "Level -1",
+      "parameters": {
+        "构件名称": "2flg Weiß Glasauschn.",
+        "门框内宽": "1460 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1600 × 2100 mm",
+        "构件外包宽 × 高": "1600 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Besprechung 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "2BMwBQviT4w92NwlTmXUsj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Besprechung 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "2BMwBQviT4w92NwlTmXUsj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Besprechung 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "2BMwBQviT4w92NwlTmXUsj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Besprechung 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "2BMwBQviT4w92NwlTmXUsj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Besprechung 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "2BMwBQviT4w92NwlTmXUsj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Besprechung 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "2BMwBQviT4w92NwlTmXUsj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Besprechung 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "2BMwBQviT4w92NwlTmXUsj"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "2VyXQT3VnBjef_OQrUGGoJ"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #121475，几何宽高 1600 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "2VyXQT3VnBjef_OQrUGGoJ"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1600,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Gang 2、Besprechung 1。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "2BMwBQviT4w92NwlTmXUsj",
+            "2VyXQT3VnBjef_OQrUGGoJ"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "1zkH6MUJ9AN8wFVi39e09w",
+      "step": 124480,
+      "ifcClass": "IfcDoor",
+      "label": "门 11",
+      "storey": "Level -1",
+      "parameters": {
+        "构件名称": "1flg Weiß Glasauschn.",
+        "门框内宽": "860 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1000 × 2100 mm",
+        "构件外包宽 × 高": "1000 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 4、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2wsJW2kNHE28bQvvLFZjc$",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 4、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2wsJW2kNHE28bQvvLFZjc$",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 4、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2wsJW2kNHE28bQvvLFZjc$",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 4、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2wsJW2kNHE28bQvvLFZjc$",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 4、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2wsJW2kNHE28bQvvLFZjc$",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 4、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2wsJW2kNHE28bQvvLFZjc$",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 4、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "2wsJW2kNHE28bQvvLFZjc$",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "2BtfMQ3Zn5TxN6PIJuzgZR"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #124185，几何宽高 1000 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽已对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "2BtfMQ3Zn5TxN6PIJuzgZR"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1000,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Büro 4、Gang 2。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "2wsJW2kNHE28bQvvLFZjc$",
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "2BtfMQ3Zn5TxN6PIJuzgZR"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "1a2G_mQlPAtRzNMhCeQzHH",
+      "step": 124886,
+      "ifcClass": "IfcDoor",
+      "label": "门 12",
+      "storey": "Level -1",
+      "parameters": {
+        "构件名称": "1flg Weiß Glasauschn.",
+        "门框内宽": "860 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1000 × 2100 mm",
+        "构件外包宽 × 高": "1000 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 5、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0IofYJ93jAIvh4wySnb8y9",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 5、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0IofYJ93jAIvh4wySnb8y9",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 5、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0IofYJ93jAIvh4wySnb8y9",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 5、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0IofYJ93jAIvh4wySnb8y9",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 5、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0IofYJ93jAIvh4wySnb8y9",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 5、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0IofYJ93jAIvh4wySnb8y9",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Büro 5、Gang 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "0IofYJ93jAIvh4wySnb8y9",
+            "1ekDwndsn5W9xdNiWHB7Kv"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "2BtfMQ3Zn5TxN6PIJuzgZR"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #124591，几何宽高 1000 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽已对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "2BtfMQ3Zn5TxN6PIJuzgZR"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1000,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Büro 5、Gang 2。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "0IofYJ93jAIvh4wySnb8y9",
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "2BtfMQ3Zn5TxN6PIJuzgZR"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "1DtbLQpZv6AwEBGo7fSzTH",
+      "step": 190226,
+      "ifcClass": "IfcDoor",
+      "label": "门 13",
+      "storey": "Level -1",
+      "parameters": {
+        "构件名称": "2flg Weiß Glasauschn.",
+        "门框内宽": "1460 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1600 × 2100 mm",
+        "构件外包宽 × 高": "1600 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Empfang、Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Empfang、Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Empfang、Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Empfang、Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Empfang、Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Empfang、Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Empfang、Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "2cY1bUxxTBoQ7_pttNEcxu"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #189845，几何宽高 1600 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "2cY1bUxxTBoQ7_pttNEcxu"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1600,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "unknown",
+          "role": "访客入口角色待确认",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Empfang、Gang 1、Büro 3。",
+          "result": "尚未确认门是否位于室外至公共接待区的入口路径。",
+          "context": [
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P",
+            "2cY1bUxxTBoQ7_pttNEcxu"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "0r7rJKdJfAvAsYZ0IOWuoj",
+      "step": 190809,
+      "ifcClass": "IfcDoor",
+      "label": "门 14",
+      "storey": "Level -1",
+      "parameters": {
+        "构件名称": "2flg Weiß Glasauschn.",
+        "门框内宽": "1460 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1600 × 2100 mm",
+        "构件外包宽 × 高": "1600 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Empfang。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Empfang。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Empfang。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Empfang。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Empfang。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Empfang。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 2、Empfang。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "1A_z4XmjHAwQq_HBgscRBw"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #190428，几何宽高 1600 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "1A_z4XmjHAwQq_HBgscRBw"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1600,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "unknown",
+          "role": "访客入口角色待确认",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Gang 2、Empfang。",
+          "result": "尚未确认门是否位于室外至公共接待区的入口路径。",
+          "context": [
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "1A_z4XmjHAwQq_HBgscRBw"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "2vTG1Ef2vA3u96M4v5snrY",
+      "step": 198838,
+      "ifcClass": "IfcDoor",
+      "label": "门 15",
+      "storey": "Level -1",
+      "parameters": {
+        "构件名称": "2flg Weiß Glasauschn.",
+        "门框内宽": "1460 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1600 × 2100 mm",
+        "构件外包宽 × 高": "1600 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1ZwSnLmJP37f7PNPg0$Naz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1ZwSnLmJP37f7PNPg0$Naz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1ZwSnLmJP37f7PNPg0$Naz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1ZwSnLmJP37f7PNPg0$Naz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1ZwSnLmJP37f7PNPg0$Naz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1ZwSnLmJP37f7PNPg0$Naz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 1。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1ZwSnLmJP37f7PNPg0$Naz"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "06t8lrF7X2wOdFCY$t0eWp"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #198457，几何宽高 1600 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽未对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "06t8lrF7X2wOdFCY$t0eWp"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1600,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Gang 1、Büro 1。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1ZwSnLmJP37f7PNPg0$Naz",
+            "06t8lrF7X2wOdFCY$t0eWp"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "1zf1pB4x9AVfk7kfwO1ltk",
+      "step": 199335,
+      "ifcClass": "IfcDoor",
+      "label": "门 16",
+      "storey": "Level -1",
+      "parameters": {
+        "构件名称": "1flg Weiß Glasauschn.",
+        "门框内宽": "860 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1000 × 2100 mm",
+        "构件外包宽 × 高": "1000 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "0P4_$esn1Do9ApmU8IxLr1"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "0P4_$esn1Do9ApmU8IxLr1"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "0P4_$esn1Do9ApmU8IxLr1"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "0P4_$esn1Do9ApmU8IxLr1"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "0P4_$esn1Do9ApmU8IxLr1"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "0P4_$esn1Do9ApmU8IxLr1"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "0P4_$esn1Do9ApmU8IxLr1"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "07ooPYy5XAO99KJslD$BjO"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #199040，几何宽高 1000 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽已对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "07ooPYy5XAO99KJslD$BjO"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1000,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Gang 1、Büro 2。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "0P4_$esn1Do9ApmU8IxLr1",
+            "07ooPYy5XAO99KJslD$BjO"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "0OoQ5g4lD7txZseWl94DHW",
+      "step": 199832,
+      "ifcClass": "IfcDoor",
+      "label": "门 17",
+      "storey": "Level -1",
+      "parameters": {
+        "构件名称": "1flg Weiß Glasauschn.",
+        "门框内宽": "860 mm",
+        "门框处净开口高度": "2030 mm",
+        "结构门洞宽 × 高": "1000 × 2100 mm",
+        "构件外包宽 × 高": "1000 × 2100 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "模型的命名空间为办公、会议、走廊与接待等用途。缓存空间图推导邻接为 Gang 1、Büro 3。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "现有空间用途支持非住宅。",
+          "result": "本实验把 p.113 的 2100 mm 基准用于住宅室内门洞。",
+          "context": [
+            "3UHoo4zEzCZwgO4_HwFLMq"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "fail",
+          "role": "墙体上的结构门洞",
+          "evidence": "IFC 关联结构门洞 #199537，几何宽高 1000 × 2100 mm。",
+          "result": "门洞尺寸超出图 1 的优选组合。按特殊尺寸核对，宽已对齐 125 mm 模数，高未对齐。",
+          "context": [
+            "3UHoo4zEzCZwgO4_HwFLMq"
+          ],
+          "measurements": {
+            "结构门洞宽 (mm)": 1000,
+            "结构门洞高 (mm)": 2100
+          }
+        },
+        {
+          "id": "D09",
+          "status": "na",
+          "role": "办公建筑室内门",
+          "evidence": "IFC 外门属性为 false。缓存空间图推导邻接为 Gang 1、Büro 3。",
+          "result": "门标为室内门，且关联到多个室内空间，本项针对访客无障碍入口。",
+          "context": [
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P",
+            "3UHoo4zEzCZwgO4_HwFLMq"
+          ],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "0rxrPzPUT6hR4OWiYC8m4$",
+      "step": 158177,
+      "ifcClass": "IfcPlate",
+      "label": "门 18 · 幕墙玻璃门",
+      "storey": "Level -1",
+      "parameters": {
+        "构件名称": "2-flügl.Glas-Tür",
+        "门框内宽": "待核实",
+        "门框处净开口高度": "待核实",
+        "结构门洞宽 × 高": "不适用",
+        "构件外包宽 × 高": "2000 × 2025 mm"
+      },
+      "checks": [
+        {
+          "id": "D02",
+          "status": "na",
+          "role": "外立面双扇玻璃门候选",
+          "evidence": "名称 2-flügl.Glas-Tür，经 IfcRelAggregates 归属幕墙 Facade_Path，几何位于外立面。相近室内空间为 Empfang（约 375 mm）。幕墙的 IsExternal 填为 false，访客路线和门的入口角色需要结合平面核实。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "17paqXUMb6YhNuE3abXLnQ",
+            "072XxNJJPE492F6jpeM9$C",
+            "3g_MUfvv11BAGYaiTaf256",
+            "0nF6ZnhhbE$Pq9PVmagYhm",
+            "2MnM2cXhP0agGBDt3mODZZ",
+            "3aOVhYJ3r7ofMi4tKzOrS_",
+            "1ileNsvlH7RwHZvLLw1Ljk",
+            "3Xhn5qXHH5CRhUa7dJQGNm",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03a",
+          "status": "na",
+          "role": "外立面双扇玻璃门候选",
+          "evidence": "名称 2-flügl.Glas-Tür，经 IfcRelAggregates 归属幕墙 Facade_Path，几何位于外立面。相近室内空间为 Empfang（约 375 mm）。幕墙的 IsExternal 填为 false，访客路线和门的入口角色需要结合平面核实。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "17paqXUMb6YhNuE3abXLnQ",
+            "072XxNJJPE492F6jpeM9$C",
+            "3g_MUfvv11BAGYaiTaf256",
+            "0nF6ZnhhbE$Pq9PVmagYhm",
+            "2MnM2cXhP0agGBDt3mODZZ",
+            "3aOVhYJ3r7ofMi4tKzOrS_",
+            "1ileNsvlH7RwHZvLLw1Ljk",
+            "3Xhn5qXHH5CRhUa7dJQGNm",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03b",
+          "status": "na",
+          "role": "外立面双扇玻璃门候选",
+          "evidence": "名称 2-flügl.Glas-Tür，经 IfcRelAggregates 归属幕墙 Facade_Path，几何位于外立面。相近室内空间为 Empfang（约 375 mm）。幕墙的 IsExternal 填为 false，访客路线和门的入口角色需要结合平面核实。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "17paqXUMb6YhNuE3abXLnQ",
+            "072XxNJJPE492F6jpeM9$C",
+            "3g_MUfvv11BAGYaiTaf256",
+            "0nF6ZnhhbE$Pq9PVmagYhm",
+            "2MnM2cXhP0agGBDt3mODZZ",
+            "3aOVhYJ3r7ofMi4tKzOrS_",
+            "1ileNsvlH7RwHZvLLw1Ljk",
+            "3Xhn5qXHH5CRhUa7dJQGNm",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03c",
+          "status": "na",
+          "role": "外立面双扇玻璃门候选",
+          "evidence": "名称 2-flügl.Glas-Tür，经 IfcRelAggregates 归属幕墙 Facade_Path，几何位于外立面。相近室内空间为 Empfang（约 375 mm）。幕墙的 IsExternal 填为 false，访客路线和门的入口角色需要结合平面核实。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "17paqXUMb6YhNuE3abXLnQ",
+            "072XxNJJPE492F6jpeM9$C",
+            "3g_MUfvv11BAGYaiTaf256",
+            "0nF6ZnhhbE$Pq9PVmagYhm",
+            "2MnM2cXhP0agGBDt3mODZZ",
+            "3aOVhYJ3r7ofMi4tKzOrS_",
+            "1ileNsvlH7RwHZvLLw1Ljk",
+            "3Xhn5qXHH5CRhUa7dJQGNm",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03d",
+          "status": "na",
+          "role": "外立面双扇玻璃门候选",
+          "evidence": "名称 2-flügl.Glas-Tür，经 IfcRelAggregates 归属幕墙 Facade_Path，几何位于外立面。相近室内空间为 Empfang（约 375 mm）。幕墙的 IsExternal 填为 false，访客路线和门的入口角色需要结合平面核实。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "17paqXUMb6YhNuE3abXLnQ",
+            "072XxNJJPE492F6jpeM9$C",
+            "3g_MUfvv11BAGYaiTaf256",
+            "0nF6ZnhhbE$Pq9PVmagYhm",
+            "2MnM2cXhP0agGBDt3mODZZ",
+            "3aOVhYJ3r7ofMi4tKzOrS_",
+            "1ileNsvlH7RwHZvLLw1Ljk",
+            "3Xhn5qXHH5CRhUa7dJQGNm",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D03e",
+          "status": "na",
+          "role": "外立面双扇玻璃门候选",
+          "evidence": "名称 2-flügl.Glas-Tür，经 IfcRelAggregates 归属幕墙 Facade_Path，几何位于外立面。相近室内空间为 Empfang（约 375 mm）。幕墙的 IsExternal 填为 false，访客路线和门的入口角色需要结合平面核实。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "17paqXUMb6YhNuE3abXLnQ",
+            "072XxNJJPE492F6jpeM9$C",
+            "3g_MUfvv11BAGYaiTaf256",
+            "0nF6ZnhhbE$Pq9PVmagYhm",
+            "2MnM2cXhP0agGBDt3mODZZ",
+            "3aOVhYJ3r7ofMi4tKzOrS_",
+            "1ileNsvlH7RwHZvLLw1Ljk",
+            "3Xhn5qXHH5CRhUa7dJQGNm",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D07b",
+          "status": "na",
+          "role": "外立面双扇玻璃门候选",
+          "evidence": "名称 2-flügl.Glas-Tür，经 IfcRelAggregates 归属幕墙 Facade_Path，几何位于外立面。相近室内空间为 Empfang（约 375 mm）。幕墙的 IsExternal 填为 false，访客路线和门的入口角色需要结合平面核实。",
+          "result": "本项针对住宅门或住宅走廊。",
+          "context": [
+            "17paqXUMb6YhNuE3abXLnQ",
+            "072XxNJJPE492F6jpeM9$C",
+            "3g_MUfvv11BAGYaiTaf256",
+            "0nF6ZnhhbE$Pq9PVmagYhm",
+            "2MnM2cXhP0agGBDt3mODZZ",
+            "3aOVhYJ3r7ofMi4tKzOrS_",
+            "1ileNsvlH7RwHZvLLw1Ljk",
+            "3Xhn5qXHH5CRhUa7dJQGNm",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D04a",
+          "status": "na",
+          "role": "外立面双扇玻璃门候选",
+          "evidence": "现有证据支持对外门。",
+          "result": "本项检查室内门洞。",
+          "context": [
+            "17paqXUMb6YhNuE3abXLnQ",
+            "072XxNJJPE492F6jpeM9$C",
+            "3g_MUfvv11BAGYaiTaf256",
+            "0nF6ZnhhbE$Pq9PVmagYhm",
+            "2MnM2cXhP0agGBDt3mODZZ",
+            "3aOVhYJ3r7ofMi4tKzOrS_",
+            "1ileNsvlH7RwHZvLLw1Ljk",
+            "3Xhn5qXHH5CRhUa7dJQGNm",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D05",
+          "status": "na",
+          "role": "外立面双扇玻璃门候选",
+          "evidence": "玻璃门以幕墙板建模，没有关联独立的墙体门洞。",
+          "result": "本项检查结构门洞的标称尺寸。",
+          "context": [
+            "17paqXUMb6YhNuE3abXLnQ",
+            "072XxNJJPE492F6jpeM9$C",
+            "3g_MUfvv11BAGYaiTaf256",
+            "0nF6ZnhhbE$Pq9PVmagYhm",
+            "2MnM2cXhP0agGBDt3mODZZ",
+            "3aOVhYJ3r7ofMi4tKzOrS_",
+            "1ileNsvlH7RwHZvLLw1Ljk",
+            "3Xhn5qXHH5CRhUa7dJQGNm"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "D09",
+          "status": "unknown",
+          "role": "外立面双扇玻璃门候选",
+          "evidence": "名称 2-flügl.Glas-Tür，经 IfcRelAggregates 归属幕墙 Facade_Path，几何位于外立面。相近室内空间为 Empfang（约 375 mm）。幕墙的 IsExternal 填为 false，访客路线和门的入口角色需要结合平面核实。",
+          "result": "玻璃门构件外包尺寸为 2000 × 2025 mm。访客入口角色、门框内宽、无台阶路线和门前活动空间待核实。",
+          "context": [
+            "17paqXUMb6YhNuE3abXLnQ",
+            "072XxNJJPE492F6jpeM9$C",
+            "3g_MUfvv11BAGYaiTaf256",
+            "0nF6ZnhhbE$Pq9PVmagYhm",
+            "2MnM2cXhP0agGBDt3mODZZ",
+            "3aOVhYJ3r7ofMi4tKzOrS_",
+            "1ileNsvlH7RwHZvLLw1Ljk",
+            "3Xhn5qXHH5CRhUa7dJQGNm",
+            "3aCo2x9cTDexrE2n5$hUaU"
+          ],
+          "measurements": {
+            "构件外包宽 (mm)": 2000,
+            "构件外包高 (mm)": 2025
+          }
+        }
+      ]
+    },
+    {
+      "guid": "2_wo68zsbAGwDH$IHgNZHc",
+      "step": 52031,
+      "ifcClass": "IfcStair",
+      "label": "楼梯 01",
+      "storey": "Level 0",
+      "parameters": {
+        "构件名称": " ",
+        "梯段数量": "待核实",
+        "踏步数（逐梯段）": "20 个踏面（整梯几何）",
+        "踏步高度（逐梯段）": "165 mm（相邻踏面实测）",
+        "踏步进深（逐梯段）": "212 mm（仅直行踏步实测）",
+        "梯段几何宽（外包）": "待核实",
+        "梯段几何总升高": "200 mm",
+        "连接楼层": "Level 0 → Level 1",
+        "楼层标高差（逐层）": "3300 mm",
+        "IFC 聚合平台数": "待核实"
+      },
+      "checks": [
+        {
+          "id": "S02d",
+          "status": "conditional",
+          "role": "办公楼室内楼梯，必要性待确认",
+          "evidence": "空间图推导楼梯连接 Level 0 → Level 1，层高 3300 mm。模型未给出完整通往室外的路线。邻近候选空间为 Aufenthaltsraum 1、Aufenthaltsraum 1。一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "若适用第 4 行，已测踏面间高差 165 mm 在 140–190 mm 内。可测直行段踏步高/进深为 165/212 mm，进深低于 260 mm。转弯踏步的行走线进深、梯段有效净宽和起止处高差待核实。",
+          "context": [
+            "3iiulDNQnAcQADMyyLvaYF",
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "13hkAYW3f8EQZx9qJuxtiD"
+          ],
+          "measurements": {
+            "踏面间高差 (mm)": [
+              165
+            ],
+            "可测直行踏步进深 (mm)": [
+              212
+            ]
+          }
+        },
+        {
+          "id": "S02e",
+          "status": "conditional",
+          "role": "办公楼室内楼梯，必要性待确认",
+          "evidence": "空间图推导楼梯连接 Level 0 → Level 1，层高 3300 mm。模型未给出完整通往室外的路线。邻近候选空间为 Aufenthaltsraum 1、Aufenthaltsraum 1。一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "若确认为附加楼梯，已测踏面间高差在 140–210 mm 内，可测直行踏步进深 165/212 mm（高/进深）落在表列范围。转弯踏步、短踏步前缘构造和有效净宽待核实。",
+          "context": [
+            "3iiulDNQnAcQADMyyLvaYF",
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "13hkAYW3f8EQZx9qJuxtiD"
+          ],
+          "measurements": {
+            "踏面间高差 (mm)": [
+              165
+            ],
+            "可测直行踏步进深 (mm)": [
+              212
+            ]
+          }
+        },
+        {
+          "id": "S04a",
+          "status": "fail",
+          "role": "室内楼梯的直行踏步",
+          "evidence": "一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。比较相邻矩形踏面的高差与行进方向的水平间距，共 7 对。",
+          "result": "直行踏步的 2r + t 约 542 mm，低于 590–650 mm 的舒适性参考。转弯踏步需另沿行走线检查。",
+          "context": [],
+          "measurements": {
+            "直行踏步 2r + t (mm)": [
+              542
+            ]
+          }
+        },
+        {
+          "id": "S04b",
+          "status": "na",
+          "role": "室内楼梯",
+          "evidence": "IFC 楼梯 IsExternal 为 false。",
+          "result": "本项针对室外常规步行楼梯。",
+          "context": [],
+          "measurements": {}
+        },
+        {
+          "id": "S05a",
+          "status": "conditional",
+          "role": "办公楼室内楼梯，必要性待确认",
+          "evidence": "空间图推导楼梯连接 Level 0 → Level 1，层高 3300 mm。模型未给出完整通往室外的路线。邻近候选空间为 Aufenthaltsraum 1、Aufenthaltsraum 1。一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "网格中可见 20 个连续上升的踏面。若该连续梯段属必要楼梯，超过 18 级建议。起止楼面交界仍需复核。",
+          "context": [
+            "3iiulDNQnAcQADMyyLvaYF",
+            "2xKRlNsxz30BmGdZ8l8hn5",
+            "13hkAYW3f8EQZx9qJuxtiD"
+          ],
+          "measurements": {
+            "建模踏面数": 20
+          }
+        },
+        {
+          "id": "S05b",
+          "status": "conditional",
+          "role": "办公楼室内楼梯，必要性待确认",
+          "evidence": "空间图推导楼梯连接 Level 0 → Level 1，层高 3300 mm。模型未给出完整通往室外的路线。邻近候选空间为 Aufenthaltsraum 1、Aufenthaltsraum 1。一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "楼梯网格的转弯处仍有连续高差，未见一体建模的中间水平平台。若属于必要楼梯，3300 mm 层高触发平台要求。邻近楼板是否另形成平台需复核，平台宽度待核实。",
+          "context": [
+            "13hkAYW3f8EQZx9qJuxtiD"
+          ],
+          "measurements": {
+            "层高 (mm)": 3300
+          }
+        },
+        {
+          "id": "S05c",
+          "status": "unknown",
+          "role": "中间平台待确认",
+          "evidence": "一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "未识别到可独立测量的中间平台。需确认平台和行走方向后再比较长度。",
+          "context": [
+            "13hkAYW3f8EQZx9qJuxtiD"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S06a",
+          "status": "unknown",
+          "role": "楼梯通行净空",
+          "evidence": "从 42 个踏面网格内部采样点向上投射，检测投影相交的楼板、梁、屋面和饰面。",
+          "result": "已抽测点在上方 2000 mm 内未与候选构件相交。通行带边缘和起止平台未完成全范围测量。",
+          "context": [
+            "13hkAYW3f8EQZx9qJuxtiD"
+          ],
+          "measurements": {
+            "踏面采样点数": 42
+          }
+        },
+        {
+          "id": "S06b",
+          "status": "unknown",
+          "role": "常规楼梯，需核查固定扶手",
+          "evidence": "一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "模型没有独立 IfcRailing。楼梯超过 5 级，直行踏步坡度超过 1:4。需要核实几何中是否另有扶手及其高度。",
+          "context": [],
+          "measurements": {}
+        }
+      ]
+    },
+    {
+      "guid": "2eabwMSwz7av_TICTH09do",
+      "step": 191532,
+      "ifcClass": "IfcStair",
+      "label": "楼梯 02",
+      "storey": "Level -1",
+      "parameters": {
+        "构件名称": " ",
+        "梯段数量": "待核实",
+        "踏步数（逐梯段）": "20 个踏面（整梯几何）",
+        "踏步高度（逐梯段）": "165 mm（相邻踏面实测）",
+        "踏步进深（逐梯段）": "212 mm（仅直行踏步实测）",
+        "梯段几何宽（外包）": "待核实",
+        "梯段几何总升高": "200 mm",
+        "连接楼层": "Level -1 → Level 0",
+        "楼层标高差（逐层）": "3300 mm",
+        "IFC 聚合平台数": "待核实"
+      },
+      "checks": [
+        {
+          "id": "S02d",
+          "status": "conditional",
+          "role": "办公楼室内楼梯，必要性待确认",
+          "evidence": "空间图推导楼梯连接 Level -1 → Level 0，层高 3300 mm。模型未给出完整通往室外的路线。邻近候选空间为 Gang 1、Großraumbüro、Gang 2、Büro 3、Gang 2、Empfang、Gang 1、Büro 3。一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "若适用第 4 行，已测踏面间高差 165 mm 在 140–190 mm 内。可测直行段踏步高/进深为 165/212 mm，进深低于 260 mm。转弯踏步的行走线进深、梯段有效净宽和起止处高差待核实。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz",
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P",
+            "21WAOHT$968BpnnMnxA5iu"
+          ],
+          "measurements": {
+            "踏面间高差 (mm)": [
+              165
+            ],
+            "可测直行踏步进深 (mm)": [
+              212
+            ]
+          }
+        },
+        {
+          "id": "S02e",
+          "status": "conditional",
+          "role": "办公楼室内楼梯，必要性待确认",
+          "evidence": "空间图推导楼梯连接 Level -1 → Level 0，层高 3300 mm。模型未给出完整通往室外的路线。邻近候选空间为 Gang 1、Großraumbüro、Gang 2、Büro 3、Gang 2、Empfang、Gang 1、Büro 3。一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "若确认为附加楼梯，已测踏面间高差在 140–210 mm 内，可测直行踏步进深 165/212 mm（高/进深）落在表列范围。转弯踏步、短踏步前缘构造和有效净宽待核实。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz",
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P",
+            "21WAOHT$968BpnnMnxA5iu"
+          ],
+          "measurements": {
+            "踏面间高差 (mm)": [
+              165
+            ],
+            "可测直行踏步进深 (mm)": [
+              212
+            ]
+          }
+        },
+        {
+          "id": "S04a",
+          "status": "fail",
+          "role": "室内楼梯的直行踏步",
+          "evidence": "一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。比较相邻矩形踏面的高差与行进方向的水平间距，共 7 对。",
+          "result": "直行踏步的 2r + t 约 542 mm，低于 590–650 mm 的舒适性参考。转弯踏步需另沿行走线检查。",
+          "context": [],
+          "measurements": {
+            "直行踏步 2r + t (mm)": [
+              542
+            ]
+          }
+        },
+        {
+          "id": "S04b",
+          "status": "na",
+          "role": "室内楼梯",
+          "evidence": "IFC 楼梯 IsExternal 为 false。",
+          "result": "本项针对室外常规步行楼梯。",
+          "context": [],
+          "measurements": {}
+        },
+        {
+          "id": "S05a",
+          "status": "conditional",
+          "role": "办公楼室内楼梯，必要性待确认",
+          "evidence": "空间图推导楼梯连接 Level -1 → Level 0，层高 3300 mm。模型未给出完整通往室外的路线。邻近候选空间为 Gang 1、Großraumbüro、Gang 2、Büro 3、Gang 2、Empfang、Gang 1、Büro 3。一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "网格中可见 20 个连续上升的踏面。若该连续梯段属必要楼梯，超过 18 级建议。起止楼面交界仍需复核。",
+          "context": [
+            "0ru$fqlaH4URxc9yY18p5K",
+            "1q7TGIj39Bnut4kr5jgTYe",
+            "0EBtYVKJ90SAWQ868lSTRL",
+            "21b4f7wfPA79cRfcU$zBFz",
+            "1ekDwndsn5W9xdNiWHB7Kv",
+            "3aCo2x9cTDexrE2n5$hUaU",
+            "383Fz5fVX3VeU7FCODW$9T",
+            "1Vf5I_DWf9SQv6uvEwom4P",
+            "21WAOHT$968BpnnMnxA5iu"
+          ],
+          "measurements": {
+            "建模踏面数": 20
+          }
+        },
+        {
+          "id": "S05b",
+          "status": "conditional",
+          "role": "办公楼室内楼梯，必要性待确认",
+          "evidence": "空间图推导楼梯连接 Level -1 → Level 0，层高 3300 mm。模型未给出完整通往室外的路线。邻近候选空间为 Gang 1、Großraumbüro、Gang 2、Büro 3、Gang 2、Empfang、Gang 1、Büro 3。一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "楼梯网格的转弯处仍有连续高差，未见一体建模的中间水平平台。若属于必要楼梯，3300 mm 层高触发平台要求。邻近楼板是否另形成平台需复核，平台宽度待核实。",
+          "context": [
+            "21WAOHT$968BpnnMnxA5iu"
+          ],
+          "measurements": {
+            "层高 (mm)": 3300
+          }
+        },
+        {
+          "id": "S05c",
+          "status": "unknown",
+          "role": "中间平台待确认",
+          "evidence": "一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "未识别到可独立测量的中间平台。需确认平台和行走方向后再比较长度。",
+          "context": [
+            "21WAOHT$968BpnnMnxA5iu"
+          ],
+          "measurements": {}
+        },
+        {
+          "id": "S06a",
+          "status": "unknown",
+          "role": "楼梯通行净空",
+          "evidence": "从 42 个踏面网格内部采样点向上投射，检测投影相交的楼板、梁、屋面和饰面。",
+          "result": "已抽测点在上方 2000 mm 内未与候选构件相交。通行带边缘和起止平台未完成全范围测量。",
+          "context": [
+            "21WAOHT$968BpnnMnxA5iu"
+          ],
+          "measurements": {
+            "踏面采样点数": 42
+          }
+        },
+        {
+          "id": "S06b",
+          "status": "unknown",
+          "role": "常规楼梯，需核查固定扶手",
+          "evidence": "一体式楼梯网格提取到 20 个踏面顶标高，相邻踏面高差 165 mm，含转弯踏步。",
+          "result": "模型没有独立 IfcRailing。楼梯超过 5 级，直行踏步坡度超过 1:4。需要核实几何中是否另有扶手及其高度。",
+          "context": [],
+          "measurements": {}
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "D02": {
+      "title": "住宅单扇入户门净宽是否达到 900 mm？",
+      "basis": "p.113 的住宅门宽表规定，单扇入户门通行净宽至少 900 mm。这里的入户门是从公共走廊、外廊等进入某一户住宅的门。门洞宽和实际能走过的净宽是两个尺寸，p.114 的门框详图说明了两者的区别。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ],
+        [
+          146,
+          "Rooms · Access · Entrance, figs. 1–6"
+        ]
+      ]
+    },
+    "D03a": {
+      "title": "普通单扇房间门的净宽是否符合书中参考？",
+      "basis": "p.113 的住宅门宽表把普通单扇房间门的通行净宽写为约 800 mm。这里检查住宅内通往卧室、起居室等普通房间的门。浴室／WC 和入户门在表里各有单独条目。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · residential door-width table"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ]
+      ]
+    },
+    "D03b": {
+      "title": "普通浴室／WC 单扇门的净宽是否符合书中参考？",
+      "basis": "p.113 的住宅门宽表把普通单扇浴室或 WC 门的通行净宽写为约 700 mm。这一条按普通住宅浴室／WC 的用途选用。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · residential door-width table"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ]
+      ]
+    },
+    "D03c": {
+      "title": "住宅建筑单扇前门的净宽是否符合书中参考？",
+      "basis": "p.113 把住宅建筑的主要对外前门单列。单扇前门的通行净宽写为可达 1150 mm。书中还把后门、院门、阳台门和露台门列为不同的外门类型。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · residential door-width table"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ]
+      ]
+    },
+    "D03d": {
+      "title": "住宅普通双扇房间门的净宽是否符合书中参考？",
+      "basis": "p.113 给普通住宅双扇房间门的通行净宽参考值为约 1700 mm。按两扇打开后的总净宽比较。若日常只开一扇，可以另外报告这一使用状态的净宽。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · residential door-width table"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ]
+      ]
+    },
+    "D03e": {
+      "title": "住宅建筑双扇前门的净宽是否符合书中参考？",
+      "basis": "p.113 列出住宅建筑双扇前门的通行净宽参考范围为 1400–2250 mm。这里的前门是从室外进入住宅建筑主要入口的门，用两扇全开后的总净宽比较。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · residential door-width table"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 2–7"
+        ]
+      ]
+    },
+    "D04a": {
+      "title": "住宅室内门洞高度是否达到 2100 mm？",
+      "basis": "p.113 在住宅门宽表下紧接着列出室内门 clear opening height，最小 2100 mm，较佳 2100–2250 mm。该高度条目未明确说明是否适用于所有建筑，本实验将其用于住宅室内门。p.114 图 7 把 clear opening height 标到墙体洞口上缘，另把 clear pass-through height 标到上门框下缘。IFC 取关联墙体门洞几何的竖向尺寸。",
+      "sources": [
+        [
+          113,
+          "Doors · Arrangement · internal clear opening height"
+        ],
+        [
+          114,
+          "Doors · Construction Details · figs. 1–2, 7"
+        ]
+      ]
+    },
+    "D05": {
+      "title": "门洞尺寸是否符合优选模数，宽门洞是否采用双扇？",
+      "basis": "p.114 图 1 的粗框标出 11 个优选门洞组合（宽 × 高，mm）。1875 高为 875 宽。2000 高为 625、750、875、1000、1750、2000 宽。2125 高为 750、875、1000、1125 宽。其中 1750 × 2000 和 2000 × 2000 的虚线标记表示通常配双扇门。正文建议特殊门洞的宽、高各取德国 125 mm 模数的整数倍。",
+      "sources": [
+        [
+          114,
+          "Doors · Construction Details · fig. 1"
+        ]
+      ]
+    },
+    "D07b": {
+      "title": "门的布置是否匹配走廊宽度建议？",
+      "basis": "p.148 图 2 按门位、开启方向和人流量列出走廊宽度建议。在住宅走廊只有一侧有门、门都向房间内开且人流较少时，表中的参考宽度是 900 mm。",
+      "sources": [
+        [
+          148,
+          "Rooms · Access · fig. 2 and corridor widths"
+        ]
+      ]
+    },
+    "D09": {
+      "title": "办公楼对公众开放的无障碍入口是否满足通行要求？",
+      "basis": "p.25 引述的 MBO 条文要求，对公众开放的办公楼应可经至少一个无台阶、通行净宽至少 900 mm 的入口进入，并在门前留出足够的活动空间。p.22 图 1、2 分别示意手动平开门和手动推拉门的活动区。手动平开门图例中，拉门侧至少宽 1500 mm、深 1500 mm，推门侧至少宽 1500 mm、深 1200 mm，两侧均标出门把手一边至少 500 mm 的操作余量。",
+      "sources": [
+        [
+          25,
+          "Accessible Building · MBO § 50 (2)–(3)"
+        ],
+        [
+          22,
+          "Accessible Public Buildings · figs. 1–2"
+        ],
+        [
+          238,
+          "Office Buildings · Entrance area, fig. 1"
+        ]
+      ]
+    },
+    "S02d": {
+      "title": "「其他建筑」的必要楼梯净宽和踏步尺寸是否满足？",
+      "basis": "p.121 图 3 前三行专列不超过两层的住宅建筑。第 4 行的「其他建筑」包括普通办公楼等非住宅建筑，也包括超过两层的普通住宅建筑。第 4 行只查这些建筑中的必要楼梯。结合脚注 2、3，净宽至少 1000 mm，踏步高度 140–190 mm，踏步进深 260–370 mm。短踏步的前缘突出量按图下注释另核。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 15–16"
+        ],
+        [
+          121,
+          "Stairs · Regulations · figs. 1–3 and notes"
+        ],
+        [
+          122,
+          "Stairs · Construction · figs. 1, 11"
+        ]
+      ]
+    },
+    "S02e": {
+      "title": "非必要附加楼梯的净宽和踏步尺寸是否满足？",
+      "basis": "p.121 图 3 第 5 行适用于非必要附加楼梯。结合脚注 2、3，可用净宽至少 500 mm，踏步高度 140–210 mm，踏步进深 210–370 mm。净宽量墙面或扶手内侧之间实际可用的距离，进深量相邻踏步前缘之间的水平距离。短踏步的前缘突出量按图下注释另核。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 15–16"
+        ],
+        [
+          121,
+          "Stairs · Regulations · figs. 1–3 and notes"
+        ],
+        [
+          122,
+          "Stairs · Construction · figs. 1, 11"
+        ]
+      ]
+    },
+    "S04a": {
+      "title": "室内楼梯的步长组合是否落在舒适性参考内？",
+      "basis": "p.121 用成人在平地上迈一步的距离作舒适性参考，约为 590–650 mm。楼梯用两倍踏步高度加一次踏步进深来估算这个值，即 2r + t。书中还举了约 30° 坡度和 170/290 mm 的舒适组合。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 1–3, 11–14"
+        ],
+        [
+          121,
+          "Stairs · Regulations · text"
+        ]
+      ]
+    },
+    "S04b": {
+      "title": "室外楼梯的踏步组合是否接近低台阶建议？",
+      "basis": "p.121 建议室外楼梯采用较低、较深的踏步，并给出高 120 mm、进深 410 mm 和高 160 mm、进深 300 mm 这类组合。它们用来说明室外台阶可以走得更平缓。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 1–3, 11–14"
+        ],
+        [
+          121,
+          "Stairs · Regulations · text"
+        ]
+      ]
+    },
+    "S05a": {
+      "title": "必要楼梯的连续梯段级数是否合适？",
+      "basis": "p.120 把必要楼梯两处平面之间的连续梯段写为至少 3 级，通常建议至多 18 级再设平台。书里把 18 级明确写作建议，并提到纪念性或强调空间表现的楼梯可有例外。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 5, 14"
+        ],
+        [
+          121,
+          "Stairs · Regulations · fig. 6"
+        ]
+      ]
+    },
+    "S05b": {
+      "title": "必要楼梯是否设了平台，平台净宽是否足够？",
+      "basis": "p.121 图 6 说明，层高达到 2.75 m 的必要楼梯需要平台，平台的可用宽度至少应等于梯段的可用宽度。这里比较的是通行带的宽度。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 5, 14"
+        ],
+        [
+          121,
+          "Stairs · Regulations · fig. 6"
+        ]
+      ]
+    },
+    "S05c": {
+      "title": "平台长度是否符合所选步长组合？",
+      "basis": "p.120 给出平台长度的参考算法。步长是人在平地上迈一步的距离，书中的例子用 2 倍踏步高度加 1 个踏步进深来估算。平台长度再用计划在平台上迈的步数乘以这个步长，加 1 个踏步进深。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 5, 14"
+        ],
+        [
+          121,
+          "Stairs · Regulations · fig. 6"
+        ]
+      ]
+    },
+    "S06a": {
+      "title": "楼梯通行范围的净高是否达到 2.0 m？",
+      "basis": "p.120 图 3 和 p.121 图 2 示意楼梯通行范围的净高至少为 2000 mm。净高是人走的踏步位置到正上方梁底、上层梯段底或顶棚的竖向距离。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 3, 6–9, 15, 17"
+        ],
+        [
+          121,
+          "Stairs · Regulations · fig. 2"
+        ],
+        [
+          122,
+          "Stairs · Construction · figs. 2–3"
+        ]
+      ]
+    },
+    "S06b": {
+      "title": "楼梯是否需要扶手？扶手设置和高度是否满足？",
+      "basis": "p.120 图 15 要求楼梯有固定扶手，梯宽超过 4 m 时还要加中央扶手。图 6 画出少于 5 级和坡度小于 1:4 的两种可免设情形。对图 3 所示的常规楼梯，从踏步前缘竖直量到扶手顶，至少应为 900 mm。",
+      "sources": [
+        [
+          120,
+          "Stairs · Principles · figs. 3, 6, 15, 17"
+        ],
+        [
+          121,
+          "Stairs · Regulations · fig. 2"
+        ],
+        [
+          122,
+          "Stairs · Construction · figs. 2–3"
+        ]
+      ]
+    }
+  }
+}

@@ -30,6 +30,11 @@ FORCE_ACTIVE = {'R27': 'step-free access / lifts: 256 models, 201 fail — core 
                 'R55': 'spiral stair as sole stair (64 / 20): user decision 2026-10-23 — core topic T01',
                 'R79': 'internal corridor width 1.00 (70 / 29): user decision 2026-10-23 — core topic T10'}
 
+# final set (user decision 2026-10-27): the rules carried forward. Shown on the site as its own tier "最终" next to
+# 在用 / 归档; in _status.json they stay status=active (viewer records, IF and scenario builders key on that) plus final=true
+FINAL = ['R07', 'R05', 'R24', 'R44', 'R04', 'R43', 'R25', 'R10',
+         'R56']   # 2026-10-27, user: add the rule for non-essential stairs
+
 RULES = {}
 for fn in ('rules_pilot.jsonl', 'rules_office.jsonl', 'rules_general.jsonl'):
     for l in open(os.path.join(HERE, fn), encoding='utf-8'):
@@ -40,8 +45,11 @@ theirs = json.load(open(cand[-1], encoding='utf-8')) if cand else None
 dec = json.load(open(os.path.join(HERE, 'decisions.json'), encoding='utf-8'))
 core = {r for t in dec['topics'] if t['tier'] == 'core' for r in t['rules']}
 
-rv_path = os.path.join(HERE, '_review.json')
-REVIEW = json.load(open(rv_path, encoding='utf-8'))['rules'] if os.path.exists(rv_path) else {}
+# review decisions: earlier rounds (_review_<date>.json, decisions only) first, then the current _review.json on top
+REVIEW = {}
+for rv_path in sorted(glob.glob(os.path.join(HERE, '_review_*.json'))) + [os.path.join(HERE, '_review.json')]:
+    if os.path.exists(rv_path):
+        REVIEW.update(json.load(open(rv_path, encoding='utf-8'))['rules'])
 status, rows = {}, []
 for rid, r in RULES.items():
     mc = mine[rid]['context']; m = mc; mf = mine[rid]['fires']
@@ -67,10 +75,12 @@ for rid, r in RULES.items():
         flag = f'review (one-sided): my context matches in {m} models, the colleague sweep finds it in only {th}'
     if keep and th is not None and th >= THRESHOLD and m < THRESHOLD:
         flag = f'review (one-sided): the colleague sweep finds it in {th} models, my context matches in only {m}'
-    status[rid] = dict(status=st, mine_fires=mf, mine_context=mc, theirs_applicable=th, theirs_judged=thj, basis=basis, flag=flag, core=rid in core)
+    if rid in FINAL and st != 'active':
+        st = 'active'; basis += '; final set (user decision 2026-10-27)'
+    status[rid] = dict(status=st, final=rid in FINAL, mine_fires=mf, mine_context=mc, theirs_applicable=th, theirs_judged=thj, basis=basis, flag=flag, core=rid in core)
     rows.append(dict(rid=rid, title=r['title'], status=st, mine_fires=mf, mine_context=mc, theirs_applicable=th, theirs_judged=thj, K=','.join(r['from']), core=rid in core, flag=flag))
 
-out = dict(threshold=THRESHOLD, criterion='max(mine_context, theirs_applicable) >= threshold; one-sided ones flagged for manual review', n_models=370, source_theirs=os.path.basename(cand[-1]) if cand else None, rules=status)
+out = dict(final=FINAL, threshold=THRESHOLD, criterion='max(mine_context, theirs_applicable) >= threshold; one-sided ones flagged for manual review', n_models=370, source_theirs=os.path.basename(cand[-1]) if cand else None, rules=status)
 json.dump(out, open(os.path.join(HERE, '_status.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 os.makedirs(os.path.join(ROOT, 'runs', 'scan370'), exist_ok=True)
 rows.sort(key=lambda x: (x['status'] != 'active', -min(x['mine_context'], x['theirs_applicable'] if x['theirs_applicable'] is not None else x['mine_context'])))

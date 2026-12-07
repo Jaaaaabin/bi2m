@@ -38,11 +38,6 @@ def compute_content_key(path):
     return digest.hexdigest()[:KEY_HEX_CHARS]
 
 
-def compute_content_key_from_bytes(data):
-    """Same key, for bytes already in memory."""
-    return hashlib.sha256(data).hexdigest()[:KEY_HEX_CHARS]
-
-
 def _unescape_step_string(value):
     return value.decode("utf-8", "replace").replace("''", "'") if value is not None else None
 

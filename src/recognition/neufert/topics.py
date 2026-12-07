@@ -40,9 +40,3 @@ def category_id(suffix):
 def intent_types(suffix):
     return [f"{category_id(suffix)}_{outcome}" for outcome in OUTCOMES]
 
-
-def topic_by_category(category_id_):
-    for suffix, topic, level, classes in TOPICS:
-        if category_id(suffix) == category_id_:
-            return suffix, topic, level, classes
-    raise KeyError(category_id_)

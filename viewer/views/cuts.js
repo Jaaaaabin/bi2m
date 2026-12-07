@@ -55,14 +55,6 @@ export function measureStorey(ctx, name) {
   return { name, floorY: box.min.y, box };
 }
 
-/** Removes every plane this module (or anyone) created on this world's components. */
-export function clearCuts(world) {
-  const clipper = world.components.get(OBC.Clipper);
-  const n = clipper.list.length;
-  clipper.deleteAll();
-  return n;
-}
-
 /**
  * Applies a resolved `cut` spec. Always clears first: the spec is the whole
  * state of the view, so `kind: "none"` means no planes.

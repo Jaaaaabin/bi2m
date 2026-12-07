@@ -1,0 +1,173 @@
+[
+  {
+    "id": "D02", "group": "door", "scope": "core", "kind": "limit",
+    "title": ["住宅单扇入户门净宽是否达到 900 mm？", "Does a single-leaf flat entrance provide 900 mm clear width?"],
+    "target": ["从公共区域进入某一户住宅的单扇门。", "A single-leaf door from a shared area into an individual flat."],
+    "basis": ["p.113 的住宅门宽表规定，单扇入户门通行净宽至少 900 mm。这里的入户门是从公共走廊、外廊等进入某一户住宅的门。门洞宽和实际能走过的净宽是两个尺寸，p.114 的门框详图说明了两者的区别。", "The residential door table on p.113 gives a minimum clear width of 900 mm for a single-leaf door into an individual flat. The frame details on p.114 illustrate why the wall opening and the passage available to a person have different widths."],
+    "criterion": ["通行净宽至少 900 mm。低于 900 mm 时，报告少了多少。", "Clear passage must be at least 900 mm wide. Report the shortfall if it is narrower."],
+    "example": ["假设 A02 门外是公寓公共走廊，门内是 A02 户的玄关和起居区，且只有一扇门扇。墙上预留的门洞宽 950 mm，门打开后，门框与门扇之间可实际通行的净宽只有 850 mm。该门按入户门检查，净宽比 900 mm 少 50 mm，结论为不满足。", "Suppose a common corridor leads through a single leaf into flat A02's entry hall and living area. The wall opening is 950 mm wide, and the clear passage between the frame and open leaf is 850 mm. The flat entrance criterion applies. The clear width falls 50 mm short of 900 mm."],
+    "sources": [[113, "Doors · Arrangement"], [114, "Doors · Construction Details · figs. 2–7"], [146, "Rooms · Access · Entrance, figs. 1–6"]]
+  },
+  {
+    "id": "D03a", "group": "door", "scope": "extension", "kind": "guidance",
+    "title": ["普通单扇房间门的净宽是否符合书中参考？", "How does the ordinary single-leaf room door compare with the width reference?"],
+    "target": ["住宅内通往普通房间的单扇门。", "A single-leaf door to an ordinary room within a dwelling."],
+    "basis": ["p.113 的住宅门宽表把普通单扇房间门的通行净宽写为约 800 mm。这里检查住宅内通往卧室、起居室等普通房间的门。浴室／WC 和入户门在表里各有单独条目。", "The residential table on p.113 gives about 800 mm of clear width for single-leaf doors to ordinary rooms such as bedrooms and living rooms. Bathroom/WC and flat entrance doors have their own entries."],
+    "criterion": ["用门正常开启时的通行净宽与约 800 mm 比较，差值作为设计参考。", "Compare the clear passage at the normal open position with about 800 mm. Use the difference as design feedback."],
+    "example": ["假设 A02 户内从走道进卧室的是一扇单扇平开门。门框外宽 850 mm，门打开到正常使用位置时，可走过的净宽为 760 mm。卡片按普通房间门列出 760 mm，比约 800 mm 的参考值窄 40 mm，作为设计复核提示。", "Suppose a single swing door leads from the hall of flat A02 into a bedroom. The outside frame width is 850 mm and the clear passage at the normal open position is 760 mm. The card compares 760 mm with the ordinary room-door reference of about 800 mm and flags the 40 mm difference for design review."],
+    "sources": [[113, "Doors · Arrangement · residential door-width table"], [114, "Doors · Construction Details · figs. 2–7"]]
+  },
+  {
+    "id": "D03b", "group": "door", "scope": "extension", "kind": "guidance",
+    "title": ["普通浴室／WC 单扇门的净宽是否符合书中参考？", "How does the ordinary single-leaf bath/WC door compare with the width reference?"],
+    "target": ["住宅内普通浴室或 WC 的单扇门。", "A single-leaf door to an ordinary residential bath or WC."],
+    "basis": ["p.113 的住宅门宽表把普通单扇浴室或 WC 门的通行净宽写为约 700 mm。这一条按普通住宅浴室／WC 的用途选用。", "The p.113 residential table gives about 700 mm of clear width for a single-leaf door to an ordinary bathroom or WC in a dwelling."],
+    "criterion": ["用门正常开启时的通行净宽与约 700 mm 比较，差值作为设计参考。", "Compare the clear passage at the normal open position with about 700 mm. Use the difference as design feedback."],
+    "example": ["假设一户住宅的走道通往普通 WC，入口是一扇单扇门。门打开到日常使用位置后，可通行净宽为 660 mm。按普通 WC 门约 700 mm 的参考值比较，卡片记录实际净宽少 40 mm，给出设计复核提示。", "Suppose a hall within a flat leads to an ordinary WC through a single leaf. The clear passage at its usual open position is 660 mm. The card compares that width with the ordinary WC door reference of about 700 mm and flags the 40 mm difference for design review."],
+    "sources": [[113, "Doors · Arrangement · residential door-width table"], [114, "Doors · Construction Details · figs. 2–7"]]
+  },
+  {
+    "id": "D03c", "group": "door", "scope": "extension", "kind": "guidance",
+    "title": ["住宅建筑单扇前门的净宽是否符合书中参考？", "How does the single-leaf residential front door compare with the width reference?"],
+    "target": ["住宅建筑的单扇主要前门。", "The single-leaf main front door of a residential building."],
+    "basis": ["p.113 把住宅建筑的主要对外前门单列。单扇前门的通行净宽写为可达 1150 mm。书中还把后门、院门、阳台门和露台门列为不同的外门类型。", "On p.113 the principal front door of a residential building has its own entry. For a single leaf, the table lists a clear width of up to 1150 mm. The book lists back, yard, balcony and patio doors as distinct external door types."],
+    "criterion": ["将通行净宽与书中所列的可达值 1150 mm 比较，差值作为设计参考。", "Compare the clear width with the listed value of up to 1150 mm for design feedback."],
+    "example": ["假设从室外主步道进入公寓楼公共门厅的是一扇单扇门，打开后通行净宽为 1200 mm。同一建筑二楼另有一扇从卧室通向阳台的门。这张卡检查公共门厅的前门，记录它比书中所列可达值宽 50 mm，作为设计比较。", "Suppose the main outdoor approach enters a shared apartment lobby through one leaf with a clear width of 1200 mm. A separate upstairs door leads from a bedroom to a balcony. This card evaluates the lobby front door and records that it is 50 mm wider than the value listed in the book for design comparison."],
+    "sources": [[113, "Doors · Arrangement · residential door-width table"], [114, "Doors · Construction Details · figs. 2–7"]]
+  },
+  {
+    "id": "D03d", "group": "door", "scope": "extension", "kind": "guidance",
+    "title": ["住宅普通双扇房间门的净宽是否符合书中参考？", "How does the ordinary double-leaf residential room door compare with the width reference?"],
+    "target": ["住宅内普通房间之间的双扇门。", "A double-leaf door between ordinary residential rooms."],
+    "basis": ["p.113 给普通住宅双扇房间门的通行净宽参考值为约 1700 mm。按两扇打开后的总净宽比较。若日常只开一扇，可以另外报告这一使用状态的净宽。", "The p.113 reference for a double-leaf door to an ordinary residential room is about 1700 mm of clear width. Compare the total passage with both leaves open. The usual single-leaf passage can be reported separately when relevant."],
+    "criterion": ["用两扇全开时的总净宽与约 1700 mm 比较，另记日常单扇开启的净宽。差值作为设计参考。", "Compare the clear width with both leaves open with about 1700 mm, and record the daily single-leaf width separately. Use the difference as design feedback."],
+    "example": ["假设从住宅内走道进入起居室的是一对平开门。平时只开主扇，通行净宽 830 mm。搬家具时两扇全开，总净宽 1600 mm。卡片用 1600 mm 与双扇房间门的约 1700 mm 比较，记录少 100 mm，同时注明日常单开只有 830 mm。", "Suppose a pair of swing leaves connects a hall within a dwelling to its living room. The active leaf provides 830 mm of clear width in daily use. Both leaves open for furniture moves, providing 1600 mm in total. The card compares 1600 mm with the double-room-door reference of about 1700 mm, records the 100 mm difference, and notes the daily width."],
+    "sources": [[113, "Doors · Arrangement · residential door-width table"], [114, "Doors · Construction Details · figs. 2–7"]]
+  },
+  {
+    "id": "D03e", "group": "door", "scope": "extension", "kind": "guidance",
+    "title": ["住宅建筑双扇前门的净宽是否符合书中参考？", "How does the double-leaf residential front door compare with the width reference?"],
+    "target": ["住宅建筑主要入口的双扇前门。", "A double-leaf front door at the main residential building entrance."],
+    "basis": ["p.113 列出住宅建筑双扇前门的通行净宽参考范围为 1400–2250 mm。这里的前门是从室外进入住宅建筑主要入口的门，用两扇全开后的总净宽比较。", "The p.113 table lists a clear-width reference range of 1400–2250 mm for double-leaf front doors at the principal entrance to a residential building. Compare the total clear passage with both leaves open."],
+    "criterion": ["核对两扇全开时的净宽是否落在 1400–2250 mm 的参考范围内，另记日常单扇开启的净宽。", "Check whether the clear width with both leaves open falls in the 1400–2250 mm reference range. Record the daily single-leaf width separately."],
+    "example": ["假设公寓楼临街主入口从室外进入公共门厅，采用一主一副两扇门。平时只开主扇，通行净宽 900 mm。两扇全开后总净宽为 1300 mm。卡片记录全开尺寸低于参考范围下端 100 mm，给出设计复核提示。", "Suppose the principal street entrance to an apartment lobby has an active and a secondary leaf. The active leaf gives 900 mm of clear width in normal use. Opening both leaves yields 1300 mm. The card reports that the full opening is 100 mm below the reference range and flags it for design review."],
+    "sources": [[113, "Doors · Arrangement · residential door-width table"], [114, "Doors · Construction Details · figs. 2–7"]]
+  },
+  {
+    "id": "D04a", "group": "door", "scope": "extension", "kind": "limit",
+    "title": ["住宅室内门洞高度是否达到 2100 mm？", "Does the residential internal door opening reach 2100 mm?"],
+    "target": ["住宅室内门所在的墙体净洞口。住宅用途或室内门角色待确认时给条件性结果。", "The clear wall opening for an internal door in a residential building. Give a conditional result when the residential use or internal-door role is unconfirmed."],
+    "basis": ["p.113 在住宅门宽表下紧接着列出室内门 clear opening height，最小 2100 mm，较佳 2100–2250 mm。该高度条目未明确说明是否适用于所有建筑，本实验将其用于住宅室内门。p.114 图 7 把 clear opening height 标到墙体洞口上缘，另把 clear pass-through height 标到上门框下缘。IFC 取关联墙体门洞几何的竖向尺寸。", "On p.113 the internal-door clear opening height appears directly after the residential door width table. It lists a 2100 mm minimum and a 2100–2250 mm preferred range. The height entry does not specify whether it applies to all buildings. This study applies it to residential internal doors. In p.114 fig. 7, clear opening height reaches the top of the wall opening, and clear pass-through height reaches the underside of the head frame. Use the vertical dimension of the linked IFC wall opening."],
+    "criterion": ["关联墙体门洞高至少 2100 mm。2100–2250 mm 是较佳范围，超过 2250 mm 仍满足最小值。缺少可量测墙体门洞时标为待核实。", "The linked wall opening must be at least 2100 mm high. The preferred range is 2100–2250 mm, and a larger opening still meets the minimum. Mark the result unverified when the wall opening cannot be measured."],
+    "example": ["一扇住宅室内门的墙体门洞高 2100 mm、门框处通行高度 2030 mm，D04a 达到基准。p.114 图 1 的 875 × 2000 mm 可以作为 D05 的优选模数。若用于住宅室内门，2000 mm 门洞高度仍比 D04a 基准少 100 mm。", "A residential internal door with a 2100 mm wall opening and a 2030 mm pass-through height at the frame meets D04a. The 875 × 2000 mm opening in p.114 fig. 1 is a preferred size under D05. If used for a residential internal door, its opening height is still 100 mm below the D04a benchmark."],
+    "sources": [[113, "Doors · Arrangement · internal clear opening height"], [114, "Doors · Construction Details · figs. 1–2, 7"]]
+  },
+  {
+    "id": "D05", "group": "door", "scope": "extension", "kind": "guidance",
+    "title": ["门洞尺寸是否符合优选模数，宽门洞是否采用双扇？", "Does the opening use a preferred modular size, and does a wide opening use two leaves?"],
+    "target": ["墙体预留门洞的宽高，以及宽门洞对应的门扇数量。", "The structural opening width and height, and the leaf count for wide openings."],
+    "basis": ["p.114 图 1 的粗框标出 11 个优选门洞组合（宽 × 高，mm）。1875 高为 875 宽。2000 高为 625、750、875、1000、1750、2000 宽。2125 高为 750、875、1000、1125 宽。其中 1750 × 2000 和 2000 × 2000 的虚线标记表示通常配双扇门。正文建议特殊门洞的宽、高各取德国 125 mm 模数的整数倍。", "The heavy outlines in p.114 fig. 1 mark 11 preferred opening sizes in mm. At 1875 high the width is 875. At 2000 high the widths are 625, 750, 875, 1000, 1750 and 2000. At 2125 high the widths are 750, 875, 1000 and 1125. The dashed markings at 1750 × 2000 and 2000 × 2000 indicate that these openings generally take double doors. For special sizes, the text recommends multiples of the German 125 mm module in both dimensions."],
+    "criterion": ["先比对 11 个优选组合。其余尺寸分别检查宽、高是否对齐 125 mm 模数。对图中标出的两组和宽度超过 1750 mm 的门洞，本实验核对是否采用双扇。任一已确认条件不满足时判为不符合。若尺寸符合但无法确认门扇数量，则交由人工核对。住宅室内门洞的 2100 mm 高度基准另由 D04a 核对。", "First compare the opening against the 11 preferred pairs. For other sizes, check both dimensions against the 125 mm module. This study checks for two leaves at the two marked sizes and at openings wider than 1750 mm. Report a fail if any confirmed criterion is unmet. If the dimensions pass but the leaf count is unverified, leave the verdict for manual review. D04a separately checks the 2100 mm opening-height benchmark for residential internal doors."],
+    "example": ["0001.ifc 的 #3182 门洞为 2500 × 2100 mm。它超出优选组合，宽对齐 125 mm 模数，高未对齐。门洞宽度超过 1750 mm，IFC 类型标为单扇右平开，因此这扇门按 D05 判为不符合。", "Door #3182 in 0001.ifc has a 2500 × 2100 mm opening. It is outside the preferred pairs. Its width aligns with the 125 mm module and its height falls off the module. The width exceeds 1750 mm and the IFC type indicates a single right-hand swing leaf, so the door fails D05."],
+    "sources": [[114, "Doors · Construction Details · fig. 1"]]
+  },
+  {
+    "id": "D07b", "group": "door", "scope": "extension", "kind": "guidance",
+    "title": ["门的布置是否匹配走廊宽度建议？", "Does corridor width match the door arrangement?"],
+    "target": ["门所在的住宅走廊区段。", "The section of residential corridor serving the door."],
+    "basis": ["p.148 图 2 按门位、开启方向和人流量列出走廊宽度建议。在住宅走廊只有一侧有门、门都向房间内开且人流较少时，表中的参考宽度是 900 mm。", "Fig. 2 on p.148 gives corridor-width recommendations by door arrangement, swing direction and traffic. For a residential corridor with doors on one side opening into the rooms and light traffic, the table gives 900 mm."],
+    "criterion": ["按门位、开启方向和人流量选表，再比较最窄净宽与对应参考值。", "Select the table entry by door arrangement, swing and traffic, then compare the narrowest usable width with that reference."],
+    "example": ["假设一户住宅的走道只在左侧有两扇卧室门，两扇门均向卧室内开，按户内低人流情形选表。走道最窄处两侧完成面间为 840 mm。卡片选用单侧内开、低人流的 900 mm 参考，记录该处窄 60 mm。", "Suppose a low-traffic corridor within a flat has two bedroom doors on the left side only, and both swing into their rooms. The narrowest gap between the finished wall faces is 840 mm. The card selects the 900 mm reference for one-sided doors opening into rooms with light traffic and reports a 60 mm difference."],
+    "sources": [[148, "Rooms · Access · fig. 2 and corridor widths"]]
+  },
+  {
+    "id": "D09", "group": "door", "scope": "extension", "kind": "limit",
+    "title": ["办公楼对公众开放的无障碍入口是否满足通行要求？", "Does the public accessible entrance to the office building meet the passage requirements?"],
+    "target": ["办公楼供公众使用的无障碍入口门，以及门两侧的通行和活动空间。", "The accessible entrance door serving the public at an office building, and the approach and maneuvering space on both sides."],
+    "basis": ["p.25 引述的 MBO 条文要求，对公众开放的办公楼应可经至少一个无台阶、通行净宽至少 900 mm 的入口进入，并在门前留出足够的活动空间。p.22 图 1、2 分别示意手动平开门和手动推拉门的活动区。手动平开门图例中，拉门侧至少宽 1500 mm、深 1500 mm，推门侧至少宽 1500 mm、深 1200 mm，两侧均标出门把手一边至少 500 mm 的操作余量。", "The MBO provisions cited on p.25 call for a publicly accessible office building to have a step-free entrance with a clear opening at least 900 mm wide and adequate space to maneuver at the door. Figs. 1 and 2 on p.22 show the spaces for manual hinged and manual sliding doors. For the manual hinged layout in fig. 1, the pull side is at least 1500 mm wide and 1500 mm deep, the push side is at least 1500 mm wide and 1200 mm deep, and at least 500 mm is available on the handle side on both approaches."],
+    "criterion": ["先从室外访客路径追踪到门厅、接待区等对公众开放的空间，结合入口标识、空间用途和门禁信息，确认要检查哪一处无障碍入口。楼里有多个入口时，逐一核实访客可用的无障碍路线。公众开放情况或入口用途未确认时，标为「适用性待确认」。对所选入口分别检查实际通行净宽是否至少 900 mm、从室外到门内是否有必须跨越的台阶、门两侧是否留有与门型和开启方向相符的活动空间。按匹配的 p.22 图例对照，空间或开启资料不足的项单列待核实。", "Trace the visitor approach from outside to public spaces such as the lobby or reception, and use entrance signs, room use and access-control information to identify the accessible entrance to check. Where there are multiple entrances, verify the accessible routes available to visitors. Mark applicability as unconfirmed if public access or the entrance role is unclear. For the selected entrance, separately check whether the clear passage is at least 900 mm, whether any step must be crossed between the outside and inside, and whether the maneuvering spaces fit the door type and swing. Use the matching p.22 figure and flag each item whose geometry or operation is unverified."],
+    "example": ["假设办公楼的无障碍访客路线从室外人行道经一扇手动平开门进入公共接待厅。门打开后净宽 920 mm，室外到门内连续无台阶，这两项满足。门两侧的活动区均宽 1500 mm，把手侧余量均为 550 mm。推门侧深 1250 mm，拉门侧受固定隔墙限制只深 1350 mm。按 p.22 图 1，拉门侧深度少 150 mm，卡片单独指出这一处。", "Suppose the accessible visitor route to an office reception runs from the sidewalk through a manual hinged entrance door. The open door provides 920 mm of clear width and the route is step-free, so those two checks pass. Both maneuvering areas are 1500 mm wide with 550 mm of handle-side clearance. The push side is 1250 mm deep, while a fixed partition limits the pull side to 1350 mm. Under p.22 fig. 1, the pull side is 150 mm short, which the card reports separately."],
+    "sources": [[25, "Accessible Building · MBO § 50 (2)–(3)"], [22, "Accessible Public Buildings · figs. 1–2"], [238, "Office Buildings · Entrance area, fig. 1"]]
+  },
+  {
+    "id": "S02d", "group": "stair", "scope": "core", "kind": "limit",
+    "title": ["「其他建筑」的必要楼梯净宽和踏步尺寸是否满足？", "Does the essential stair in the “other buildings” category meet the width, riser and going limits?"],
+    "target": ["需要核对是否适用 p.121 图 3 第 4 行的楼梯及其各梯段。", "A stair and its flights under review for applicability of p.121 fig. 3, row 4."],
+    "basis": ["p.121 图 3 前三行专列不超过两层的住宅建筑。第 4 行的「其他建筑」包括普通办公楼等非住宅建筑，也包括超过两层的普通住宅建筑。第 4 行只查这些建筑中的必要楼梯。结合脚注 2、3，净宽至少 1000 mm，踏步高度 140–190 mm，踏步进深 260–370 mm。短踏步的前缘突出量按图下注释另核。", "The first three rows of fig. 3 on p.121 cover residential buildings with no more than two storeys. The “other buildings” category in row 4 includes ordinary offices and other non-residential buildings, as well as ordinary residential buildings with more than two storeys. Row 4 covers their essential stairs. With notes 2 and 3, the limits are at least 1000 mm usable width, 140–190 mm rise, and 260–370 mm going. Review nosing overhang on short treads separately against the figure notes."],
+    "criterion": ["先结合 IFC 的建筑用途字段和空间布置判断用途。普通办公楼可归入「其他建筑」，两层办公楼也一样。住宅则结合楼层标高和平面核实整栋层数，再与前 3 行区分。混合用途、夹层或跃层住宅的归类不清时，标为「建筑类别待确认」，高层住宅或有专门疏散条件的场景另核相应依据。再从有人使用的楼层沿房间、走廊、门和连续梯段走到室外。若去掉该楼梯后，已核实的模型路线中该层无路通向室外，列为「必要楼梯候选」。路线有缺口或其他楼梯的作用不清时，标为「必要性待确认」。项目资料可确认楼梯角色。第 4 行适用时，在同一卡分别报告最窄净宽、逐级高度和进深。楼梯仅为候选时，尺寸结果加上「若按第 4 行检查」的前提。", "First use the IFC building-use information and room layout to classify the building. An ordinary office falls under “other buildings,” even if it has just two storeys. For housing, verify the storey count for the building from elevations and plans before choosing between the first three rows and row 4. Mark classification as unconfirmed where mixed uses, mezzanines or maisonettes make it unclear. Verify separate provisions for high-rise housing or cases with special egress conditions. Next trace rooms, corridors, doors and continuous flights from an occupied storey to the outside. If removing the stair leaves that storey with no verified model route outside, flag it as a candidate essential stair. If routes have gaps or other stairs have unclear roles, mark necessity as unconfirmed. Project information can confirm the role. Where row 4 applies, report the narrowest usable width and each rise and going on one card. For a candidate, make the dimensions finding conditional on row 4."],
+    "example": ["假设 IFC 有两层，两层都是办公区和会议室，按普通办公楼归入「其他建筑」。二层经走廊、东楼梯、首层门厅通到室外。核对其他可走路线后，去掉东楼梯就无法从二层走到室外，因此列为必要楼梯候选。若按第 4 行检查，梯段净宽 950 mm，少 50 mm。最后一级高 200 mm，超上限 10 mm。踏步进深均为 280 mm，在表列范围内。", "Suppose a two-storey IFC contains office and meeting rooms on both storeys, so it is classified as an ordinary office under “other buildings.” Its second storey connects to the outside through a corridor, the east stair and the ground-floor lobby. Reviewing the possible routes shows that removing the east stair would leave the second storey with no walkable route outside. The east stair is a candidate essential stair. If row 4 applies, the 950 mm usable width is 50 mm short, the final 200 mm rise is 10 mm over the limit, and the 280 mm goings are within the tabulated range."],
+    "sources": [[120, "Stairs · Principles · figs. 15–16"], [121, "Stairs · Regulations · figs. 1–3 and notes"], [122, "Stairs · Construction · figs. 1, 11"]]
+  },
+  {
+    "id": "S02e", "group": "stair", "scope": "core", "kind": "limit",
+    "title": ["非必要附加楼梯的净宽和踏步尺寸是否满足？", "Does the non-essential additional stair meet the width, riser and going limits?"],
+    "target": ["可能只作日常附加通行的楼梯及其各梯段。", "A stair that may serve only as an additional everyday connection, and its flights."],
+    "basis": ["p.121 图 3 第 5 行适用于非必要附加楼梯。结合脚注 2、3，可用净宽至少 500 mm，踏步高度 140–210 mm，踏步进深 210–370 mm。净宽量墙面或扶手内侧之间实际可用的距离，进深量相邻踏步前缘之间的水平距离。短踏步的前缘突出量按图下注释另核。", "Row 5 of fig. 3 on p.121 applies to non-essential additional stairs. With notes 2 and 3, the limits are at least 500 mm usable width, 140–210 mm rise, and 210–370 mm going. Measure usable width between the limiting wall or inside faces of the handrails, and going horizontally between consecutive nosings. Review nosing overhang on short treads separately against the figure notes."],
+    "criterion": ["先看这部楼梯连接哪些房间和楼层，判断它是否像日常捷径。再把这部楼梯从模型的通行路线中拿掉，逐层核对它服务的空间是否仍能经其他楼梯走到室外。如果其他路线已核实、用途也支持它只作额外连接，可列为「非必要附加楼梯候选」，按第 5 行给出条件性结果。若替代路线未走通，或现有线索同时指向附加通行和必要疏散，记为「必要性待确认」。项目资料明确它只作附加通行时，可确认其角色。最后在同一卡分别报告最窄净宽、逐级高度和进深，标出超限的位置。", "Identify the rooms and storeys this stair serves and look for evidence that it acts as an everyday shortcut. Then remove it from the model’s circulation routes and check each storey served for a walkable route outside via other stairs. If the alternative routes are verified and the layout supports the shortcut interpretation, flag the stair as a candidate non-essential addition and give a conditional result under row 5. Mark the role as unconfirmed if the alternative route cannot be verified or the evidence points to both shortcut use and required egress. Confirm the role when project information identifies it as an additional connection only. Report the narrowest usable width and the rise and going of each step on one card, locating any outliers."],
+    "example": ["假设办公楼有一部开放楼梯，供员工在二楼茶水间和三楼休息区之间抄近路。把它从路线图上拿掉，两层仍可经各自走廊进入核心筒楼梯并到室外。卡片据此把开放楼梯列为附加楼梯候选。若按第 5 行检查，最窄净宽 480 mm，少 20 mm。最上一级高 225 mm，超上限 15 mm。各级进深 250 mm，落在表列范围内。三项分别出结果，楼梯角色仍待确认。", "Suppose an open office stair gives staff a shortcut from the second-floor kitchenette to the third-floor lounge. With that stair removed from the route graph, both floors can still reach the outside via their corridors and the core stair. The open stair is a candidate additional connection. Under row 5, its 480 mm usable width is 20 mm short, the final 225 mm rise exceeds the limit by 15 mm, and all 250 mm goings lie within the tabulated range. Report all three results conditionally until the role is confirmed."],
+    "sources": [[120, "Stairs · Principles · figs. 15–16"], [121, "Stairs · Regulations · figs. 1–3 and notes"], [122, "Stairs · Construction · figs. 1, 11"]]
+  },
+  {
+    "id": "S04a", "group": "stair", "scope": "extension", "kind": "guidance",
+    "title": ["室内楼梯的步长组合是否落在舒适性参考内？", "Does an indoor stair match the stride reference?"],
+    "target": ["室内常用楼梯的各梯段。", "Each flight of a routinely used indoor stair."],
+    "basis": ["p.121 用成人在平地上迈一步的距离作舒适性参考，约为 590–650 mm。楼梯用两倍踏步高度加一次踏步进深来估算这个值，即 2r + t。书中还举了约 30° 坡度和 170/290 mm 的舒适组合。", "p.121 uses the distance an adult covers in one step on level ground as a comfort reference, about 590–650 mm. On a stair, the comparable value is twice the riser plus one going, or 2r + t. The book also gives about 30° and a 170/290 mm rise/going pair as comfort references."],
+    "criterion": ["将 2r + t 与 590–650 mm 比较，报告是否落在舒适性参考范围内。", "Compare 2r + t with 590–650 mm and report whether it lies within the comfort reference range."],
+    "example": ["假设一部室内楼梯每级高 150 mm，踏步进深 270 mm。计算 2 × 150 + 270 = 570 mm，比 590 mm 的参考下端少 20 mm。卡片指出这个踏步组合偏离书中的舒适性参考，供调整踏步尺寸时比较。", "Suppose an indoor flight has 150 mm risers and 270 mm goings. The calculation is 2 × 150 + 270 = 570 mm, which is 20 mm below the lower end of the comfort range. The card flags the departure as feedback for reviewing the step proportions."],
+    "sources": [[120, "Stairs · Principles · figs. 1–3, 11–14"], [121, "Stairs · Regulations · text"]]
+  },
+  {
+    "id": "S04b", "group": "stair", "scope": "extension", "kind": "guidance",
+    "title": ["室外楼梯的踏步组合是否接近低台阶建议？", "Does an exterior stair follow the low-step guidance?"],
+    "target": ["室外常规步行楼梯，排除已确认的特殊梯型。", "A conventional exterior pedestrian stair, excluding verified special types."],
+    "basis": ["p.121 建议室外楼梯采用较低、较深的踏步，并给出高 120 mm、进深 410 mm 和高 160 mm、进深 300 mm 这类组合。它们用来说明室外台阶可以走得更平缓。", "p.121 recommends low, deep steps for outdoor stairs and illustrates the idea with rises and goings such as 120 × 410 mm and 160 × 300 mm. These pairs show how an outdoor stair can provide a gentler approach."],
+    "criterion": ["把实测的踏步高和进深与书中例子比较，说明台阶是否更高、更浅。结果作为设计建议。", "Compare the actual rise and going with the book examples and describe whether the steps are higher or shallower. Report the result as design guidance."],
+    "example": ["假设从人行道上到建筑前院有三级露天台阶，每级高 190 mm、进深 260 mm。与书中 160/300 mm 的一个例子相比，每级高 30 mm、浅 40 mm，走起来更陡。卡片提示在前院空间允许时比较降低踏步、加深踏面的布置。", "Suppose three outdoor steps lead from the sidewalk to a forecourt, each with a 190 mm rise and a 260 mm going. Compared with the 160/300 mm example, each step is 30 mm higher and 40 mm shallower, creating a steeper approach. The card suggests reviewing a lower, deeper layout if the forecourt has space."],
+    "sources": [[120, "Stairs · Principles · figs. 1–3, 11–14"], [121, "Stairs · Regulations · text"]]
+  },
+  {
+    "id": "S05a", "group": "stair", "scope": "extension", "kind": "guidance",
+    "title": ["必要楼梯的连续梯段级数是否合适？", "Is the essential-stair flight step count appropriate?"],
+    "target": ["已确认必要楼梯的连续梯段。", "A continuous flight of a verified essential stair."],
+    "basis": ["p.120 把必要楼梯两处平面之间的连续梯段写为至少 3 级，通常建议至多 18 级再设平台。书里把 18 级明确写作建议，并提到纪念性或强调空间表现的楼梯可有例外。", "On p.120 a continuous flight of a required stair is to have at least three steps, with a landing generally recommended after at most 18. The book gives the 18-step limit as a recommendation and describes an exception for prestige stairs."],
+    "criterion": ["沿使用楼层的房间、走廊和门，查清哪部楼梯连续通到室外出口。若从已核实的模型通行路线中移除这部楼梯后，该楼层就没有步行路线通往室外，可标为「必要楼梯候选」，按本卡给出条件性结果。路线断点、出口或其他楼梯无法核实时，标为「必要性待确认」。项目资料明确其角色时，可据此确认。不足 3 级时指出短梯段。超过 18 级时按建议项提示复核，并考虑书中所述的特殊设计。", "Trace a walkable route from occupied rooms through corridors and doors, down a continuous stair and out of the building. If removing this stair from the verified model routes leaves the storey with no route outside on foot, flag it as a candidate essential stair and report this check conditionally. Mark the role as unconfirmed when route links, exits or alternative stairs cannot be verified. Use project records to confirm the role when they explicitly identify it. Flag a run with fewer than three steps. For a run above 18 steps, report the departure from guidance and consider the special design described in the book."],
+    "example": ["假设办公楼 IFC 里有两部楼梯。东楼梯已核实从二层走廊通到首层室外出口，西楼梯只建到首层平台，后续如何出楼看不清。东楼梯连续 20 级才到第一个平台。卡片记为「必要性待确认」，同时说明若核实东楼梯承担必要路线，20 级比书中建议多 2 级。", "Suppose an office IFC shows two stairs. The east stair connects the second-floor corridor to a verified outdoor exit at ground level. The west stair reaches a ground-floor landing, but its onward route outside is unclear. The east stair has 20 steps before its first landing. The card marks its role as unconfirmed and reports that, if the east stair is required, the run exceeds the book recommendation by two steps."],
+    "sources": [[120, "Stairs · Principles · figs. 5, 14"], [121, "Stairs · Regulations · fig. 6"]]
+  },
+  {
+    "id": "S05b", "group": "stair", "scope": "extension", "kind": "limit",
+    "title": ["必要楼梯是否设了平台，平台净宽是否足够？", "Does the essential stair have a landing with enough usable width?"],
+    "target": ["必要楼梯及其在相邻楼层之间的中间平台。", "An essential stair and its intermediate landing between adjacent storeys."],
+    "basis": ["p.121 图 6 说明，层高达到 2.75 m 的必要楼梯需要平台，平台的可用宽度至少应等于梯段的可用宽度。这里比较的是通行带的宽度。", "Fig. 6 on p.121 says that a legally essential stair serving a storey height of at least 2.75 m requires a landing and that the landing's usable width should be at least the stair's usable width. This check compares widths across the passage."],
+    "criterion": ["先确认楼梯角色和它所连接楼层的层高。对层高至少 2750 mm 的必要楼梯，沿梯段核对两层之间有没有可走的水平平台。平台可能与楼梯一体建模，可结合梯段和楼板几何判断。确认没有中间平台时，记录缺少平台。有平台时，比较平台最窄处的可用宽度与相接梯段的可用宽度。模型几何不足时，记录平台情况待核实。若仅能按通往室外的路线判断为必要楼梯候选，给出条件性结果。", "Confirm the stair role and the height between the storeys it connects. For an essential stair with a storey height of at least 2750 mm, follow the flights and check for a walkable horizontal landing between the floors. The landing may be modeled as part of the stair, so inspect the stair and slab geometry. Record a missing landing if absence is confirmed. If a landing exists, compare its narrowest usable width with that of the adjoining flight. Mark the landing as unverified if the geometry is incomplete. Report a conditional result if the outdoor route only identifies the stair as a candidate essential stair."],
+    "example": ["假设一部已确认的必要楼梯连接层高 3200 mm 的两层。如果踏步从下层连续走到上层，中间没有水平平台，卡片记录「缺少中间平台」。如果两段之间有转向平台，梯段净宽 1100 mm，而平台被凸出的侧墙挤到 980 mm，卡片记录「平台已设置，净宽少 120 mm」。", "Suppose a confirmed essential stair serves a storey height of 3200 mm. If its steps continue from one floor to the next without a level landing in between, the card records a missing intermediate landing. If two flights turn at a landing, the flight has 1100 mm of usable width, and a projecting wall narrows the landing to 980 mm, the card records that a landing is provided and is 120 mm too narrow."],
+    "sources": [[120, "Stairs · Principles · figs. 5, 14"], [121, "Stairs · Regulations · fig. 6"]]
+  },
+  {
+    "id": "S05c", "group": "stair", "scope": "extension", "kind": "guidance",
+    "title": ["平台长度是否符合所选步长组合？", "Does landing length match the selected stride relation?"],
+    "target": ["连接常规步行梯段的平台长度。", "The length of a landing connecting conventional flights."],
+    "basis": ["p.120 给出平台长度的参考算法。步长是人在平地上迈一步的距离，书中的例子用 2 倍踏步高度加 1 个踏步进深来估算。平台长度再用计划在平台上迈的步数乘以这个步长，加 1 个踏步进深。", "p.120 gives a reference calculation for landing length. Here stride length means the distance covered in one step on level ground. The example estimates it as twice the riser plus one going. Multiply that estimate by the intended number of steps on the landing, then add one going."],
+    "criterion": ["按设计希望在平台上迈的步数算出参考长度，再与平台沿行走方向的可用长度比较。差值用于评估行走是否舒适。", "Calculate a reference length using the intended number of steps on the landing, and compare it with the usable length in the direction of travel. Use the difference as comfort feedback."],
+    "example": ["假设一部直行楼梯中途有平台，踏步高 170 mm、进深 290 mm，设计希望人在平台上迈一步再接着上楼。估算步长为 2 × 170 + 290 = 630 mm，一步的平台参考长度为 630 + 290 = 920 mm。沿行走方向实有 850 mm，卡片提示比这个设计参考短 70 mm。", "Suppose a straight stair has an intermediate landing, with risers of 170 mm and goings of 290 mm. The design allows for one step on the landing before continuing upward. The estimated stride is 2 × 170 + 290 = 630 mm, giving a reference landing length of 630 + 290 = 920 mm. The card compares the available 850 mm with that reference and reports a 70 mm difference."],
+    "sources": [[120, "Stairs · Principles · figs. 5, 14"], [121, "Stairs · Regulations · fig. 6"]]
+  },
+  {
+    "id": "S06a", "group": "stair", "scope": "extension", "kind": "limit",
+    "title": ["楼梯通行范围的净高是否达到 2.0 m？", "Does stair passage headroom reach 2.0 m?"],
+    "target": ["梯段与平台上连续通行范围的净空。", "The continuous clearance envelope above flights and landings."],
+    "basis": ["p.120 图 3 和 p.121 图 2 示意楼梯通行范围的净高至少为 2000 mm。净高是人走的踏步位置到正上方梁底、上层梯段底或顶棚的竖向距离。", "Fig. 3 on p.120 and fig. 2 on p.121 show a minimum headroom of 2000 mm within the stair's clearance profile. It is the vertical gap above the walking surface to an overhead beam, upper flight or ceiling."],
+    "criterion": ["通行范围内净高至少 2000 mm。若不足，指出是哪一级踏步上方受限，并报告差值。", "Headroom in the passage should be at least 2000 mm. Locate any restriction above the stair and report the shortfall."],
+    "example": ["假设一部办公楼楼梯的第 5 级踏面标高为 0.90 m，一根梁正好横跨这一位置的通行带，梁底标高为 2.75 m。人在第 5 级时，头顶可用净高为 2.75 − 0.90 = 1.85 m。卡片定位第 5 级和横梁，报告净高比 2.00 m 少 150 mm。", "Suppose the fifth tread of an office stair is at elevation 0.90 m. A beam crosses the usable passage directly above that tread, with its underside at 2.75 m. The headroom there is 2.75 − 0.90 = 1.85 m. The card locates the tread and beam and reports a 150 mm shortfall."],
+    "sources": [[120, "Stairs · Principles · figs. 3, 6–9, 15, 17"], [121, "Stairs · Regulations · fig. 2"], [122, "Stairs · Construction · figs. 2–3"]]
+  },
+  {
+    "id": "S06b", "group": "stair", "scope": "extension", "kind": "limit",
+    "title": ["楼梯是否需要扶手？扶手设置和高度是否满足？", "Does the stair need a handrail, and does it meet the provision and height criteria?"],
+    "target": ["常规楼梯的梯段及其扶手。", "The flight of a conventional stair and its handrails."],
+    "basis": ["p.120 图 15 要求楼梯有固定扶手，梯宽超过 4 m 时还要加中央扶手。图 6 画出少于 5 级和坡度小于 1:4 的两种可免设情形。对图 3 所示的常规楼梯，从踏步前缘竖直量到扶手顶，至少应为 900 mm。", "Fig. 15 on p.120 calls for a fixed handrail and adds a central rail where the stair is wider than 4 m. Fig. 6 illustrates two exceptions, a stair with fewer than five steps and a slope gentler than 1:4. For the conventional stair in fig. 3, the handrail top is at least 900 mm vertically above the tread nosing."],
+    "criterion": ["先核对是否属于图 6 的免设情形。其余情形检查固定扶手，梯宽超过 4 m 再查中央扶手。图 3 所示常规扶手单独判高度，至少 900 mm。", "Check the fig. 6 exceptions first. In other cases check for a fixed handrail, and a central rail if the stair is wider than 4 m. Separately check the 900 mm height for the conventional handrail in fig. 3."],
+    "example": ["假设办公楼一段常规直梯有 12 级、宽 1150 mm，每级高 170 mm、深 280 mm。它超出图 6 两种免设情形，宽度也未达到加设中央扶手的条件。现场有固定扶手，但从第 6 级前缘竖直量到扶手顶只有 850 mm。卡片分别记录「需扶手，已设置」和「高度少 50 mm」。", "Suppose a conventional office flight has 12 steps, is 1150 mm wide, and has 170 mm risers and 280 mm goings. Neither fig. 6 exception applies, and its width does not trigger a central rail. A fixed handrail is present, but its top is only 850 mm vertically above the sixth nosing. The card records that the required rail is present and that its height is 50 mm short."],
+    "sources": [[120, "Stairs · Principles · figs. 3, 6, 15, 17"], [121, "Stairs · Regulations · fig. 2"], [122, "Stairs · Construction · figs. 2–3"]]
+  }
+]

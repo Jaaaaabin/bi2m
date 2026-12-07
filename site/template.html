@@ -1,3 +1,4 @@
+<meta charset="utf-8">
 <title>Neufert QA Workbench</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +16,7 @@
   --redline-bg: #fbe9ea;
   --t1: #8a5a00;  --t1-bg: #f6ecd6;
   --t2: #2f5378;  --t2-bg: #e3ebf3;
-  --ok: #2c7349;  --ok-bg: #e2f0e6;
+  --ok: #2c7349;  --ok-bg: #e2f0e6;  --final: #fff; --final-bg: #2c5f9e;
   --flag: #a8660b; --flag-bg: #faeed9;
   --drop: #6d7478; --drop-bg: #e9ebea;
   --shadow: 0 1px 0 rgba(29,34,38,.04), 0 1px 3px rgba(29,34,38,.06);
@@ -28,14 +29,14 @@
   --paper: #14181a; --sheet: #1b2023; --ink: #e4e7e5; --ink-2: #9aa3a7; --rule: #323a3e; --rule-2: #272e31;
   --redline: #f0646f; --redline-bg: #3a1e22;
   --t1: #e2b35a; --t1-bg: #352a14; --t2: #8db6df; --t2-bg: #1b2a3a;
-  --ok: #7fc99a; --ok-bg: #173022; --flag: #e8ae55; --flag-bg: #3a2c14; --drop: #9aa1a4; --drop-bg: #262c2f;
+  --ok: #7fc99a; --ok-bg: #173022; --flag: #e8ae55; --flag-bg: #3a2c14; --drop: #9aa1a4; --drop-bg: #262c2f; --final: #0f1a26; --final-bg: #7fb0e8;
   --shadow: none; color-scheme: dark;
 } }
 :root[data-theme="dark"] {
   --paper: #14181a; --sheet: #1b2023; --ink: #e4e7e5; --ink-2: #9aa3a7; --rule: #323a3e; --rule-2: #272e31;
   --redline: #f0646f; --redline-bg: #3a1e22;
   --t1: #e2b35a; --t1-bg: #352a14; --t2: #8db6df; --t2-bg: #1b2a3a;
-  --ok: #7fc99a; --ok-bg: #173022; --flag: #e8ae55; --flag-bg: #3a2c14; --drop: #9aa1a4; --drop-bg: #262c2f;
+  --ok: #7fc99a; --ok-bg: #173022; --flag: #e8ae55; --flag-bg: #3a2c14; --drop: #9aa1a4; --drop-bg: #262c2f; --final: #0f1a26; --final-bg: #7fb0e8;
   --shadow: none; color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -51,6 +52,7 @@ a { color: var(--t2); }
 .brand h1 { font-family: var(--f-display); font-weight: 600; font-size: var(--s-lg); margin: 0; letter-spacing: .01em; }
 .brand span { color: var(--ink-2); font-size: var(--s-sm); }
 .tally { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: var(--s-sm); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.tally[hidden] { display: none; }
 .tally b { color: var(--ink); font-weight: 600; }
 .bar-right { margin-left: auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .sync { font-size: var(--s-xs); padding: 2px 8px; border-radius: 99px; border: 1px solid var(--rule); color: var(--ink-2); white-space: nowrap; }
@@ -141,6 +143,7 @@ a { color: var(--t2); }
 .chip.ok { background: var(--ok-bg); color: var(--ok); }
 .chip.flag { background: var(--flag-bg); color: var(--flag); }
 .chip.drop { background: var(--drop-bg); color: var(--drop); }
+.chip.final { background: var(--final-bg); color: var(--final); font-weight: 600; }
 .chip.red { background: var(--redline-bg); color: var(--redline); }
 .chip.new { background: var(--ink); color: var(--paper); }
 .q { font-weight: 600; font-size: 15px; line-height: 1.45; max-width: 90ch; overflow-wrap: anywhere; }
@@ -322,6 +325,15 @@ table.rt td.best { font-weight: 600; }
 .review textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 13px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: inherit; resize: vertical; }
 .review select { font: inherit; font-size: 12px; }
 .ifl { margin: 0; padding-left: 18px; } .ifl li { margin: 2px 0; }
+.defn { border: 1px solid var(--line); border-left: 3px solid var(--final-bg); border-radius: 4px; padding: 6px 10px; margin: 8px 0; font-size: var(--s-sm); display: grid; gap: 6px; }
+.defn summary { cursor: pointer; }
+.defn p { margin: 0; }
+.defn .k { font-weight: 600; margin-right: 6px; }
+.defn-ex { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.defn-ex ul { margin: 2px 0 0; padding-left: 18px; } .defn-ex li { margin: 2px 0; }
+.defn h5 { margin: 0; font-size: var(--s-sm); } .defn h5.yes { color: var(--ok); } .defn h5.no { color: var(--drop); }
+.defn .cites { display: grid; gap: 4px; }
+@media (max-width: 700px) { .defn-ex { grid-template-columns: 1fr; } }
 .scen { margin: 10px 0 6px; padding: 10px 12px; border: 1px dashed var(--line); border-radius: 8px; }
 .scen .sh { font-weight: 600; margin-bottom: 6px; } .scen .sh .muted { font-weight: 400; font-size: 12px; }
 .scen .ct td, .scen .ct th { white-space: normal; vertical-align: top; }
@@ -350,6 +362,24 @@ table.rt td.best { font-weight: 600; }
   .mres .row { grid-template-columns: 1fr; gap: 2px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+.checklist-summary { padding: 14px 16px; }
+.checklist-summary p { margin: 4px 0 0; }
+.checklist-list { display: grid; gap: 12px; }
+.checklist-card { padding: 14px 16px; }
+.checklist-meta, .checklist-sources { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.checklist-meta { margin-bottom: 8px; }
+.checklist-meta code { font-family: var(--f-mono); }
+.checklist-card dl { display: grid; grid-template-columns: 105px minmax(0, 1fr); gap: 8px 14px; margin: 12px 0; }
+.checklist-card dt { font-weight: 600; color: var(--ink-2); }
+.checklist-card dd { margin: 0; overflow-wrap: anywhere; }
+.checklist-sources { border-top: 1px solid var(--rule-2); padding-top: 9px; font-size: var(--s-sm); }
+@media (max-width: 560px) {
+  .bar .pages { max-width: 100%; overflow-x: auto; margin-inline: 0; }
+  .bar .pages button { flex-shrink: 0; white-space: nowrap; }
+  .checklist-card dl { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .checklist-card dd { margin-bottom: 8px; }
+}
 </style>
 
 <header class="bar">
@@ -357,6 +387,7 @@ table.rt td.best { font-weight: 600; }
   <div class="seg pages" role="group" aria-label="页面" data-en-aria-label="Pages">
     <button type="button" data-page="work" aria-pressed="true" data-en="QA workbench">QA 工作台</button>
     <button type="button" data-page="kb" aria-pressed="false" data-en="Knowledge base">知识库</button>
+    <button type="button" data-page="checklist" aria-pressed="false" data-en="Model checklist">模型检查清单</button>
     <button type="button" data-page="rules" aria-pressed="false" data-en="Rules pilot">规则试点</button>
     <button type="button" data-page="dec" aria-pressed="false" data-en="Design decisions">设计决策</button>
     <button type="button" data-page="res" aria-pressed="false" data-en="Model results">模型结果</button>
@@ -418,6 +449,30 @@ table.rt td.best { font-weight: 600; }
   </div>
   <div class="list" id="k-list" style="display:grid;gap:14px"></div>
 </main>
+<main class="page" id="page-checklist" hidden>
+  <h2 data-en="Door and stair checklist">门与楼梯检查清单</h2>
+  <p class="lede" data-en="Start at a door or stair, trace the spaces and routes around it, select the applicable Neufert guidance, then verify the measurement or model condition. The source links use printed book pages.">从一扇门或一部楼梯出发，查清相连的空间与路线，选择适用的 Neufert 要求，再核实尺寸或模型状态。来源采用书内页码。</p>
+  <section class="sheet checklist-summary">
+    <h3 data-en="How to read the cards">怎么读检查卡</h3>
+    <p data-en="Each card states the book guidance, how to judge the result, and a hypothetical example with a specific scenario and outcome. Open the source links to see the original pages.">每张卡说明书里怎么说、结果怎么判，并用一个假设场景演示判定。点击原页链接可核对书中的图文。</p>
+  </section>
+  <div class="filters">
+    <select id="checklist-group" aria-label="构件与场景" data-en-aria-label="Element and scenario">
+      <option value="" data-en="All scenarios">全部场景</option>
+      <option value="door" data-en="Doors">门</option>
+      <option value="stair" data-en="Stairs">楼梯</option>
+    </select>
+    <select id="checklist-scope" aria-label="试点范围" data-en-aria-label="Pilot scope">
+      <option value="" data-en="All scopes">全部范围</option>
+      <option value="core" data-en="Pilot core">试点核心</option>
+      <option value="extension" data-en="Extension">扩展</option>
+      <option value="review" data-en="Manual review / reference">人工复核／参考</option>
+    </select>
+    <input id="checklist-search" type="search" placeholder="搜索门型、楼梯情形或检查要求" data-en-placeholder="Search door types, stair cases or requirements" aria-label="搜索检查项" data-en-aria-label="Search checks">
+    <span class="muted" id="checklist-count" aria-live="polite"></span>
+  </div>
+  <div class="checklist-list" id="checklist-list"></div>
+</main>
 <main class="page" id="page-rules" hidden>
   <h2 data-en="Rules pilot: knowledge → rule → IFC instance">规则试点：知识 → 规则 → IFC 实例</h2>
   <p class="lede" id="r-lede"></p>
@@ -455,6 +510,24 @@ const D = s => (lang === 'en' && EN[s]) || s;                      // project de
 const KT = k => (lang === 'en' && k.title_en) || k.title;          // knowledge point title / summary / topic
 const KS = k => (lang === 'en' && k.summary_en) || k.summary;
 const TP = t => (lang === 'en' && (DATA.topics_en || {})[t]) || t;
+// Rule-side data (rules, instances, scan, decisions, definitions) is authored in Chinese; rules/i18n_en.json maps every
+// Chinese string to English. swapDataLang() rewrites those objects in place (keys too), so every renderer just reads the
+// current language. The Chinese originals are kept in DATA_ZH to swap back. Review comments stay as written.
+const I18N = DATA.i18n_en || {};
+const DATA_PARTS = ['rules', 'instances', 'scan', 'decisions', 'definitions'];
+const DATA_ZH = JSON.parse(JSON.stringify(Object.fromEntries(DATA_PARTS.map(k => [k, DATA[k]]))));
+const trData = v => (typeof v === 'string' && lang === 'en' && I18N[v]) || v;
+function swapInto(tgt, src) {
+  if (Array.isArray(src)) { src.forEach((v, i) => { if (v && typeof v === 'object') swapInto(tgt[i], v); else tgt[i] = trData(v); }); return; }
+  const vals = Object.keys(src).map(k => [k, tgt[k] !== undefined ? tgt[k] : tgt[trData(k)] !== undefined ? tgt[trData(k)] : tgt[I18N[k]]]);
+  for (const k of Object.keys(tgt)) delete tgt[k];
+  for (const [k, cur] of vals) {
+    const v = src[k];
+    if (v && typeof v === 'object') { tgt[trData(k)] = cur && typeof cur === 'object' ? cur : (Array.isArray(v) ? [] : {}); swapInto(tgt[trData(k)], v); }
+    else tgt[trData(k)] = trData(v);
+  }
+}
+function swapDataLang() { for (const k of DATA_PARTS) if (DATA[k] && DATA_ZH[k]) swapInto(DATA[k], DATA_ZH[k]); }
 const mk_TOPIC = () => ({
   T1_escape_accessibility: L('疏散 / 无障碍', 'Escape / accessibility'), T1_occupancy_program_ratios: L('人数 / 面积比', 'Occupancy / area ratios'), T1_layout_typology: L('户型 / 布局', 'Layout / typology'),
   T1_parking: L('停车', 'Parking'), T1_stair_spec_grid: L('楼梯规格 / 柱网', 'Stair spec / grid'),
@@ -541,7 +614,7 @@ function renderRail(all) {
     const done = neu.filter(m => m.status).length;
     const nh = HALL.filter(m => m.project === p.id).length;
     html.push(`<button class="pj" type="button" data-p="${p.id}" aria-current="${p.id === state.project}">
-      <img src="img/${p.id}.png" alt="" loading="lazy">
+      <img src="../data/ifc_bench/${encodeURIComponent(p.id)}/snapshot.png" alt="" loading="lazy">
       <span style="min-width:0"><div class="nm">${esc(p.id)}</div>
       <div class="sub"><span>Neufert ${neu.length}</span><span>${L('全部', 'All')} ${mine.length}</span>${nh ? `<span>${L('进阶', 'Advanced')} ${nh}</span>` : ''}</div>
       <div class="meter" title="${L('已审', 'Reviewed')} ${done}/${neu.length}"><i style="width:${neu.length ? done / neu.length * 100 : 0}%"></i></div></span></button>`);
@@ -571,7 +644,7 @@ function renderDossier() {
       <ul class="notes">${p.notes.map(n => `<li>${esc(D(n))}</li>`).join('')}</ul>
       ${p.source_url ? `<div class="muted" style="font-size:var(--s-sm)">${L('来源：', 'Source: ')}<a href="${esc(p.source_url)}" target="_blank" rel="noopener">${esc(p.source_url.replace(/^https?:\/\//, '').slice(0, 70))}${p.source_url.length > 78 ? '…' : ''}</a></div>` : ''}
     </div>
-    <figure class="shot" style="margin:0"><img src="img/${p.id}.png" alt="${esc(p.id)} ${L('模型截图', 'model snapshot')}"><figcaption>${L('ifc-bench 提供的 snapshot.png', 'snapshot.png from ifc-bench')}</figcaption></figure>`;
+    <figure class="shot" style="margin:0"><img src="../data/ifc_bench/${encodeURIComponent(p.id)}/snapshot.png" alt="${esc(p.id)} ${L('模型截图', 'model snapshot')}"><figcaption>${L('ifc-bench 提供的 snapshot.png', 'snapshot.png from ifc-bench')}</figcaption></figure>`;
 
   const st = p.storeys;
   const deltas = st.map((s, i) => i < st.length - 1 ? st[i + 1][1] - s[1] : null);
@@ -988,6 +1061,7 @@ async function boot() {
 function findByKeyIn(k) { return k.startsWith('n-') ? edits[k] : true; }
 // static HTML carries its English in data-en / data-en-<attr>
 function applyStatic() {
+  swapDataLang();
   document.querySelectorAll('[data-en]').forEach(el => {
     if (el.dataset.zh == null) el.dataset.zh = el.textContent;
     el.textContent = lang === 'en' ? el.dataset.en : el.dataset.zh;
@@ -1220,17 +1294,33 @@ function topicsKB() {
 }
 /* ---------- rules pilot: knowledge rewritten as context → requirement, with instances found in the IFC models ---------- */
 const RULES = DATA.rules || [], INST = DATA.instances || [];
-const rstate = { level: '', verdict: '', q: '', model: '', conc: '', status: 'active' };
+const rstate = { level: '', verdict: '', q: '', model: '', conc: '', status: 'final' };
 const RSTAT = (DATA.rstatus && DATA.rstatus.rules) || {};
 const SCEN = Object.fromEntries((DATA.scenarios || []).map(x => [x.rid, x]));
 const IFC_ = Object.fromEntries((DATA.if_concrete || []).map(x => [x.rid, x]));
+// term definitions (rules/definitions.json): definition, examples that count / do not count, IFC reading, what the scan does today, book quotes
+const DEFS = (DATA.definitions && DATA.definitions.terms) || [];
+const defsFor = rid => DEFS.filter(t => t.rules.includes(rid));
+const defBlock = (t, open) => `<details class="defn"${open ? ' open' : ''}><summary><b>${L('术语', 'Term')}</b> ${esc(t.term)} <span class="muted">${esc(t.term_en)}</span></summary>
+  <p>${esc(L(t.definition, t.definition_en))}</p>
+  <div class="defn-ex"><div><h5 class="yes">${L('算', 'counts')}</h5><ul>${t.is_.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+  <div><h5 class="no">${L('不算', 'does not count')}</h5><ul>${t.is_not.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
+  <p><span class="k">${L('IFC 里怎么认', 'How to read it in IFC')}</span>${esc(t.ifc)}</p>
+  <div class="note"><b>${L('现在的扫描', 'Scan today')}</b> ${esc(t.scan_now)}</div>
+  <div class="cites">${t.basis.map(b => `<div class="cite"><span class="src">Neufert p.${esc(b.book_page)}</span><q>${esc(b.quote)}</q></div>`).join('')}</div>
+</details>`;
 // per-rule review: {rid: {decision: keep|archive|modify|'', comment, at}} — kept in localStorage, exported as JSON for rules/apply_review.py
 let REVIEW = {}; try { REVIEW = JSON.parse(localStorage.getItem('nqa.review') || '{}'); } catch (e) { REVIEW = {}; }
+// the repo cleared all reviews (rules/_review.json has a `cleared` stamp): drop this browser's saved copy once, too
+try { const c = DATA.review && DATA.review.cleared; if (c && localStorage.getItem('nqa.review.cleared') !== c) { REVIEW = {}; localStorage.setItem('nqa.review', '{}'); localStorage.setItem('nqa.review.cleared', c); } } catch (e) {}
 const REVIEW_BAKED = (DATA.review && DATA.review.rules) || {};   // reviews already imported into the repo
 const rv = rid => REVIEW[rid] || REVIEW_BAKED[rid] || { decision: '', comment: '' };
 const saveReview = () => { try { localStorage.setItem('nqa.review', JSON.stringify(REVIEW)); } catch (e) {} };
 const DECS = [['', L('— 未评审', '— not reviewed')], ['keep', L('保留', 'keep')], ['archive', L('归档', 'archive')], ['modify', L('要改', 'modify')]];
-const rstatus = r => (RSTAT[r.rid] && RSTAT[r.rid].status) || 'active';
+// tiers: final (user's final set, 2026-10-27) | active | archived. In _status.json a final rule is status=active + final=true
+const rstatusOf = rid => (RSTAT[rid] && RSTAT[rid].final) ? 'final' : ((RSTAT[rid] && RSTAT[rid].status) || 'active');
+const rstatus = r => rstatusOf(r.rid);
+const STATUS_CHIP = st => st === 'final' ? `<span class="chip final">${L('最终', 'final')}</span>` : st === 'archived' ? `<span class="chip drop">${L('已归档', 'archived')}</span>` : `<span class="chip ok">${L('在用', 'active')}</span>`;
 const CONC = { direct: L('直接：IFC 属性 / Pset 就有', 'direct: an IFC attribute or Pset'), derived: L('推导：抽取器从几何 / 关系算', 'derived: computed from geometry or relations'), external: L('外部：IFC 里没有，要靠 model card / 任务书', 'external: not in IFC, needs the model card or brief') };
 const rInst = r => INST.filter(i => i.rid === r.rid && (!rstate.model || i.model === rstate.model));
 const VCLS = v => v === 'pass' ? 'ok' : v === 'fail' ? 'bad' : v === 'not_applicable' ? 'na' : 'part';
@@ -1265,7 +1355,7 @@ function rCard(r) {
   const kids = (r.from || []).map(k => KN_ALL.some(x => x.kid === k) ? `<button class="chip link" type="button" data-kid="${esc(k)}">${esc(k)}</button>` : `<span class="chip">${esc(k)}</span>`).join('');
   return `<article class="sheet rcard" id="r-${esc(r.rid)}">
     <div class="kt"><span class="kid">${esc(r.rid)}</span><h3>${esc(r.title)}</h3><span class="chip new">${esc(r.level)}</span>
-      ${String(r.modality).split('/').map(m => `<span class="chip ${esc(m)}">${esc(m)}</span>`).join('')}${rstatus(r) === 'archived' ? `<span class="chip drop" title="${esc((RSTAT[r.rid] || {}).basis || '')}">${L('已归档', 'archived')}${(RSTAT[r.rid] || {}).flag ? ' · ' + L('待复核', 'review') : ''}</span>` : ''}${(x => x ? `<span class="chip cnt" title="${esc(L('我们的扫描：context 匹配的模型数 / 其中 IF 成立的模型数（共 370）', 'our scan: models where the context matches / where the IF holds (of 370)'))}">${L('我们', 'ours')} ${x.mine_context} · IF ${x.mine_fires}</span><span class="chip cnt" title="${esc(L('同事的扫描：该知识点适用的模型数 / 其中有判定的模型数', 'colleague sweep: models where the point applies / with a verdict'))}">${L('同事', 'theirs')} ${x.theirs_applicable == null ? '—' : x.theirs_applicable}${x.theirs_judged ? ' · ' + L('判', 'judged') + ' ' + x.theirs_judged : ''}</span>${x.flag && rstatus(r) !== 'archived' ? `<span class="chip flag" title="${esc(x.flag)}">${L('待复核', 'review')}</span>` : ''}` : '')(RSTAT[r.rid])}${c.concreteness ? `<span class="chip t2" title="${esc(CONC[c.concreteness] || '')}">context: ${esc(c.concreteness)}</span>` : ''}${r.chapter ? `<span class="chip">${esc(r.chapter)}</span>` : ''}<span class="chip">${L('来自', 'from')}</span>${kids}</div>
+      ${String(r.modality).split('/').map(m => `<span class="chip ${esc(m)}">${esc(m)}</span>`).join('')}${rstatus(r) === 'final' ? `<span class="chip final" title="${esc(L('最终规则集（2026-10-27）', 'final rule set (2026-10-27)'))}">${L('最终', 'final')}</span>` : ''}${rstatus(r) === 'archived' ? `<span class="chip drop" title="${esc((RSTAT[r.rid] || {}).basis || '')}">${L('已归档', 'archived')}${(RSTAT[r.rid] || {}).flag ? ' · ' + L('待复核', 'review') : ''}</span>` : ''}${(x => x ? `<span class="chip cnt" title="${esc(L('我们的扫描：context 匹配的模型数 / 其中 IF 成立的模型数（共 370）', 'our scan: models where the context matches / where the IF holds (of 370)'))}">${L('我们', 'ours')} ${x.mine_context} · IF ${x.mine_fires}</span><span class="chip cnt" title="${esc(L('同事的扫描：该知识点适用的模型数 / 其中有判定的模型数', 'colleague sweep: models where the point applies / with a verdict'))}">${L('同事', 'theirs')} ${x.theirs_applicable == null ? '—' : x.theirs_applicable}${x.theirs_judged ? ' · ' + L('判', 'judged') + ' ' + x.theirs_judged : ''}</span>${x.flag && rstatus(r) !== 'archived' ? `<span class="chip flag" title="${esc(x.flag)}">${L('待复核', 'review')}</span>` : ''}` : '')(RSTAT[r.rid])}${c.concreteness ? `<span class="chip t2" title="${esc(CONC[c.concreteness] || '')}">context: ${esc(c.concreteness)}</span>` : ''}${r.chapter ? `<span class="chip">${esc(r.chapter)}</span>` : ''}<span class="chip">${L('来自', 'from')}</span>${kids}</div>
     <div class="rule">
       <b>entity</b><div><code>${esc(c.entity || '')}</code></div>
       <b>match</b><div>${kv(c.match || {})}</div>
@@ -1275,6 +1365,7 @@ function rCard(r) {
         ${r.params && Object.keys(r.params).length ? `<b>params</b><div>${kv(r.params)}</div>` : ''}</div>
       <b>${L('需要的 IFC', 'IFC needed')}</b><div>${(r.ifc_needed || []).map(x => `<code>${esc(x)}</code>`).join(' ')}</div>
     </div>
+    ${defsFor(r.rid).map(t => defBlock(t, rstatus(r) === 'final')).join('')}
     <div class="cites">${r.basis.map(b => `<div class="cite"><span class="src">Neufert p.${esc(b.book_page)}</span><q>${esc(b.quote)}</q></div>`).join('')}</div>
     ${r.notes ? `<div class="note">${esc(r.notes)}</div>` : ''}
     ${ins.map(instCard).join('')}
@@ -1305,10 +1396,10 @@ function rFilters() {
   const cc = { direct: 0, derived: 0, external: 0, none: 0 }; for (const r of RULES) cc[(r.context && r.context.concreteness) || 'none']++;
   $('#r-conc').innerHTML = `<option value="">${L('context 具体程度：全部', 'Context: all')}</option>` + ['direct', 'derived', 'external'].map(k => `<option value="${k}">${esc(CONC[k])} (${cc[k]})</option>`).join('');
   $('#r-conc').value = rstate.conc;
-  const na = RULES.filter(r => rstatus(r) === 'active').length, nr = RULES.length - na, thr = DATA.rstatus ? DATA.rstatus.threshold : '';
-  $('#r-status').innerHTML = `<option value="active">${L('在用', 'active')} (${na})</option><option value="archived">${L('已归档', 'archived')} (${nr})</option><option value="">${L('全部', 'all')} (${RULES.length})</option>`;
+  const nf = RULES.filter(r => rstatus(r) === 'final').length, na = RULES.filter(r => rstatus(r) === 'active').length, nr = RULES.filter(r => rstatus(r) === 'archived').length, thr = DATA.rstatus ? DATA.rstatus.threshold : '';
+  $('#r-status').innerHTML = `<option value="final">${L('最终', 'final')} (${nf})</option><option value="active">${L('在用', 'active')} (${na})</option><option value="archived">${L('已归档', 'archived')} (${nr})</option><option value="">${L('全部', 'all')} (${RULES.length})</option>`;
   $('#r-status').value = rstate.status;
-  $('#r-status').title = DATA.rstatus ? L(`在用 = 两次扫描（我们的规则 × 同事的知识点）都在 ≥ ${thr} 个模型上出现；其余归档，不删除`, `active = both scans (our rules × the colleague's knowledge points) hit ≥ ${thr} models; the rest is archived, not deleted`) : '';
+  $('#r-status').title = DATA.rstatus ? L(`最终 = 定下来往后用的规则集；在用 = 其余任一扫描（我们的规则 × 同事的知识点）在 ≥ ${thr} 个模型上出现的；其余归档，不删除`, `final = the rule set carried forward; active = the others that hit ≥ ${thr} models in either scan (our rules × the colleague's knowledge points); the rest is archived, not deleted`) : '';
 }
 function renderDecisions() {
   const DEC = DATA.decisions; if (!DEC) { $('#d-list').innerHTML = '<div class="empty">no decisions.json</div>'; return; }
@@ -1324,11 +1415,11 @@ function renderDecisions() {
   $('#d-list').innerHTML = DEC.topics.map(t => {
     const c = t.coverage || {};
     const st = t.rule_stats || {};
-    const chips = t.rules.map(r => { const x = st[r]; const arch = (RSTAT[r] || {}).status === 'archived'; return `<button class="chip link${arch ? ' drop' : ''}" type="button" data-rid="${esc(r)}" title="${esc(t.rule_titles[r] || '')}${arch ? ' · ' + L('已归档', 'archived') : ''}" style="${arch ? 'opacity:.55;text-decoration:line-through' : ''}">${esc(r)}${x ? ` <span class="muted">${x.pass}/${x.fail}</span>` : ''}</button>`; }).join('');
+    const chips = t.rules.map(r => { const x = st[r]; const arch = (RSTAT[r] || {}).status === 'archived', fin = rstatusOf(r) === 'final'; return `<button class="chip link${arch ? ' drop' : ''}${fin ? ' final' : ''}" type="button" data-rid="${esc(r)}" title="${esc(t.rule_titles[r] || '')}${arch ? ' · ' + L('已归档', 'archived') : ''}${fin ? ' · ' + L('最终', 'final') : ''}" style="${arch ? 'opacity:.55;text-decoration:line-through' : ''}">${esc(r)}${x ? ` <span class="muted">${x.pass}/${x.fail}</span>` : ''}</button>`; }).join('');
     let h = '';
     if (t.tier !== tier) { tier = t.tier; h = `<div class="lvhead"><h3>${esc(tierTitle[tier] || tier)}</h3><span>${DEC.topics.filter(x => x.tier === tier).length}</span></div>`; }
     return h + `<article class="sheet rcard" id="d-${esc(t.did)}">
-      <div class="kt"><span class="kid">${esc(t.did)}</span><h3>${esc(L(t.title, t.title_en))}</h3>${t.levels.map(l => `<span class="chip new">${esc(l)}</span>`).join('')}<span class="chip">${t.rules.filter(r => (RSTAT[r] || {}).status !== 'archived').length} / ${t.rules.length} ${L('条规则在用', 'rules active')}</span></div>
+      <div class="kt"><span class="kid">${esc(t.did)}</span><h3>${esc(L(t.title, t.title_en))}</h3>${t.levels.map(l => `<span class="chip new">${esc(l)}</span>`).join('')}<span class="chip">${t.rules.filter(r => (RSTAT[r] || {}).status !== 'archived').length} / ${t.rules.length} ${L('条规则在用', 'rules active')}</span>${(n => n ? `<span class="chip final">${L('最终', 'final')} ${n}</span>` : '')(t.rules.filter(r => rstatusOf(r) === 'final').length)}</div>
       <p class="expl" style="margin:6px 0 10px"><b>${L('要决定什么', 'The decision')}</b> ${esc(L(t.question, t.question_en))}</p>
       ${t.why_tricky ? `<p class="expl" style="margin:0 0 10px"><b>${L('为什么 tricky', 'Why tricky')}</b> ${esc(L(t.why_tricky, t.why_tricky_en || t.why_tricky))}</p>` : ''}
       <div class="rule">
@@ -1367,7 +1458,7 @@ function renderScan() {
     <div style="overflow:auto"><table class="ct scan"><tr><th>#</th><th>${L('规则', 'rule')}</th><th>${L('层级', 'level')}</th><th>context</th><th>${L('IF 成立', 'IF holds')}</th><th>${L('判定 pass / fail / unknown', 'verdict pass / fail / unknown')}</th><th>${L('状态', 'status')}</th></tr>
     ${rows.map((r, i) => `<tr><td>${i + 1}</td><td><a href="#r-${esc(r.rid)}" class="rlink" data-rid="${esc(r.rid)}">${esc(r.rid)}</a> ${esc(r.title)}${r.concreteness ? ` <span class="chip t2">${esc(r.concreteness)}</span>` : ''}</td><td>${esc(r.level)}</td>
       <td>${r.context} ${bar(r.context, 'c')}</td><td><b>${r.fires}</b> ${bar(r.fires, 'f')}</td>
-      <td><span class="verdict ok">${r.pass}</span> <span class="verdict bad">${r.fail}</span> <span class="verdict part">${r.unknown + r.mixed}</span>${r.fires - r.pass - r.fail - r.unknown - r.mixed > 0 ? ` <span class="muted">${L('未核', 'not checked')} ${r.fires - r.pass - r.fail - r.unknown - r.mixed}</span>` : ''}</td><td>${(RSTAT[r.rid] || {}).status === 'archived' ? `<span class="chip drop">${L('已归档', 'archived')}</span>` : `<span class="chip ok">${L('在用', 'active')}</span>`}${RSTAT[r.rid] && RSTAT[r.rid].theirs_applicable != null ? ` <span class="muted" title="${L('同事扫描：该知识点适用的模型数', 'colleague sweep: models where the point applies')}">${L('同事', 'theirs')} ${RSTAT[r.rid].theirs_applicable}</span>` : ''}</td></tr>`).join('')}
+      <td><span class="verdict ok">${r.pass}</span> <span class="verdict bad">${r.fail}</span> <span class="verdict part">${r.unknown + r.mixed}</span>${r.fires - r.pass - r.fail - r.unknown - r.mixed > 0 ? ` <span class="muted">${L('未核', 'not checked')} ${r.fires - r.pass - r.fail - r.unknown - r.mixed}</span>` : ''}</td><td>${STATUS_CHIP(rstatusOf(r.rid))}${RSTAT[r.rid] && RSTAT[r.rid].theirs_applicable != null ? ` <span class="muted" title="${L('同事扫描：该知识点适用的模型数', 'colleague sweep: models where the point applies')}">${L('同事', 'theirs')} ${RSTAT[r.rid].theirs_applicable}</span>` : ''}</td></tr>`).join('')}
     </table></div>
     <p class="note">${L('“未核”= IF 成立但 THEN 部分还没有机械化（如步行距离、朝向）。判定里的数值来自图：没有 Qto 时房间面积用包围盒近似（偏大），房间用途和建筑用途靠名字关键词，所以这张表是“规则在数据集上的覆盖面”，不是合规审查结果。',
       '"not checked" = the IF holds but the THEN part is not mechanised yet (walking distance, orientation …). Numbers come from the graph: without Qto, room areas are bounding-box approximations (too large), room and building usage rely on name keywords, so read this as rule coverage over the dataset, not as a compliance audit.')}</p>`;
@@ -1442,10 +1533,18 @@ $('#r-list').addEventListener('input', e => { const box = e.target.closest('.rev
   if (e.target.classList.contains('rv-txt')) cur.comment = e.target.value; if (e.target.classList.contains('rv-dec')) cur.decision = e.target.value;
   cur.at = new Date().toISOString(); REVIEW[rid] = cur; saveReview(); box.querySelector('.rv-saved').textContent = L('已保存 ', 'saved ') + cur.at.slice(0, 16).replace('T', ' '); rvCount(); });
 $('#r-list').addEventListener('change', e => { if (e.target.classList.contains('rv-dec')) e.target.dispatchEvent(new Event('input', { bubbles: true })); });
-$('#r-rvexport').addEventListener('click', () => {
+$('#r-rvexport').addEventListener('click', async () => {
   const out = { exported: new Date().toISOString(), n_rules: RULES.length, rules: {} };
   for (const r of RULES) { const x = REVIEW[r.rid] || REVIEW_BAKED[r.rid]; if (x && (x.decision || (x.comment || '').trim())) out.rules[r.rid] = { title: r.title, status: rstatus(r), decision: x.decision || '', comment: x.comment || '', at: x.at || '' }; }
-  const blob = new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `rules_review_${new Date().toISOString().slice(0, 10)}.json`; a.click(); });
+  const filename = `rules_review_${new Date().toISOString().slice(0, 10)}.json`, text = JSON.stringify(out, null, 1);
+  // hosted (claude.ai): the downloads capability asks the viewer; opened as a local file: a plain browser download
+  let dl = null; try { dl = await window.claude?.use?.('downloads'); } catch (err) {}
+  if (dl) {
+    try { await dl.save({ filename, data: text }); }
+    catch (err) { if (err && err.code === 'declined') return; toast(err && err.code === 'rate_limited' ? L('已有一个下载确认框，请先处理', 'A download prompt is already open; handle it first') : L('导出失败', 'Export failed')); }
+    return;
+  }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' })); a.download = filename; a.click(); });
 $('#r-rvimport').addEventListener('change', e => { const f = e.target.files[0]; if (!f) return; f.text().then(t => { try { const j = JSON.parse(t); for (const [rid, x] of Object.entries(j.rules || {})) REVIEW[rid] = { decision: x.decision || '', comment: x.comment || '', at: x.at || '' }; saveReview(); renderRules(); } catch (err) { alert('bad JSON'); } }); });
 $('#r-q').addEventListener('input', e => { rstate.q = e.target.value; renderRules(); });
 $('#r-list').addEventListener('click', e => {
@@ -1455,16 +1554,62 @@ $('#r-list').addEventListener('click', e => {
   showPage('kb');
   const el = document.getElementById('k-' + b.dataset.kid); if (el) el.scrollIntoView({ block: 'start' });
 });
+function renderChecklist() {
+  const group = $('#checklist-group').value;
+  const scope = $('#checklist-scope').value;
+  const query = $('#checklist-search').value.trim().toLocaleLowerCase();
+  const items = DATA.checklist.filter(item =>
+    (!group || item.group === group) && (!scope || item.scope === scope) &&
+    (!query || JSON.stringify(item).toLocaleLowerCase().includes(query)));
+  const scopeLabels = {
+    core: L('试点核心', 'Pilot core'), extension: L('扩展', 'Extension'), review: L('人工复核／参考', 'Manual review / reference')
+  };
+  const kindLabels = {
+    limit: L('书中要求', 'Book criterion'), guidance: L('设计建议', 'Design guidance')
+  };
+  const fields = [
+    ['target', L('检查对象', 'Target')],
+    ['basis', L('书中依据', 'Book basis')],
+    ['criterion', L('判定条件', 'Decision criterion')],
+    ['example', L('假设示例', 'Hypothetical example')]
+  ];
+  const localized = pair => L(...pair);
+  $('#checklist-count').textContent = L(`${items.length} 项`, `${items.length} checks`);
+  $('#checklist-list').innerHTML = items.length ? items.map(item => `
+    <article class="sheet checklist-card" id="check-${esc(item.id)}">
+      <div class="checklist-meta"><code>${esc(item.id)}</code>
+        <span class="chip qt">${esc(scopeLabels[item.scope])}</span>
+        <span class="chip">${esc(kindLabels[item.kind])}</span>
+      </div>
+      <h3>${esc(localized(item.title))}</h3>
+      <dl>${fields.map(([key, label]) => `<dt>${esc(label)}</dt><dd>${esc(localized(item[key]))}</dd>`).join('')}</dl>
+      <div class="checklist-sources">${esc(L('原页', 'Sources'))}
+        ${item.sources.map(([page, section]) => `<a href="../data/neufert/Neufert-4th-edition.pdf#page=${page + 13}" target="_blank" rel="noopener">p.${page} · ${esc(section)}</a>`).join('')}
+      </div>
+    </article>`).join('') : `<p>${esc(L('当前筛选没有检查项。', 'No checks match these filters.'))}</p>`;
+}
+$('#checklist-group').addEventListener('change', renderChecklist);
+$('#checklist-scope').addEventListener('change', renderChecklist);
+$('#checklist-search').addEventListener('input', renderChecklist);
+
+const workbenchPages = ['work', 'kb', 'checklist', 'rules', 'dec', 'res'];
 function showPage(pg) {
   kstate.page = pg;
-  for (const id of ['work', 'kb', 'rules', 'dec', 'res']) $('#page-' + id).hidden = id !== pg;
+  for (const id of workbenchPages) $('#page-' + id).hidden = id !== pg;
   if (pg === 'dec') renderDecisions();
   document.querySelectorAll('.pages button').forEach(b => b.setAttribute('aria-pressed', b.dataset.page === pg));
   $('#tally').hidden = pg !== 'work'; $('#export').hidden = pg !== 'work'; $('#sync').hidden = pg !== 'work';
   if (pg === 'kb') renderKB(); if (pg === 'rules') renderRules(); if (pg === 'res') renderResults();
+  if (pg === 'checklist') renderChecklist();
   try { localStorage.setItem('nqa.page', pg); } catch (e) {}
 }
-document.querySelector('.pages').addEventListener('click', e => { const b = e.target.closest('button[data-page]'); if (b) { showPage(b.dataset.page); window.scrollTo({ top: 0 }); } });
+document.querySelector('.pages').addEventListener('click', e => {
+  const b = e.target.closest('button[data-page]');
+  if (!b) return;
+  if (location.hash === '#checklist' && b.dataset.page !== 'checklist') history.replaceState(null, '', location.href.split('#')[0]);
+  showPage(b.dataset.page);
+  window.scrollTo({ top: 0 });
+});
 $('#k-level').addEventListener('change', e => { kstate.level = e.target.value; kstate.topic = ''; topicsKB(); renderKB(); });
 $('#k-lab').addEventListener('change', e => { kstate.lab = e.target.value; renderKB(); });
 $('#k-list').addEventListener('click', e => {
@@ -1510,5 +1655,10 @@ function setLang(l) {
 }
 $('#lang').addEventListener('click', () => setLang(lang === 'en' ? 'zh' : 'en'));
 topicsKB();
-{ let pg = 'work'; try { pg = localStorage.getItem('nqa.page') || 'work'; } catch (e) {} if (pg !== 'work' && ['kb', 'rules', 'dec', 'res'].includes(pg)) showPage(pg); }
+{
+  let pg = 'work';
+  try { pg = localStorage.getItem('nqa.page') || 'work'; } catch (e) {}
+  if (location.hash === '#checklist') pg = 'checklist';
+  if (pg !== 'work' && workbenchPages.includes(pg)) showPage(pg);
+}
 </script>

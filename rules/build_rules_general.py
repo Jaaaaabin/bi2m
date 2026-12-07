@@ -143,13 +143,17 @@ rule('R55', '螺旋楼梯作为户内唯一楼梯', 'Storey', 'must', 'IfcStair'
      {'spiral': 'direct：PredefinedType = SPIRAL_STAIR；否则 derived：bbox 近似正方且梯段弯曲', 'sole connecting stair': 'derived：该户/该住宅内没有其他连接同两层的 IfcStair'},
      'derived', '', frm=['K14'], priority=1, chapter='Stairs')
 
-rule('R56', '非法定必要楼梯的最小尺寸', 'Storey', 'must', 'IfcStair / IfcStairFlight',
-     {'stair.essential': 'false：不是法规意义上的必要楼梯（不作为疏散路线）'},
-     {'w': '可用宽度', 'r/t': '踏步比'},
+rule('R56', '非必要（附加）楼梯的最小尺寸', 'Storey', 'must', 'IfcStair / IfcStairFlight',
+     {'stair.essential': 'false：不是法规意义上的必要楼梯（不作为疏散路线）；定义与例子见 rules/definitions.json 的 non_essential_stair'},
+     {'w': '可用宽度', 'r/t': '踢面 / 踏面（cm）'},
      'NOT stair.essential',
-     '可用宽度可低至 0.50 m、踏步比 21/21——前提是它不承担疏散功能；一旦它是某层唯一的下楼路线，就按必要楼梯 1.00 m、17/28',
-     {'width_min_m': 0.50, 'riser_tread_cm': '21/21'},
-     kq('K19'),
+     '可用宽度 ≥ 0.50 m，踏步 21/21（所有建筑）；≤ 2 层住宅中不通往居室的地下室楼梯 ≥ 0.80 m、阁楼楼梯 ≥ 0.50 m，均 21/21；'
+     '净宽 < 80 cm 的螺旋楼梯只能作非必要楼梯。前提是它不承担疏散：一旦它是某层唯一的下楼路线，就按必要楼梯判（R05 / R25）',
+     {'width_min_m': 0.50, 'riser_tread_cm': '21/21', 'cellar_stair_le2storey_width_m': 0.80, 'loft_stair_le2storey_width_m': 0.50, 'spiral_lt_0_80_only_non_essential': True},
+     kq('K19') + [q('page_0133', '5 | all buildings | non-essential (additional) stairs | 50 | 21 | 21'),
+                  q('page_0133', '2 | buildings with not more than | cellar stairs, which do not lead to habitable rooms | 80 | 21 | 21'),
+                  q('page_0133', '3 | two storeys^1 | loft stairs, which do not lead to habitable rooms | 50 | 21 | 21'),
+                  q('page_0135', "Spiral staircases with less then 80 cm of usable flight width are permitted only as 'legally non-essential stairs'. They are suitable for cellars, lofts, subsidiary rooms or if a primary escape route is already provided.")],
      ['IfcStair 连接关系（serves 哪些层）', 'Pset_StairFlightCommon', '同层其他楼梯'],
      {'legally essential': 'derived：若某层除此楼梯外还有 ≥1 条通向出口的楼梯，且本楼梯只在一户/一房间内部，则视为非必要'},
      'derived', '', frm=['K19'], priority=1, chapter='Stairs')

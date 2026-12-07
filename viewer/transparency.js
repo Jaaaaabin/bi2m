@@ -1,10 +1,6 @@
 // ======== Global Transparency Slider ========
-// Moved here VERBATIM from ThatOpenCompanyLoader.js.
-// Nothing about what it does to materials, or to the slider's own readout,
-// is changed - this is the same code in a module of its own so that
-// highlighting.js can call setTransparencyValue() (referByGuids starts a
-// refer at 90%, clearReferForViewer ends it at 0%) without importing the
-// whole orchestrator.
+// The shared slider controls background model materials. Refer can set its
+// starting value without importing the viewer orchestrator.
 
 import { viewerData } from "./viewerRegistry.js";
 import { log } from "./debug.js";
@@ -29,41 +25,35 @@ function updateTransparencyUI(value) {
 
 updateTransparencyUI(transparencySlider.value);
 
-// Applies `value` (0-100, "how transparent") to every open viewer's WHOLE
-// model uniformly - unconditionally, regardless of whether that viewer has
-// an active Refer (see referByGuids/clearReferForViewer, which just call
-// this at 90/0 to start/end one - there's no separate fade mode to branch
-// on here). Real material opacity, same mechanism this slider always used.
-// Referred items need no special-casing in this loop at all: they
-// physically live in their own separate fragment/mesh by this point (see
-// splitReferredItems), which is never registered in fragments.groups - the
-// one registry this loop walks - so it simply can't reach them.
-export function applyTransparencyValue(value) {
-  updateTransparencyUI(value);
+// Referred items live in independent meshes outside fragments.groups.
+// Applying background opacity here leaves those items opaque.
+export function applyViewerTransparency(entry, value) {
   const opacity = 1 - value / 100;
-  log(`🔧 Global transparency adjusted to ${value}% (opacity = ${opacity})`);
-
-  viewerData.forEach((entry) => {
-    for (const group of entry.fragments.groups.values()) {
-      for (const fragment of group.items) {
-        const mesh = fragment.mesh;
-        if (!mesh) continue;
-
-        const applyOpacity = (mat) => {
-          if (!mat) return;
-          mat.transparent = opacity < 1;
-          mat.opacity = opacity;
-          mat.needsUpdate = true;
-        };
-
-        if (Array.isArray(mesh.material)) {
-          mesh.material.forEach(applyOpacity);
-        } else {
-          applyOpacity(mesh.material);
-        }
+  for (const group of entry.fragments.groups.values()) {
+    for (const fragment of group.items) {
+      const mesh = fragment.mesh;
+      if (!mesh) continue;
+      const materials = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+      for (const mat of materials) {
+        if (!mat) continue;
+        mat.transparent = opacity < 1;
+        mat.opacity = opacity;
+        mat.needsUpdate = true;
       }
     }
-  });
+  }
+}
+
+export function applyTransparencyValue(value) {
+  updateTransparencyUI(value);
+  log(`🔧 Global transparency adjusted to ${value}%`);
+  for (const entry of viewerData) {
+    applyViewerTransparency(entry, entry.checklistIsolated ? 0 : value);
+  }
+}
+
+export function getTransparencyValue() {
+  return Number(transparencySlider.value);
 }
 
 export function setTransparencyValue(value) {

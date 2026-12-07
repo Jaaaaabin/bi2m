@@ -2725,3 +2725,69 @@ h1 {
   border-radius: var(--radius-sm);
   pointer-events: none;
 }
+
+/* Model checklist review, docked beside the isolated IFC scene. */
+.viewer-check-panel {
+  order: -1;
+  flex: 0 0 clamp(230px, 31%, 390px);
+  min-width: 0;
+  overflow: auto;
+  border-right: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: 13px;
+}
+.viewer-check-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 12px 12px 1px;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+.viewer-check-cards { padding: 10px 12px 0; }
+.viewer-check-panel > button { margin: 0 12px 12px; }
+.viewer-check-panel h2 { margin: 0 0 10px; font-size: 16px; }
+.viewer-check-nav { display: flex; gap: 6px; }
+.viewer-check-view-buttons { display: flex; flex-wrap: wrap; gap: 6px; }
+.viewer-check-nav select { flex: 1; min-width: 0; }
+.viewer-check-panel button, .viewer-check-panel select {
+  color: inherit;
+  background: var(--color-btn-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 5px;
+  padding: 4px 7px;
+  font: inherit;
+}
+.viewer-check-panel button:not(:disabled) { cursor: pointer; }
+.viewer-check-panel button:disabled { opacity: .5; }
+.viewer-check-location { overflow-wrap: anywhere; }
+.viewer-check-view-status { font-size: 12px; }
+.viewer-check-parameters {
+  margin: 10px 12px 0;
+  padding: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 7px;
+}
+.viewer-check-parameters h3 { margin: 0 0 6px; font-size: inherit; }
+.viewer-check-parameters dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+  gap: 4px 8px;
+  margin: 0;
+}
+.viewer-check-parameters dd { margin: 0; text-align: right; overflow-wrap: anywhere; }
+.viewer-check-card {
+  border: 1px solid var(--color-border);
+  border-radius: 7px;
+  margin: 0 0 8px;
+  padding: 8px;
+}
+.viewer-check-card button { text-align: left; width: 100%; }
+.viewer-check-card button[aria-pressed="true"] { outline: 2px solid var(--color-accent); }
+.viewer-check-status { display: inline-block; font-weight: 700; margin-top: 5px; }
+.viewer-check-status.is-fail { color: #c54b42; }
+.viewer-check-result { margin: 5px 0; }
+.viewer-check-card summary { cursor: pointer; }
+.viewer-check-card dl { margin: 6px 0 0; }
+.viewer-check-card dt { font-weight: 700; }
+.viewer-check-card dd { margin: 1px 0 6px; }

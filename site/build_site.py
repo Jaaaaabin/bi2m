@@ -2,7 +2,7 @@
 
 python3 site/build_site.py
 """
-import glob, json, os
+import glob, json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 base = json.load(open(os.path.join(HERE, 'data_base.json'), encoding='utf-8'))
 hard = []
@@ -73,10 +73,34 @@ st_path = os.path.join(RULES_DIR, '_status.json')
 rstatus = json.load(open(st_path, encoding='utf-8')) if os.path.exists(st_path) else None
 dec_path = os.path.join(RULES_DIR, 'decisions.json')
 decisions = json.load(open(dec_path, encoding='utf-8')) if os.path.exists(dec_path) else None
-data = json.dumps(dict(base, hard=hard, knowledge=knowledge, results=results, models=MODELS, levels=LV['levels'], needs=LV['needs'],
-                       topics_en=KN_EN.get('topics', {}), en=DATA_EN, rules=rules, instances=instances, scan=scan, decisions=decisions, rstatus=rstatus, scenarios=scenarios, review=review, if_concrete=if_concrete), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+# term definitions with examples for the final rules (rules/build_definitions.py)
+def_path = os.path.join(RULES_DIR, 'definitions.json')
+definitions = json.load(open(def_path, encoding='utf-8')) if os.path.exists(def_path) else None
+# English for the Chinese strings of the rule-side data (filled by translation, kept in the repo); report what is missing
+i18n_path = os.path.join(RULES_DIR, 'i18n_en.json')
+i18n_en = json.load(open(i18n_path, encoding='utf-8')) if os.path.exists(i18n_path) else {}
+_cjk = re.compile(r'[\u4e00-\u9fff]')
+def _missing(x, out):
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k.endswith('_en'): continue
+            if _cjk.search(k) and k not in i18n_en: out.add(k)
+            _missing(v, out)
+    elif isinstance(x, list):
+        for v in x: _missing(v, out)
+    elif isinstance(x, str) and _cjk.search(x) and x not in i18n_en:
+        out.add(x)
+missing_en = set()
+for part in (rules, instances, scan, decisions, definitions):
+    _missing(part, missing_en)
+json.dump(sorted(missing_en), open(os.path.join(RULES_DIR, 'i18n_missing.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+checklist = load_json(os.path.join(HERE, 'checklist.json'))
+data = json.dumps(dict(base, checklist=checklist, hard=hard, knowledge=knowledge, results=results, models=MODELS, levels=LV['levels'], needs=LV['needs'],
+                       topics_en=KN_EN.get('topics', {}), en=DATA_EN, rules=rules, instances=instances, scan=scan, decisions=decisions, rstatus=rstatus, scenarios=scenarios, review=review, if_concrete=if_concrete, definitions=definitions, i18n_en=i18n_en), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
 assert '/*__DATA__*/null' in tpl
 open(os.path.join(HERE, 'index.html'), 'w', encoding='utf-8').write(tpl.replace('/*__DATA__*/null', data))
 print('site rebuilt:', len(rules), 'rules,', len(instances), 'instances,', len(hard), 'hard items,', sum(not k.get('archived') for k in knowledge), 'knowledge points +', sum(bool(k.get('archived')) for k in knowledge), 'archived,', len(results), 'points with results,',
       sum('title_en' in k for k in knowledge), 'with English')
+print(f'rule-side English: {len(i18n_en)} strings translated, {len(missing_en)} missing'
+      + (' → rules/i18n_missing.json' if missing_en else ''))

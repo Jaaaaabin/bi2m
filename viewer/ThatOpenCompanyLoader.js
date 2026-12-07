@@ -79,6 +79,7 @@ import { applySingleViewerLayout, initSingleViewerLayout } from "./page/layout.j
 import { initIntake } from "./page/intake.js";
 import { attachExampleModelsToPlaceholder, initExampleModelsButton } from "./page/exampleModels.js";
 import { initLibraryModelsButton } from "./page/libraryModels.js";
+import { initModelSetButtons } from "./page/modelSets.js";
 
 const DEFAULT_LOOK_AT = [12, 6, 8, 0, 0, -10];
 
@@ -457,6 +458,7 @@ async function handleIncomingFiles(fileList) {
 initIntake({ wrapper: viewerWrapperNode, onFiles: handleIncomingFiles });
 initExampleModelsButton({ onFile: (file) => handleIncomingFiles([file]) });
 initLibraryModelsButton({ onFile: (file) => handleIncomingFiles([file]) });
+initModelSetButtons({ onFile: (file) => handleIncomingFiles([file]) });
 
 // ======== Viewer Setup Function ========
 // Initializes a new viewer (canvas, scene, camera, renderer, etc.) with BIM components.

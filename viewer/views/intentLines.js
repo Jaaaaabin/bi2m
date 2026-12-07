@@ -35,6 +35,8 @@
 // `:outline:<guid>` for the shapes), so toggling, replacing and the e2e
 // assertion all name the same line.
 
+import { ROLE_COLORS } from "../intentColors.js";
+
 export const INTENT_LINE_PREFIX = "line:";
 export const ALIGNMENT_TYPES = Object.freeze(
   new Set(["alignment_column_group", "grid_line_consistency", "grid_line_gap"]),
@@ -75,6 +77,15 @@ export const OUTLINE_TYPES = Object.freeze(
     "fire_compartment_singletons",
   ]),
 );
+// Imported compliance issues (2026-11-19, the papers round): a segment from
+// the issue room to each wall, hosted door/window and neighbouring room the
+// record lists, in that role's colour (intentColors.js ROLE_COLORS) - the 3D
+// counterpart of the paper's issue graph, not a polyline through them all.
+export const NEIGHBOURHOOD_TYPES = Object.freeze(new Set(["imported_issue"]));
+// Grid Binding (2026-11-19): the axis itself is drawn from the line sidecar;
+// a polyline through an axis's members (sorted by GUID, across five storeys)
+// or through the scattered off-grid elements would only be a zigzag.
+export const NO_MEMBER_LINE_TYPES = Object.freeze(new Set(["grid_axis_binding", "grid_off_axis"]));
 export const ALIGNMENT_EXTEND_M = 1;
 export const INTENT_LINE_COLORS = Object.freeze({
   alignment: "#e5484d",
@@ -114,6 +125,8 @@ export function lineSpecFromIntent(intent) {
   const type = intent.type;
   const meta = { source: "intent", intentId: intent.id, type, label: intent.label };
   if (isTerminalRecord(intent)) return null; // rings, from shapeSpecsFromIntent
+  if (NEIGHBOURHOOD_TYPES.has(type)) return null; // segments, from shapeSpecsFromIntent
+  if (NO_MEMBER_LINE_TYPES.has(type)) return null; // the sidecar draws the axes
   if (ALIGNMENT_TYPES.has(type)) {
     const axis = String(intent.evidence?.metrics?.axis ?? "").toUpperCase();
     return {
@@ -203,6 +216,22 @@ export function shapeSpecsFromIntent(intent, { intents = null } = {}) {
         points: [{ guid: m.guid }],
         style: { color: INTENT_LINE_COLORS.outline, width: 2 },
         meta: meta("outline"),
+      });
+    }
+  }
+  if (NEIGHBOURHOOD_TYPES.has(type)) {
+    const anchor = members.find((m) => m.role === "issue");
+    for (const m of anchor ? members : []) {
+      if (m === anchor || !ROLE_COLORS[m.role]) continue;
+      out.push({
+        id: `${lineIdForIntent(intent.id)}:${m.guid}`,
+        kind: "segment",
+        points: [
+          { guid: anchor.guid, at: "center" },
+          { guid: m.guid, at: "center" },
+        ],
+        style: { color: ROLE_COLORS[m.role] },
+        meta: { ...meta("neighbour"), role: m.role, guid: m.guid },
       });
     }
   }

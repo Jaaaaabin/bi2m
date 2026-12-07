@@ -149,6 +149,41 @@ def read_declared_grids(model, scale=None):
     return grids
 
 
+def read_orphan_axes(model, scale=None):
+    """Every IfcGridAxis that no IfcGrid holds, as merged axis dicts: the
+    shape make_axis gives, with merge_axes' ids, tag unions and order.
+
+    This is a model's "lost grid". An export can keep the axes of the
+    designer's grid while the IfcGrid that held them is gone: five of the
+    eight local test models of the reference-grid study (notes/pp/p1,
+    2026-11-19) carry 18 to 154 such axes and no IfcGrid, and case 1's 40 are
+    two identical copies of 20, which is why the axes are merged here.
+
+    Frame. An orphan has no grid, so no placement: its curve coordinates are
+    taken as world plan coordinates. Measured on case 1: 148 of 152 column
+    centres and all 30 load-bearing wall centrelines lie on these lines
+    within 1 cm. `scale` is accepted for symmetry with read_declared_grids
+    and is not needed: create_shape evaluates a curve into metres whatever
+    the file's unit, and there is no placement to convert.
+
+    An orphan names no grid and no declared U/V/W list, so `grids` and
+    `declaredFamilies` are empty. An axis whose curve cannot be evaluated is
+    left out."""
+    settings = ifcopenshell.geom.settings()
+    axes = []
+    for axis in model.by_type("IfcGridAxis"):
+        if axis.PartOfU or axis.PartOfV or axis.PartOfW:
+            continue
+        curve = axis.AxisCurve
+        points = _curve_points(settings, curve) if curve is not None else None
+        if points is None or len(points) < 2:
+            continue
+        orphan = make_axis(axis.AxisTag or "", None, None, points[:, :2], curve.is_a())
+        orphan["declaredFamilies"], orphan["grids"] = [], []
+        axes.append(orphan)
+    return merge_axes(axes)
+
+
 def make_axis(tag, family, grid_guid, points, curve="synthetic"):
     """One axis as a plain dict. Also the entry point for synthetic tests."""
     points = [[float(x), float(y)] for x, y in points]

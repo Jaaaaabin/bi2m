@@ -79,15 +79,22 @@ def comparable(record):
     return out
 
 
+# Appended after the Neufert rules (2026-11-19, the papers round,
+# notes/pp/VIS_PLAN.md), in append order. The order and count checks below
+# describe the registry before them and skip them; they get their own check.
+PAPERS_ROUND = ["issue_import", "grid_binding"]
+
+
 def main():
+    order = [cid for cid in CATEGORIES if cid not in PAPERS_ROUND]
     live = {cid: info for cid, info in CATEGORIES.items() if not info.get("retired")}
     tombstones = {cid: info for cid, info in CATEGORIES.items() if info.get("retired")}
     # The Neufert categories (2026-10-18) carry `section`; the level counts
     # and the "merged come last" order below are about the level axis and
     # skip them. Their own block is further down.
     sectioned = {cid: info for cid, info in live.items() if info.get("section")}
-    levelled = {cid: info for cid, info in live.items() if not info.get("section")}
-    unsectioned_order = [cid for cid in CATEGORIES if not CATEGORIES[cid].get("section")]
+    levelled = {cid: info for cid, info in live.items() if not info.get("section") and cid not in PAPERS_ROUND}
+    unsectioned_order = [cid for cid in order if not CATEGORIES[cid].get("section")]
 
     # ---- the level axis ----
     bad_level = [cid for cid, info in CATEGORIES.items() if info.get("level") not in LEVELS]
@@ -106,11 +113,15 @@ def main():
                  "neufert_accessibility", "neufert_escape", "neufert_bedrooms", "neufert_daylight", "neufert_doors",
                  "neufert_envelope", "neufert_walls"]
     rule_ids = [pilot.category_id(entry[0]) for entry in pilot.RULES]
-    check("the 9 Neufert rule categories come last, in RID order (2026-10-28)", list(CATEGORIES)[-9:] == rule_ids, list(CATEGORIES)[-9:])
+    check("the 9 Neufert rule categories come last, in RID order (2026-10-28)", order[-9:] == rule_ids, order[-9:])
     check("the 13 retired Neufert Topic categories keep their places just before them: tombstones of section neufert, each naming one of the 9",
-          list(CATEGORIES)[-22:-9] == topic_ids
+          order[-22:-9] == topic_ids
           and all(CATEGORIES[cid].get("retired") in rule_ids and CATEGORIES[cid].get("section") == "neufert" for cid in topic_ids),
-          {cid: CATEGORIES[cid].get("retired") for cid in list(CATEGORIES)[-22:-9]})
+          {cid: CATEGORIES[cid].get("retired") for cid in order[-22:-9]})
+    check("the papers-round categories come after the Neufert rules, in append order (2026-11-19)",
+          list(CATEGORIES)[-len(PAPERS_ROUND):] == PAPERS_ROUND
+          and all(not CATEGORIES[cid].get("retired") and not CATEGORIES[cid].get("section") for cid in PAPERS_ROUND),
+          list(CATEGORIES)[-len(PAPERS_ROUND):])
     check("the live sectioned entries are exactly the 9 rules", set(sectioned) == set(rule_ids), sorted(sectioned))
     rule_entries = [(CATEGORIES.get(pilot.category_id(rid)), rid, title, level, classes) for rid, title, level, classes in pilot.RULES]
     check("every Neufert rule entry: section neufert, its RULES level and classes, its outcome types (pilot.intent_types), label '<RID> <title>', graph-taking detector, no hard signals",

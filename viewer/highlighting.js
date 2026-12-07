@@ -12,6 +12,7 @@ import * as WEBIFC from "web-ifc";
 import { expandMembersToParts } from "./aggregateParts.js";
 
 import { getGuidIndex } from "./viewerModel.js";
+import { memberColorGroups } from "./intentColors.js";
 import { setTransparencyValue } from "./transparency.js";
 import { findViewerByWorld, setCameraScope } from "./viewerRegistry.js";
 import { log } from "./debug.js";
@@ -613,17 +614,19 @@ export async function visualizeIntentGroups(components, model, world, intents, s
   const colorGuidMap = {};
 
   for (const intent of intents) {
-    const memberGuids = intent.members.filter((m) => m.role !== "context").map((m) => m.guid);
-    if (memberGuids.length) {
-      const color = palette[intent.colorIndex % palette.length];
+    // Role and polarity decide the colour (intentColors.js, palette a2):
+    // context gray, a2 role colours, negative records in the issue red,
+    // everything else in the category colour as before.
+    const groups = memberColorGroups(
+      intent,
+      palette[intent.colorIndex % palette.length],
+      BASE_GRAY_COLOR,
+    );
+    for (const [color, guids] of Object.entries(groups)) {
       // Two intents can share a color slot once there are more than
       // INTENT_COLOR_SLOTS (the palette cycles) - merge rather than
       // overwrite so neither loses its highlight.
-      colorGuidMap[color] = (colorGuidMap[color] || []).concat(memberGuids);
-    }
-    const contextGuids = intent.members.filter((m) => m.role === "context").map((m) => m.guid);
-    if (contextGuids.length) {
-      colorGuidMap[BASE_GRAY_COLOR] = (colorGuidMap[BASE_GRAY_COLOR] || []).concat(contextGuids);
+      colorGuidMap[color] = (colorGuidMap[color] || []).concat(guids);
     }
   }
 

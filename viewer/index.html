@@ -180,6 +180,10 @@
             <svg class="icon" aria-hidden="true"><use href="#icon-database"></use></svg>
           </button>
         </div>
+        <!-- Numbered model sets (2026-11-19): one button per set the server
+             configures (BI2M_MODEL_SETS, server/modelSets.mjs), added by
+             page/modelSets.js. Stays hidden on a server without sets. -->
+        <div class="sidebar-buttons-group" id="model-sets-group" hidden></div>
         <!-- Last in the upper part (owner, 2026-09-24): a display preference,
              not a way of getting a model in, so it closes the top block rather
              than sitting among the buttons that open one. Intent + camera
@@ -272,6 +276,9 @@
     <!-- Popover for #library-models-btn - same placement rules as the example
        flyout above (body-level, positioned in JS from the button's rect). -->
     <div id="library-models-flyout" class="library-models-flyout" hidden></div>
+    <!-- Popover shared by the numbered model-set buttons - same placement
+       rules, and the library's styles. -->
+    <div id="model-sets-flyout" class="library-models-flyout" hidden></div>
 
     <!-- JavaScript -->
     <script type="module" src="ThatOpenCompanyLoader.js"></script>

@@ -36,6 +36,16 @@ Plan coordinates are declared_grid's world plan metres, the frame the
 viewer's "ifcPlan" space expects: checked against web-ifc's own geometry to
 1 mm on 4558d77b... (site rotated -9 degrees) and c99be381... (millimetres).
 
+The lost grid (2026-11-19). A model that declares no IfcGrid can still carry
+the axes of one (declared_grid.read_orphan_axes). They are drawn too, as a
+separate set a reader can tell apart: ids start with "grid-lost:", the family
+is "declared-lost", and every line is dashed in one colour, since nothing
+declares which axes belong together. An orphan has no container and no
+height, so where to draw it is a choice: once, at the lowest storey. A model
+with an IfcGrid never gets lost-grid lines, whatever orphan axes it also has:
+the declared grid is the designer's statement, and two overlaid grids would
+not say which one counts.
+
 Determinism (docs/detectors.md rule 1): storeys in (elevation, GlobalId)
 order, axes in declared_grid's id order, ids built from storey GUIDs and
 axis tags.
@@ -52,6 +62,12 @@ UNGROUPED_COLOUR = "#7f8c8d"  # curved axes have no family
 LINE_WIDTH_PX = 2
 LINE_OPACITY = 0.9
 DRAWN_SOURCES = ("own", "building")
+LOST_LINE_PREFIX = "grid-lost:"
+LOST_FAMILY = "declared-lost"
+# The light blue of the viewer's reference palette (a convention), dashed.
+# Only a fat line can be dashed: views/lineSpec.js asks for a width above 1.
+LOST_STYLE = {"color": "#60a5fa", "width": LINE_WIDTH_PX, "opacity": LINE_OPACITY,
+              "dashed": True, "dashSize": 0.5, "gapSize": 0.25}
 # Labels list at most this many storey names, then "+n".
 LABEL_STOREYS = 3
 
@@ -186,3 +202,35 @@ def model_grid_lines(model, scale):
         "storeys": table,
     }
     return specs, summary
+
+
+def lost_line_specs(axes, z, storey_guid):
+    """One dashed line spec per orphan axis, at height `z` (IFC metres)."""
+    specs = []
+    for axis in axes:
+        points = [[_r(x), _r(y)] for x, y in axis["points"]]
+        specs.append({
+            "id": f"{LOST_LINE_PREFIX}{axis['id']}",
+            "kind": "segment" if len(points) == 2 else "polyline",
+            "space": "ifcPlan",
+            "points": points,
+            "height": {"ifcZ": _r(z)},
+            "style": dict(LOST_STYLE),
+            "meta": {
+                "family": LOST_FAMILY,
+                "label": "/".join(axis["tags"]) or "?",
+                "storeys": [storey_guid] if storey_guid is not None else [],
+            },
+        })
+    return specs
+
+
+def model_lost_grid_lines(model, scale):
+    """(specs, summary) of the model's lost grid: its orphan axes, drawn at
+    the lowest storey. Empty for a model that declares an IfcGrid."""
+    axes = [] if model.by_type("IfcGrid") else dg.read_orphan_axes(model, scale)
+    storeys = storey_records(model, scale)
+    lowest = storeys[0] if storeys else None
+    z = lowest["z"] if lowest is not None and lowest["z"] is not None else 0.0
+    storey_guid = lowest["guid"] if lowest is not None else None
+    return lost_line_specs(axes, z, storey_guid), {"axes": len(axes), "storey": storey_guid, "z": _r(z)}

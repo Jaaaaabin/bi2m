@@ -19,7 +19,7 @@ ORDER = [
     ("contract", 300), ("foundations", 300), ("refer_zoom", 400), ("camera_panel", 300), ("views", 500),
     ("single_viewer", 200), ("sticky_headers", 300), ("review_workflow", 400),
     ("panels_default", 300), ("unload_model", 400), ("overlay_lines", 300), ("streamed_model", 300), ("streamed_refer", 400),
-    ("camera_sync", 300), ("library_models", 300), ("perf_audit", 600),
+    ("camera_sync", 300), ("library_models", 300), ("model_sets", 900), ("paper_issues", 600), ("paper_grid", 600), ("perf_audit", 600),
 ]
 args = [a for a in sys.argv[1:] if not a.startswith("--")]
 quick = "--quick" in sys.argv

@@ -121,6 +121,8 @@
      and fixed) - not the original CVD-validated palette. No spares left;
      a 10th category would need to start cycling the palette (see
      visualizeIntentGroups's own comment on that). */
+  /* Palette a2's issue red (intentColors.js ISSUE_COLOR), outside the category palette. */
+  --issue-color: #ff0000;
   --intent-color-1: #7a2e2e;
   --intent-color-2: #0097a7;
   --intent-color-3: #d32f2f;
@@ -292,6 +294,18 @@ body {
   display: flex;
   flex-direction: column;
   gap: 6px;
+}
+
+/* The model-set group stays hidden until the server lists a set; display:flex
+   above would defeat the hidden attribute's UA rule. */
+.sidebar-buttons-group[hidden] {
+  display: none;
+}
+
+/* Numbered model-set buttons (page/modelSets.js): a digit instead of a glyph. */
+.sidebar-buttons .model-set-btn {
+  font-size: 14px;
+  font-weight: 600;
 }
 
 /* Pins the transparency slider - and the viewer-management group after it -
@@ -1590,7 +1604,50 @@ button:focus-visible {
   -webkit-line-clamp: unset;
 }
 
-/* Only rows whose evidence really overflows get the affordance. */
+/* G1/G3 (2026-11-19): a negative record's badge in the issue red of palette
+   a2 (--issue-color, intentColors.js ISSUE_COLOR), its measured-vs-required line, and the
+   metrics list that opens together with the evidence. */
+.intent-issue-badge {
+  flex: 0 0 auto;
+  padding: 0 5px;
+  border-radius: var(--radius-sm);
+  background: var(--issue-color);
+  /* Dark text: white on pure red is 4.0:1, this is 5.2:1. */
+  color: #1a0000;
+  font-size: var(--fs-1);
+  line-height: 1.6;
+}
+
+.intent-measure {
+  font-size: var(--fs-2);
+  color: var(--color-text);
+  margin-bottom: 2px;
+  font-variant-numeric: tabular-nums;
+}
+
+.intent-metrics {
+  display: none;
+  margin: 0 0 5px;
+  font-size: var(--fs-1);
+}
+
+.intent-row.is-expanded .intent-metrics {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1px 8px;
+}
+
+.intent-metrics dt {
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+}
+
+.intent-metrics dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Rows whose evidence overflows, or that have metrics, get the affordance. */
 .intent-row.has-more .intent-evidence {
   cursor: pointer;
 }

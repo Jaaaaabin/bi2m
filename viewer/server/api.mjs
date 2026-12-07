@@ -9,6 +9,7 @@ import { existsSync, readdirSync, statSync, createReadStream, readFileSync } fro
 import { writeFile, rename, mkdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { fileNameHeader, listModelSet, readModelSets, resolveModelSetFile } from "./modelSets.mjs";
 
 // This file lives in server/, one level below the viewer root.
 const CORE_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -271,6 +272,79 @@ function readLibraryIndex() {
   }
   entries.sort((a, b) => a.fileName.localeCompare(b.fileName, undefined, { numeric: true }));
   return entries;
+}
+
+// ======== Model sets (2026-11-19) ========
+// The sidebar's numbered buttons (page/modelSets.js; the folder logic is
+// server/modelSets.mjs). BI2M_MODEL_SETS names the root folder holding
+// sets.json, relative to the repository root unless absolute. Unset, the route
+// answers 404 and the buttons stay hidden.
+const MODEL_SETS_ROOT = process.env.BI2M_MODEL_SETS
+  ? path.resolve(REPO_ROOT, process.env.BI2M_MODEL_SETS)
+  : null;
+
+// GET /api/model-sets                       -> {ok, sets: [{id, title}]}
+// GET /api/model-sets?set=ID                -> {ok, id, title, groups}
+// GET /api/model-sets?set=ID&fileKey=KEY    -> the model's bytes, re-hashed
+async function handleModelSets(req, res) {
+  if (req.method !== "GET") {
+    sendJson(res, 405, { ok: false, error: "Method Not Allowed" });
+    return;
+  }
+  const query = new URL(req.url, "http://internal").searchParams;
+  let sets;
+  try {
+    sets = readModelSets(MODEL_SETS_ROOT);
+  } catch (err) {
+    sendJson(res, 500, { ok: false, error: `sets.json unreadable: ${err.message}` });
+    return;
+  }
+  if (!sets) {
+    sendJson(res, 404, {
+      ok: false,
+      error: "No model sets configured: set BI2M_MODEL_SETS in .env (see .env.example).",
+    });
+    return;
+  }
+  const setId = query.get("set");
+  if (!setId) {
+    sendJson(res, 200, { ok: true, sets: sets.map(({ id, title }) => ({ id, title })) });
+    return;
+  }
+  const set = sets.find((s) => s.id === setId);
+  if (!set) {
+    sendJson(res, 404, { ok: false, error: "No such model set." });
+    return;
+  }
+  const fileKey = query.get("fileKey");
+  if (!fileKey) {
+    sendJson(res, 200, { ok: true, ...(await listModelSet(MODEL_SETS_ROOT, set)) });
+    return;
+  }
+  if (!CONTENT_KEY_RE.test(fileKey)) {
+    sendJson(res, 400, { ok: false, error: "fileKey must be a 16-hex content key." });
+    return;
+  }
+  const filePath = await resolveModelSetFile(MODEL_SETS_ROOT, set, fileKey);
+  if (!filePath) {
+    sendJson(res, 404, { ok: false, error: "Not in this model set." });
+    return;
+  }
+  const buffer = readFileSync(filePath);
+  const actual = contentKeyOf(buffer);
+  if (actual !== fileKey) {
+    sendJson(res, 409, {
+      ok: false,
+      error: `${path.basename(filePath)} changed while listed (now ${actual}); reopen the list.`,
+    });
+    return;
+  }
+  res.statusCode = 200;
+  res.setHeader("Content-Type", "application/octet-stream");
+  res.setHeader("Content-Length", buffer.length);
+  res.setHeader("X-Content-Key", actual);
+  res.setHeader("X-File-Name", fileNameHeader(path.basename(filePath)));
+  res.end(buffer);
 }
 
 // Every route as (mount path, connect-style handler). The caller supplies
@@ -607,5 +681,11 @@ export function registerApiRoutes(use) {
     res.setHeader("X-Content-Key", actual);
     res.setHeader("X-File-Name", entry.fileName);
     res.end(buffer);
+  });
+
+  use("/api/model-sets", (req, res) => {
+    handleModelSets(req, res).catch((err) => {
+      if (!res.headersSent) sendJson(res, 500, { ok: false, error: err.message });
+    });
   });
 }

@@ -123,6 +123,15 @@ would also emit `_pass`, `_fail`, `_warn`, `_info` and `_nodata`. All are
 `draft`. They sit in their own section of the panel, after the level
 sections.
 
+## Imported and grid categories (2026-11-19)
+
+Appended after the Neufert rules; both `draft`.
+
+| id | level / domain | maturity | claim |
+|---|---|---|---|
+| `issue_import` | room / regulatory | draft | Compliance issues an external checker reported, read per model from `BI2M_ISSUES_DIR/<content key>.json` and joined to the element or room by GUID, Revit ID (`Tag`, or a room's type `Tag`) or space name; one negative record per issue with measured vs required in its metrics; when the target is a room, also its bounding walls, the doors and windows in them and the rooms it shares a door with (`src/recognition/space_relations.py`), and an `issue_cluster` record per group of issues sharing a wall |
+| `grid_binding` | building / structural | draft | Columns and walls lying on the model's declared grid axes (the IfcGrid's, else the orphan `IfcGridAxis` an export left without a grid: the "lost grid"), one record per axis with load-bearing members `principal` and the rest `supplementary`, and one negative record for the elements on no axis (centreline within 1 cm and 1° of the infinite axis line) |
+
 ## Retired entries
 
 When categories were merged, the old entries stayed in the registry as

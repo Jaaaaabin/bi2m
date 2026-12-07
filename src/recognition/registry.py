@@ -707,3 +707,37 @@ for _rid, _title, _level, _classes in NEUFERT_RULES:
         "signals": (),
         "soft_signals": tuple(_classes),
     }
+
+
+# Appended 2026-11-19 - at the END, per docs/detectors.md rule 5. The papers
+# round (notes/pp/VIS_PLAN.md): compliance issues an external checker reported,
+# imported per model from BI2M_ISSUES_DIR (detectors/issue_import.py).
+from .detectors import issue_import  # noqa: E402
+
+CATEGORIES["issue_import"] = {
+    "label": "Imported Issues",
+    "intent_types": ["imported_issue", "issue_cluster"],
+    "detector": issue_import.detect,
+    "extraction_keys": (),
+    "domain": "regulatory",
+    "level": "room",
+    "maturity": "draft",
+    "signals": ("IfcSpace",),
+}
+
+# Appended 2026-11-19 after issue_import (rule 5): columns and walls on the
+# model's declared grid axes - the IfcGrid's, else the orphan IfcGridAxis an
+# export left behind ("lost grid") - and those on none (detectors/grid_binding.py).
+from .detectors import grid_binding  # noqa: E402
+
+CATEGORIES["grid_binding"] = {
+    "label": "Grid Binding",
+    "intent_types": ["grid_axis_binding", "grid_off_axis"],
+    "detector": grid_binding.detect,
+    "extraction_keys": (),
+    "domain": "structural",
+    "level": "building",
+    "maturity": "draft",
+    "signals": ("IfcGridAxis",),
+    "soft_signals": ("prop:LoadBearing@IfcWall|IfcColumn",),
+}

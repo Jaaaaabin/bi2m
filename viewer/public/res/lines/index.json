@@ -114,6 +114,13 @@
       "gridLines": 16,
       "note": "declared IfcGrid (scripts/grid_lines.py)"
     },
+    "dbaad8fc39413bb6": {
+      "model": "case1_AR.ifc",
+      "lines": 20,
+      "gridLines": 0,
+      "lostGridLines": 20,
+      "note": "lost grid: orphan IfcGridAxis (scripts/grid_lines.py)"
+    },
     "e8e8c39ad64bf66a": {
       "model": "e8e8c39ad64bf66a.ifc",
       "lines": 18,

@@ -8,11 +8,16 @@ lines/<content key>.json and lists the key in index.json beside it, so the
 viewer's Lines button draws them (views/lineSidecar.js). --out-dir writes
 elsewhere. A directory argument means every *.ifc in it, in name order.
 
-Only lines whose id starts with "grid:" belong to this script: every other
-line in an existing sidecar (authored shapes) and every
-other top-level field is kept, and a re-run replaces the grid lines only. A
-model without an IfcGrid gets no new file, and loses its old grid lines if
-it had a file. The IFC files are only read.
+Only lines whose id starts with "grid:" or "grid-lost:" belong to this
+script: every other line in an existing sidecar (authored shapes) and every
+other top-level field is kept, and a re-run replaces these lines only. A
+model without an IfcGrid gets no grid lines, and loses its old ones if it had
+a file. The IFC files are only read.
+
+The lost grid: a model that declares no IfcGrid but still carries grid axes
+(IfcGridAxis that no IfcGrid holds) gets those axes as "grid-lost:" lines,
+dashed, and the note "lost grid" in the index. A model with an IfcGrid never
+does. A model with neither gets no new file.
 
 What is drawn (one line per merged axis, one variant per distinct storey
 grid, nothing for borrowed storeys, colour by geometric family, height in IFC
@@ -32,11 +37,13 @@ import ifcopenshell  # noqa: E402
 
 from file_identity import resolve_file_identity  # noqa: E402
 from ifc_units import length_scale, unit_name  # noqa: E402
-from modality.grid_lines import GRID_LINE_PREFIX, model_grid_lines  # noqa: E402
+from modality.grid_lines import GRID_LINE_PREFIX, LOST_LINE_PREFIX, model_grid_lines, model_lost_grid_lines  # noqa: E402
 
 LINES_DIR = REPO_ROOT / "viewer" / "public" / "res" / "lines"
 SIDECAR_SCHEMA = 1  # views/lineSidecar.js LINE_SIDECAR_SCHEMA
 GENERATOR = "scripts/grid_lines.py"
+OWNED_PREFIXES = (GRID_LINE_PREFIX, LOST_LINE_PREFIX)
+LOST_NOTE = f"lost grid: orphan IfcGridAxis ({GENERATOR})"
 
 
 def expand(paths):
@@ -59,33 +66,43 @@ def write_json(path, doc):
     tmp.replace(path)
 
 
-def update_sidecar(out_dir, key, file_name, specs, summary):
-    """Merges the grid lines into the model's sidecar. Returns (total lines,
-    kept authored lines), or None when nothing was written."""
+def update_sidecar(out_dir, key, file_name, specs, summary, lost_specs=(), lost_summary=None):
+    """Merges the grid lines and the lost-grid lines into the model's sidecar.
+    Returns (total lines, kept authored lines), or None when nothing was
+    written."""
     path = out_dir / f"{key}.json"
     existing = read_json(path, None)
-    kept = [line for line in (existing or {}).get("lines", []) if not str(line.get("id", "")).startswith(GRID_LINE_PREFIX)]
-    if not specs and existing is None:
+    kept = [line for line in (existing or {}).get("lines", []) if not str(line.get("id", "")).startswith(OWNED_PREFIXES)]
+    lost_specs = list(lost_specs)
+    if not specs and not lost_specs and existing is None:
         return None
     doc = dict(existing or {"schema": SIDECAR_SCHEMA, "model": file_name})
     doc["schema"] = SIDECAR_SCHEMA
-    doc["lines"] = kept + specs
+    doc["lines"] = kept + specs + lost_specs
     if specs:
         doc["grid"] = {"generator": GENERATOR, **summary}
     else:
         doc.pop("grid", None)
+    if lost_specs:
+        doc["lostGrid"] = {"generator": GENERATOR, **(lost_summary or {})}
+    else:
+        doc.pop("lostGrid", None)
     write_json(path, doc)
     return len(doc["lines"]), len(kept)
 
 
-def update_index(out_dir, key, file_name, total, grid_lines):
+def update_index(out_dir, key, file_name, total, grid_lines, lost_lines=0):
     path = out_dir / "index.json"
     index = read_json(path, {"schema": SIDECAR_SCHEMA, "files": {}})
     files = index.setdefault("files", {})
     entry = dict(files.get(key) or {"model": file_name})
     entry["lines"] = total
     entry["gridLines"] = grid_lines
-    entry.setdefault("note", f"declared IfcGrid ({GENERATOR})")
+    if lost_lines:
+        entry["lostGridLines"] = lost_lines
+    else:
+        entry.pop("lostGridLines", None)
+    entry.setdefault("note", LOST_NOTE if lost_lines and not grid_lines else f"declared IfcGrid ({GENERATOR})")
     files[key] = entry
     index["files"] = dict(sorted(files.items()))
     write_json(path, index)
@@ -98,13 +115,15 @@ def run(path, out_dir):
     scale = length_scale(model)
     specs, summary = model_grid_lines(model, scale)
     summary = {"unit": unit_name(scale), **summary}
-    written = update_sidecar(out_dir, identity["key"], identity["fileName"], specs, summary)
+    lost_specs, lost_summary = model_lost_grid_lines(model, scale)
+    lost_summary = {"unit": unit_name(scale), **lost_summary}
+    written = update_sidecar(out_dir, identity["key"], identity["fileName"], specs, summary, lost_specs, lost_summary)
     if written is not None:
-        update_index(out_dir, identity["key"], identity["fileName"], written[0], len(specs))
+        update_index(out_dir, identity["key"], identity["fileName"], written[0], len(specs), len(lost_specs))
     sources = {}
     for row in summary["storeys"]:
         sources[row["source"]] = sources.get(row["source"], 0) + 1
-    return {"key": identity["key"], "lines": len(specs), "variants": len(summary["variants"]),
+    return {"key": identity["key"], "lines": len(specs), "lost": len(lost_specs), "variants": len(summary["variants"]),
             "storeySources": sources, "kept": written[1] if written else 0,
             "written": written is not None, "seconds": round(time.time() - started, 1)}
 
@@ -124,8 +143,12 @@ def main():
             failures += 1
             print(f"[{index}/{len(files)}] {path.name}: error {type(e).__name__}: {e}")
             continue
-        what = (f"{row['lines']} grid lines in {row['variants']} variant(s), storeys {row['storeySources']}"
-                if row["lines"] else "no declared grid")
+        if row["lines"]:
+            what = f"{row['lines']} grid lines in {row['variants']} variant(s), storeys {row['storeySources']}"
+        elif row["lost"]:
+            what = f"no declared grid, {row['lost']} lost-grid lines (orphan IfcGridAxis)"
+        else:
+            what = "no declared grid"
         kept = f", {row['kept']} authored kept" if row["kept"] else ""
         print(f"[{index}/{len(files)}] {path.name} [{row['key']}]: {what}{kept}"
               f"{'' if row['written'] else ', nothing written'} ({row['seconds']} s)")

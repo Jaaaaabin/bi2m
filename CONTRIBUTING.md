@@ -41,6 +41,7 @@ a failure. None of them writes to the real shard directory.
 | `verify_units`, `verify_shared_modules` | `data/example_autcon.ifc` and its stored shard (both tracked) |
 | `verify_registry`, `verify_soft_signals` | the same, plus the example's extraction cache, which a `verify_units` run writes to `data/extracted/` |
 | `verify_rollups`, `verify_session`, `verify_grid_lines`, `verify_grid_words`, `verify_neufert` | nothing outside the repository |
+| `verify_issue_import`, `verify_space_relations`, `verify_grid_binding` | nothing for their synthetic checks; their checks on the papers' models (`notes/pp/`, maintainer-local, as in one block of `verify_grid_lines`) are skipped with a note when those files are absent |
 
 `verify_units.py --library DIR` adds checks on a folder of real millimetre and
 centimetre models. If you changed anything under `src/recognition/`, also

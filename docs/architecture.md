@@ -157,6 +157,7 @@ otherwise.
 | `GET /api/tile-status?fileKey=` | `ready`, `building`, `failed` or `none` |
 | `GET /api/example-models[?fileKey=]` | lists, or streams, the `example_*.ifc` and `test_*.ifc` files in `data/`; nothing else in `data/` can be reached through it |
 | `GET /api/library-models` | an IFC corpus listed by content key, read from `BI2M_IFC_CORPUS` and an index in `BI2M_VIS_DIR` |
+| `GET /api/model-sets[?set=&fileKey=]` | the small named model sets behind the sidebar's numbered buttons, configured by a `sets.json` in `BI2M_MODEL_SETS`; lists them, one set's models grouped by subfolder, or streams one model by content key |
 
 Detection itself always runs in Python, never in the browser. `spawn` passes
 arguments without a shell, so a hostile file key can only reach `argparse` as a

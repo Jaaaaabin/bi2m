@@ -30,6 +30,7 @@ import { applyView } from "../views/applyView.js";
 import { clearVerdict, exportVerdictsPayload, getVerdicts, setVerdict } from "../verdicts.js";
 import { createComputeSection } from "./computeSection.js";
 import { toggleShortcutsPanel } from "./shortcutsPanel.js";
+import { formatMetrics, measureLine } from "./intentMetrics.js";
 
 const DOMAIN_LABELS = {
   structural: "Structural",
@@ -538,15 +539,22 @@ export function createIntentPanel({
         row.style.setProperty("--icon-color", colorVar);
 
         const evidenceText = intent.evidence?.summary ?? "";
+        // G1/G3 (2026-11-19): a measured-vs-required line for records that
+        // carry one, and every metric in a list that opens with the evidence.
+        const measure = measureLine(intent.evidence?.metrics);
+        const metricRows = formatMetrics(intent.evidence?.metrics);
         row.innerHTML = `
           <div class="intent-row-header">
             <span class="intent-status-icon ${initialVerdict === "accepted" ? "status-accepted" : ""}"
                   title="Category: ${escapeHtml(categoryLabel)} · Verdict: ${initialVerdict}"></span>
             <span class="intent-index" title="Display handle - re-numbered when this category's set changes; the durable key is the intent id">${escapeHtml(intent.index ?? "")}</span>
             <span class="intent-label" title="${escapeHtml(intent.label)}">${escapeHtml(intent.label)}</span>
+            ${intent.polarity === "negative" ? '<span class="intent-issue-badge" title="Issue">issue</span>' : ""}
             ${intent.corroborates?.length ? `<span class="intent-corroborates" title="${escapeHtml(describeCorroboration(intent, intents, categoryMeta))}">↔ ${intent.corroborates.length}</span>` : ""}
           </div>
+          ${measure ? `<div class="intent-measure">${escapeHtml(measure)}</div>` : ""}
           <div class="intent-evidence" title="Click to expand">${escapeHtml(evidenceText)}</div>
+          ${metricRows.length ? `<dl class="intent-metrics">${metricRows.map(([k, v]) => `<dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd>`).join("")}</dl>` : ""}
           <div class="intent-row-actions">
             <button type="button" class="bulk-toggle-btn intent-refer-btn">Refer</button>
             <button type="button" class="bulk-toggle-btn intent-accept-btn${initialVerdict === "accepted" ? " is-active" : ""}">Accept</button>
@@ -979,7 +987,12 @@ export function createIntentPanel({
   function markOverflowingEvidence(categoryEntry) {
     for (const { row, evidenceEl } of categoryEntry.rows) {
       if (row.classList.contains("is-expanded")) continue;
-      row.classList.toggle("has-more", evidenceEl.scrollHeight > evidenceEl.clientHeight + 1);
+      // Overflowing evidence, or metrics to show (they open with it).
+      row.classList.toggle(
+        "has-more",
+        evidenceEl.scrollHeight > evidenceEl.clientHeight + 1 ||
+          row.querySelector(".intent-metrics") !== null,
+      );
     }
   }
   for (const c of categoryEntries) {

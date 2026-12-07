@@ -516,5 +516,27 @@
         "level": "storey",
         "maturity": "draft",
         "section": "neufert"
+    },
+    {
+        "id": "issue_import",
+        "label": "Imported Issues",
+        "intentTypes": [
+            "imported_issue",
+            "issue_cluster"
+        ],
+        "domain": "regulatory",
+        "level": "room",
+        "maturity": "draft"
+    },
+    {
+        "id": "grid_binding",
+        "label": "Grid Binding",
+        "intentTypes": [
+            "grid_axis_binding",
+            "grid_off_axis"
+        ],
+        "domain": "structural",
+        "level": "building",
+        "maturity": "draft"
     }
 ]

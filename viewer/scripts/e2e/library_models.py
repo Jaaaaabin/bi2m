@@ -57,9 +57,12 @@ with sync_playwright() as p:
     # Three GROUPS down the one column since 2026-09-24 (they were rows while
     # the sidebar still had a wide mode): the display/upload cluster, the two
     # server-model buttons, then viewer management at the foot of the panel.
-    grp = lambda i: [el.get_attribute("id") for el in pg.locator(".sidebar-buttons-group").nth(i).locator("button").all()]
+    # The numbered model-set group (2026-11-19, model_sets.py) is optional - it
+    # appears only on a server with BI2M_MODEL_SETS - so it is left out here.
+    groups = ".sidebar-buttons-group:not(#model-sets-group)"
+    grp = lambda i: [el.get_attribute("id") for el in pg.locator(groups).nth(i).locator("button").all()]
     check("Examples then Library form the second group, Library on a database glyph (2026-09-24)",
-          pg.locator(".sidebar-buttons-group").count() == 4 and grp(1) == ["example-models-btn", "library-models-btn"]
+          pg.locator(groups).count() == 4 and grp(1) == ["example-models-btn", "library-models-btn"]
           and pg.locator("#library-models-btn use[href='#icon-database']").count() == 1, str(grp(1)))
     check("Theme heads the first group, Auto-open closes the upper part, viewer controls the last",
           grp(0) == ["theme-toggle-btn", "bulk-upload-btn"] and grp(2) == ["panels-default-btn"]

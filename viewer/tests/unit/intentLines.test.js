@@ -338,3 +338,50 @@ describe("stack failures, one record per storey transition", () => {
     expect(ids).not.toContain(lineIdForIntent("k-columnstop-S1"));
   });
 });
+
+describe("issue neighbourhoods (imported_issue, 2026-11-19)", () => {
+  const issue = {
+    id: "k-issue-IBC_1006.2.1-room",
+    type: "imported_issue",
+    label: "IBC 1006.2.1: number of exits (Conference Room 013)",
+    polarity: "negative",
+    members: [
+      { guid: "room", role: "issue", ifcClass: "IfcSpace" },
+      { guid: "w1", role: "bounding", ifcClass: "IfcWall" },
+      { guid: "w2", role: "bounding", ifcClass: "IfcWall" },
+      { guid: "d1", role: "hosted", ifcClass: "IfcDoor" },
+    ],
+    evidence: { summary: "", metrics: {} },
+  };
+
+  it("draws one segment from the issue room to each related member, in its role colour", () => {
+    const specs = shapeSpecsFromIntent(issue);
+    expect(specs.map((s) => s.kind)).toEqual(["segment", "segment", "segment"]);
+    expect(specs.map((s) => s.style.color)).toEqual(["#f59e0b", "#f59e0b", "#fcd34d"]);
+    expect(specs.every((s) => s.points[0].guid === "room")).toBe(true);
+    expect(specs.map((s) => s.points[1].guid)).toEqual(["w1", "w2", "d1"]);
+    expect(specs.map((s) => s.id)).toEqual(
+      ["w1", "w2", "d1"].map((g) => `${lineIdForIntent(issue.id)}:${g}`),
+    );
+    for (const spec of specs) expect(normalizeLineSpec(spec)).toBeTruthy();
+  });
+
+  it("gets no member polyline", () => {
+    expect(lineSpecFromIntent(issue)).toBeNull();
+  });
+});
+
+describe("grid binding records draw no member polyline (2026-11-19)", () => {
+  it("leaves grid_axis_binding and grid_off_axis to the sidecar axes", () => {
+    for (const type of ["grid_axis_binding", "grid_off_axis"]) {
+      const record = {
+        id: `k-${type}`,
+        type,
+        members: members("a", "b", "c"),
+        evidence: { metrics: {} },
+      };
+      expect(lineSpecFromIntent(record)).toBeNull();
+      expect(shapeSpecsFromIntent(record)).toEqual([]);
+    }
+  });
+});
